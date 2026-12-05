@@ -1,0 +1,1309 @@
+{
+  "oracle_reachable": 11,
+  "oracle_total_s": 0.00018237298354506493,
+  "certified_test_examples": [
+    [
+      "workbook_71744",
+      "disprove",
+      "sign_probe",
+      1.8915976397693157e-05,
+      "counterexample(viol=5.487): {'g': 1.0, 'R': -1.0, 'T': 2.0, 'L': -1.0, '\u03b8': -1.0}"
+    ],
+    [
+      "workbook_64657",
+      "disprove",
+      "sign_probe",
+      2.0792009308934212e-05,
+      "counterexample(viol=2): {'a': -1.0, 'b': 0.0, 'c': 1.0}"
+    ],
+    [
+      "workbook_74088",
+      "disprove",
+      "sign_probe",
+      2.5957939215004444e-05,
+      "counterexample(viol=9): {'t': 1, 'x': 2.0, 'y': -1.0, 'z': 2.0}"
+    ],
+    [
+      "workbook_134628",
+      "disprove",
+      "rational_grid",
+      1.5542027540504932e-05,
+      "counterexample(viol=1): {'p': 10.0}"
+    ],
+    [
+      "workbook_42801",
+      "prove",
+      "witness_eval",
+      7.666065357625484e-06,
+      "exact_witness: (7^2005-1)%6==0"
+    ],
+    [
+      "workbook_10068",
+      "disprove",
+      "sign_probe",
+      1.4750054106116295e-05,
+      "counterexample(viol=4): {'x': 1.0, 'y': -1.0}"
+    ],
+    [
+      "workbook_128799",
+      "disprove",
+      "rational_grid",
+      1.3999990187585354e-05,
+      "counterexample(viol=1): {'v': 41.0}"
+    ],
+    [
+      "workbook_120498",
+      "disprove",
+      "sign_probe",
+      1.1124997399747372e-05,
+      "counterexample(viol=8.75): {'a': 1.0, 'b': -1.0, 'c': 2.0}"
+    ],
+    [
+      "workbook_76600",
+      "prove",
+      "witness_eval",
+      6.66698906570673e-06,
+      "closed_eq: 3.000000==3.000000"
+    ],
+    [
+      "workbook_113241",
+      "disprove",
+      "rational_grid",
+      1.2916047126054764e-05,
+      "counterexample(viol=0.01667): {'a': 2.0, 'b': 2.0}"
+    ],
+    [
+      "workbook_123035",
+      "disprove",
+      "rational_grid",
+      0.0002709999680519104,
+      "counterexample(viol=3.675e+04): {'a': 1.0, 'b': 41.0, 'c': 0.0244}"
+    ]
+  ],
+  "summaries": [
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        5,
+        6,
+        6,
+        0,
+        6
+      ],
+      "mean_certified": 4.6,
+      "mean_policy_s": 0.0006965485401451588,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        2,
+        4,
+        2,
+        2,
+        5
+      ],
+      "mean_certified": 3,
+      "mean_policy_s": 0.0026934590190649033,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        2,
+        8,
+        2,
+        6,
+        7
+      ],
+      "mean_certified": 5,
+      "mean_policy_s": 0.008245934243313968,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        2,
+        6,
+        2,
+        2,
+        6
+      ],
+      "mean_certified": 3.6,
+      "mean_policy_s": 0.007302823755890131,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        5,
+        8,
+        2,
+        8,
+        7
+      ],
+      "mean_certified": 6,
+      "mean_policy_s": 0.019861498009413482,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        4,
+        8,
+        2,
+        6,
+        7
+      ],
+      "mean_certified": 5.4,
+      "mean_policy_s": 0.0381053586024791,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        5,
+        6,
+        6,
+        0,
+        6
+      ],
+      "mean_certified": 4.6,
+      "mean_policy_s": 0.0007094749948009848,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        1,
+        2,
+        2,
+        2,
+        7
+      ],
+      "mean_certified": 2.8,
+      "mean_policy_s": 0.002491655736230314,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        5,
+        7,
+        6,
+        6,
+        7
+      ],
+      "mean_certified": 6.2,
+      "mean_policy_s": 0.008158798655495047,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        1,
+        2,
+        3,
+        2,
+        7
+      ],
+      "mean_certified": 3,
+      "mean_policy_s": 0.008369509666226804,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        5,
+        8,
+        7,
+        5,
+        7
+      ],
+      "mean_certified": 6.4,
+      "mean_policy_s": 0.019125302066095175,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        5,
+        8,
+        7,
+        5,
+        7
+      ],
+      "mean_certified": 6.4,
+      "mean_policy_s": 0.03772818448487669,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        5,
+        6,
+        6,
+        0,
+        6
+      ],
+      "mean_certified": 4.6,
+      "mean_policy_s": 0.0007042492274194956,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        6,
+        7,
+        5,
+        5,
+        7
+      ],
+      "mean_certified": 6,
+      "mean_policy_s": 0.0023235078202560543,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        6,
+        8,
+        7,
+        8,
+        8
+      ],
+      "mean_certified": 7.4,
+      "mean_policy_s": 0.008184342668391765,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "mean_certified": 7.8,
+      "mean_policy_s": 0.007883132458664477,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        6,
+        7,
+        7,
+        8,
+        8
+      ],
+      "mean_certified": 7.2,
+      "mean_policy_s": 0.019077451108023523,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 24,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        6,
+        7,
+        7,
+        8,
+        8
+      ],
+      "mean_certified": 7.2,
+      "mean_policy_s": 0.037310508685186504,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        9,
+        9,
+        9,
+        2,
+        8
+      ],
+      "mean_certified": 7.4,
+      "mean_policy_s": 0.0012345045339316129,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        3,
+        10,
+        6,
+        7,
+        10
+      ],
+      "mean_certified": 7.2,
+      "mean_policy_s": 0.004479751875624061,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        9,
+        11,
+        9,
+        10,
+        10
+      ],
+      "mean_certified": 9.8,
+      "mean_policy_s": 0.013327997969463467,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        4,
+        10,
+        6,
+        10,
+        9
+      ],
+      "mean_certified": 7.8,
+      "mean_policy_s": 0.012237697909586131,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        9,
+        11,
+        9,
+        11,
+        10
+      ],
+      "mean_certified": 10,
+      "mean_policy_s": 0.03242409322410822,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        10,
+        11,
+        5,
+        10,
+        10
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.06847610750701279,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        9,
+        9,
+        9,
+        2,
+        8
+      ],
+      "mean_certified": 7.4,
+      "mean_policy_s": 0.0012547089951112866,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        8,
+        2,
+        7,
+        4,
+        11
+      ],
+      "mean_certified": 6.4,
+      "mean_policy_s": 0.004582357010804117,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        8,
+        9,
+        8,
+        7,
+        10
+      ],
+      "mean_certified": 8.4,
+      "mean_policy_s": 0.013567201257683337,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        9,
+        6,
+        10,
+        10,
+        11
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.014028169400990009,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        9,
+        9,
+        10,
+        7,
+        11
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.03244800243992359,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        9,
+        9,
+        11,
+        7,
+        10
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.06785878175869584,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        9,
+        9,
+        9,
+        2,
+        8
+      ],
+      "mean_certified": 7.4,
+      "mean_policy_s": 0.001273175864480436,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        10,
+        10,
+        10,
+        10,
+        11
+      ],
+      "mean_certified": 10.2,
+      "mean_policy_s": 0.004064691578969359,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        11,
+        11,
+        10,
+        11,
+        11
+      ],
+      "mean_certified": 10.8,
+      "mean_policy_s": 0.013478499092161655,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        10,
+        10,
+        10,
+        10,
+        11
+      ],
+      "mean_certified": 10.2,
+      "mean_policy_s": 0.011709900246933103,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        9,
+        9,
+        8,
+        9,
+        9
+      ],
+      "mean_certified": 8.8,
+      "mean_policy_s": 0.03197971470654011,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "attempts",
+      "budget": 48,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        11,
+        8,
+        10,
+        11,
+        11
+      ],
+      "mean_certified": 10.2,
+      "mean_policy_s": 0.06660754883196204,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        10,
+        9,
+        11,
+        8,
+        8
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.0016572021180763842,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        10,
+        9,
+        11,
+        8,
+        8
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.007804671418853104,
+      "max_overrun_s": 5.862866528330568e-06
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        8,
+        9,
+        9,
+        8,
+        8
+      ],
+      "mean_certified": 8.4,
+      "mean_policy_s": 0.012645605788566171,
+      "max_overrun_s": 0.00026753168087452484
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        8,
+        9,
+        11,
+        8,
+        8
+      ],
+      "mean_certified": 8.8,
+      "mean_policy_s": 0.0178053158801049,
+      "max_overrun_s": 7.315977010875774e-05
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        8,
+        9,
+        9,
+        8,
+        8
+      ],
+      "mean_certified": 8.4,
+      "mean_policy_s": 0.023540417989715935,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        8,
+        9,
+        9,
+        9,
+        8
+      ],
+      "mean_certified": 8.6,
+      "mean_policy_s": 0.020632068696431815,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        10,
+        9,
+        11,
+        8,
+        8
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.001618334325030446,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.007248398545198142,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        5,
+        9,
+        9,
+        7,
+        10
+      ],
+      "mean_certified": 8,
+      "mean_policy_s": 0.01314837581012398,
+      "max_overrun_s": 0.00010279573500156236
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.020309558021835983,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.03900940052699298,
+      "max_overrun_s": 0.00031741750892251563
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        5,
+        9,
+        8,
+        2,
+        8
+      ],
+      "mean_certified": 6.4,
+      "mean_policy_s": 0.02431409035343677,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        10,
+        9,
+        11,
+        8,
+        8
+      ],
+      "mean_certified": 9.2,
+      "mean_policy_s": 0.0015674681635573506,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.007763168052770197,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        11,
+        7,
+        9,
+        6,
+        7
+      ],
+      "mean_certified": 8,
+      "mean_policy_s": 0.011237726686522365,
+      "max_overrun_s": 4.492206964641643e-05
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.021086642984300852,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.05213814771268517,
+      "max_overrun_s": 0.00014987397473305297
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.08,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        8,
+        5,
+        5,
+        5,
+        6
+      ],
+      "mean_certified": 5.8,
+      "mean_policy_s": 0.02402119154576212,
+      "max_overrun_s": 0.00016862312797456813
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        11,
+        9,
+        11,
+        9,
+        9
+      ],
+      "mean_certified": 9.8,
+      "mean_policy_s": 0.0023849217453971506,
+      "max_overrun_s": 1.9639264792203903e-06
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "mean_policy_s": 0.011881223763339221,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "mean_policy_s": 0.03404575106687844,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "mean_policy_s": 0.028730303165502846,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        11,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9.4,
+      "mean_policy_s": 0.042217377782799305,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        10
+      ],
+      "mean_certified": 10.8,
+      "mean_policy_s": 0.11344496542587876,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        11,
+        9,
+        11,
+        9,
+        9
+      ],
+      "mean_certified": 9.8,
+      "mean_policy_s": 0.0023952054558321833,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        9,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 10.6,
+      "mean_policy_s": 0.011678283358924091,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        11,
+        9,
+        11,
+        10,
+        11
+      ],
+      "mean_certified": 10.4,
+      "mean_policy_s": 0.031167697347700595,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        11,
+        9,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 10.6,
+      "mean_policy_s": 0.027832148293964565,
+      "max_overrun_s": 1.640652772039175e-05
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.058044410613365474,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        9,
+        9,
+        11,
+        7,
+        11
+      ],
+      "mean_certified": 9.4,
+      "mean_policy_s": 0.08459240030497313,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        11,
+        9,
+        11,
+        9,
+        9
+      ],
+      "mean_certified": 9.8,
+      "mean_policy_s": 0.0024578538490459324,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "mean_policy_s": 0.012084589852020145,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "mean_policy_s": 0.03043638423550874,
+      "max_overrun_s": 8.68277857080102e-05
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "mean_policy_s": 0.02404909038450569,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "mean_certified": 9,
+      "mean_policy_s": 0.062329760380089284,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean_workbook_test_36",
+      "unit": "seconds",
+      "budget": 0.25,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        11,
+        10,
+        10,
+        9,
+        11
+      ],
+      "mean_certified": 10.2,
+      "mean_policy_s": 0.07992730778641999,
+      "max_overrun_s": 0.00015078485012054443
+    }
+  ]
+}
