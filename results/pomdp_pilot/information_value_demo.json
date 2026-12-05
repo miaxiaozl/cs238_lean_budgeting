@@ -1,0 +1,1492 @@
+[
+  {
+    "policy": "greedy",
+    "seed": 0,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.0000198329798877,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000198329798877,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.9832979887723923e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.0000198329798877
+  },
+  {
+    "policy": "pomcp",
+    "seed": 0,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0204284579958767,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0141874579712749,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.0204284579958767,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.02042845799587667,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0204284579958767
+  },
+  {
+    "policy": "greedy",
+    "seed": 1,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.00001316703856,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.000009208917618,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.0000122918281704,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.00001316703856,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.3167038559913635e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.00001316703856
+  },
+  {
+    "policy": "pomcp",
+    "seed": 1,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0200612500775605,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0137371660675853,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0200612500775605,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.020061250077560544,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0200612500775605
+  },
+  {
+    "policy": "greedy",
+    "seed": 2,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.000008750008419,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.000008750008419,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 8.750008419156075e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.000008750008419
+  },
+  {
+    "policy": "pomcp",
+    "seed": 2,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.020263667218387,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0137991250958294,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.020263667218387,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.020263667218387127,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.020263667218387
+  },
+  {
+    "policy": "greedy",
+    "seed": 3,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0000117931049317,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.000008000060916,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.0000108340755105,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.0000117931049317,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.179310493171215e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0000117931049317
+  },
+  {
+    "policy": "pomcp",
+    "seed": 3,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0201457908842713,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0139229579363018,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0201457908842713,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.020145790884271264,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0201457908842713
+  },
+  {
+    "policy": "greedy",
+    "seed": 4,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.0000081670004874,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000081670004874,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 8.167000487446785e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.0000081670004874
+  },
+  {
+    "policy": "pomcp",
+    "seed": 4,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0196764580905437,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0136782079935074,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.0196764580905437,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019676458090543747,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0196764580905437
+  },
+  {
+    "policy": "greedy",
+    "seed": 5,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0000119991600513,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000082079786807,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.0000111241824925,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.0000119991600513,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.1999160051345825e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0000119991600513
+  },
+  {
+    "policy": "pomcp",
+    "seed": 5,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0195003340486437,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0135624590329826,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0195003340486437,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019500334048643708,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0195003340486437
+  },
+  {
+    "policy": "greedy",
+    "seed": 6,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.0000075828284025,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000075828284025,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 7.582828402519226e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.0000075828284025
+  },
+  {
+    "policy": "pomcp",
+    "seed": 6,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0191232920624316,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0131653749849647,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.0191232920624316,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019123292062431574,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0191232920624316
+  },
+  {
+    "policy": "greedy",
+    "seed": 7,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0000117488671094,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000080410391092,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.0000109570100904,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.0000117488671094,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.1748867109417915e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0000117488671094
+  },
+  {
+    "policy": "pomcp",
+    "seed": 7,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0194219588302076,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0131764998659492,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0194219588302076,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019421958830207586,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0194219588302076
+  },
+  {
+    "policy": "greedy",
+    "seed": 8,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.00001012487337,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.00001012487337,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.0124873369932175e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.00001012487337
+  },
+  {
+    "policy": "pomcp",
+    "seed": 8,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0197744590695947,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0132338339462876,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.0197744590695947,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.01977445906959474,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0197744590695947
+  },
+  {
+    "policy": "greedy",
+    "seed": 9,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0000122492201626,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000085001811385,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.0000114161521196,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.0000122492201626,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.2249220162630081e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0000122492201626
+  },
+  {
+    "policy": "pomcp",
+    "seed": 9,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0198084169533104,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0138001251034439,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0198084169533104,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.01980841695331037,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0198084169533104
+  },
+  {
+    "policy": "greedy",
+    "seed": 10,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.0000088340602815,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000088340602815,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 8.834060281515121e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.0000088340602815
+  },
+  {
+    "policy": "pomcp",
+    "seed": 10,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.019503833958879,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0133576251100749,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.019503833958879,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019503833958879113,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.019503833958879
+  },
+  {
+    "policy": "greedy",
+    "seed": 11,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0000127907842398,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000089157838374,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.0000120408367366,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.0000127907842398,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.2790784239768982e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0000127907842398
+  },
+  {
+    "policy": "pomcp",
+    "seed": 11,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0193625828251243,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.013381666969508,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0193625828251243,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019362582825124264,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0193625828251243
+  },
+  {
+    "policy": "greedy",
+    "seed": 12,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.000008209142834,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.000008209142834,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 8.209142833948135e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.000008209142834
+  },
+  {
+    "policy": "pomcp",
+    "seed": 12,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.019351332914084,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0132124579977244,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.019351332914084,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019351332914084196,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.019351332914084
+  },
+  {
+    "policy": "greedy",
+    "seed": 13,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.000012166099623,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000083330087364,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.000011291122064,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.000012166099623,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.216609962284565e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.000012166099623
+  },
+  {
+    "policy": "pomcp",
+    "seed": 13,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.019550916971639,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0133018749766052,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.019550916971639,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.0195509169716388,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.019550916971639
+  },
+  {
+    "policy": "greedy",
+    "seed": 14,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.0000091660767794,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000091660767794,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 9.16607677936554e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.0000091660767794
+  },
+  {
+    "policy": "pomcp",
+    "seed": 14,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0195345010142773,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0132387920748442,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.0195345010142773,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.01953450101427734,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0195345010142773
+  },
+  {
+    "policy": "greedy",
+    "seed": 15,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0000120832119137,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000080410391092,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.000011249212548,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.0000120832119137,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.2083211913704872e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0000120832119137
+  },
+  {
+    "policy": "pomcp",
+    "seed": 15,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.019788415869698,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0136849579866976,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.019788415869698,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.01978841586969793,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.019788415869698
+  },
+  {
+    "policy": "greedy",
+    "seed": 16,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.0000078750308603,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.0000078750308603,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 7.875030860304832e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.0000078750308603
+  },
+  {
+    "policy": "pomcp",
+    "seed": 16,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0195656248833984,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0133487079292536,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.0195656248833984,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019565624883398414,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0195656248833984
+  },
+  {
+    "policy": "greedy",
+    "seed": 17,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.000012959120795,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.000008875038475,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.000011834083125,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.000012959120795,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.295912079513073e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.000012959120795
+  },
+  {
+    "policy": "pomcp",
+    "seed": 17,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0194632501807064,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0134733750019222,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0194632501807064,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019463250180706382,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0194632501807064
+  },
+  {
+    "policy": "greedy",
+    "seed": 18,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 2.000008166069165,
+    "certified": 1,
+    "attempts_observed": 1,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.000008166069165,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 8.16606916487217e-06,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 2.000008166069165
+  },
+  {
+    "policy": "pomcp",
+    "seed": 18,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.019619000144303,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0134246670641005,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 3.019619000144303,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019619000144302845,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.019619000144303
+  },
+  {
+    "policy": "greedy",
+    "seed": 19,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0000126250088215,
+    "certified": 0,
+    "attempts_observed": 2,
+    "resolved_ids": [],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "prove"
+        },
+        "spent": 2.000008750008419,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 3.0000117500312626,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "kind": "stop",
+          "statement_id": null
+        },
+        "spent": 3.0000126250088215,
+        "status": "stopped",
+        "certified": 0
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 1.2625008821487427e-05,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0000126250088215
+  },
+  {
+    "policy": "pomcp",
+    "seed": 19,
+    "unit": "seconds",
+    "budget": 3.5,
+    "spent": 3.0196166248060763,
+    "certified": 1,
+    "attempts_observed": 2,
+    "resolved_ids": [
+      "synthetic"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "probe",
+          "direction": "prove"
+        },
+        "spent": 1.0132681669201702,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "synthetic",
+          "tactic": "finish",
+          "direction": "disprove"
+        },
+        "spent": 3.0196166248060763,
+        "status": "certified",
+        "certified": 1
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 0.019616624806076288,
+    "shared_setup_s": 0.0,
+    "total_modeled_s": 3.0196166248060763
+  }
+]

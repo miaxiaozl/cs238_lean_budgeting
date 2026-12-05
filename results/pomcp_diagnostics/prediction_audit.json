@@ -1,0 +1,642 @@
+[
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.44071899321205227,
+    "predicted_cost_s": 0.03257396875414997,
+    "actual_status": "certified",
+    "actual_cost_s": 0.032881249906495214
+  },
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.026762739522382617,
+    "actual_status": "failed",
+    "actual_cost_s": 0.023935416946187615
+  },
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.44071899321205227,
+    "predicted_cost_s": 0.030392426706384867,
+    "actual_status": "certified",
+    "actual_cost_s": 0.040250874822959304
+  },
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.018543145793955773,
+    "actual_status": "failed",
+    "actual_cost_s": 0.00839658291079104
+  },
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.3378235869694466,
+    "predicted_cost_s": 0.16151783330133185,
+    "actual_status": "certified",
+    "actual_cost_s": 0.42506645806133747
+  },
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.13966972916387022,
+    "actual_status": "failed",
+    "actual_cost_s": 0.020515749929472804
+  },
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.3378235869694466,
+    "predicted_cost_s": 0.14453468733699992,
+    "actual_status": "certified",
+    "actual_cost_s": 0.37814012519083917
+  },
+  {
+    "statement_id": "pomdp_test_00",
+    "proposition": "(13 : ℕ) * 7 = 91",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.1425766769098118,
+    "actual_status": "failed",
+    "actual_cost_s": 0.023838917026296258
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.44071899321205227,
+    "predicted_cost_s": 0.03257396875414997,
+    "actual_status": "failed",
+    "actual_cost_s": 0.05532187479548156
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.026762739522382617,
+    "actual_status": "certified",
+    "actual_cost_s": 0.05616795807145536
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.44071899321205227,
+    "predicted_cost_s": 0.030392426706384867,
+    "actual_status": "failed",
+    "actual_cost_s": 0.0358156249858439
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.018543145793955773,
+    "actual_status": "certified",
+    "actual_cost_s": 0.034618582809343934
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.3378235869694466,
+    "predicted_cost_s": 0.16151783330133185,
+    "actual_status": "failed",
+    "actual_cost_s": 0.04052358400076628
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.13966972916387022,
+    "actual_status": "failed",
+    "actual_cost_s": 0.040557665983214974
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.3378235869694466,
+    "predicted_cost_s": 0.14453468733699992,
+    "actual_status": "failed",
+    "actual_cost_s": 0.06017787498421967
+  },
+  {
+    "statement_id": "pomdp_test_01",
+    "proposition": "(19 : ℕ) % 4 = 2",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.26811103296455313,
+    "predicted_cost_s": 0.1425766769098118,
+    "actual_status": "failed",
+    "actual_cost_s": 0.04700249992311001
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.34201883656696647,
+    "predicted_cost_s": 0.04007631249260157,
+    "actual_status": "failed",
+    "actual_cost_s": 0.06313270819373429
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.24274564283118333,
+    "predicted_cost_s": 0.07143171853385866,
+    "actual_status": "failed",
+    "actual_cost_s": 0.12232799991033971
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.44370029227815244,
+    "predicted_cost_s": 0.026004478975664824,
+    "actual_status": "certified",
+    "actual_cost_s": 0.055188999976962805
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.10843134775394651,
+    "predicted_cost_s": 0.005643062526360154,
+    "actual_status": "failed",
+    "actual_cost_s": 0.01107816700823605
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.44370029227815244,
+    "predicted_cost_s": 0.19085288571659476,
+    "actual_status": "certified",
+    "actual_cost_s": 0.31863720808178186
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.10843134775394651,
+    "predicted_cost_s": 0.01398505229735747,
+    "actual_status": "failed",
+    "actual_cost_s": 0.00990379205904901
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.44370029227815244,
+    "predicted_cost_s": 0.22193373966729268,
+    "actual_status": "certified",
+    "actual_cost_s": 0.3458422909025103
+  },
+  {
+    "statement_id": "pomdp_test_02",
+    "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.10843134775394651,
+    "predicted_cost_s": 0.00940960377920419,
+    "actual_status": "failed",
+    "actual_cost_s": 0.011297541903331876
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.2190834375214763,
+    "actual_status": "failed",
+    "actual_cost_s": 0.10314099979586899
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.31851969819767956,
+    "predicted_cost_s": 0.30911079148063436,
+    "actual_status": "failed",
+    "actual_cost_s": 0.23437645891681314
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.19218489568447694,
+    "actual_status": "failed",
+    "actual_cost_s": 0.11142529197968543
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.1785534628082561,
+    "predicted_cost_s": 0.1884617290343158,
+    "actual_status": "failed",
+    "actual_cost_s": 0.10292929084971547
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.2859438360737994,
+    "predicted_cost_s": 0.2680871664779261,
+    "actual_status": "certified",
+    "actual_cost_s": 0.32992079202085733
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.19504744827281684,
+    "actual_status": "failed",
+    "actual_cost_s": 0.09276779205538332
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.4392570539784024,
+    "predicted_cost_s": 0.3425100729800761,
+    "actual_status": "certified",
+    "actual_cost_s": 0.3924757500644773
+  },
+  {
+    "statement_id": "pomdp_test_03",
+    "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.18882064550416544,
+    "actual_status": "failed",
+    "actual_cost_s": 0.0971049580257386
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.2190834375214763,
+    "actual_status": "failed",
+    "actual_cost_s": 0.29163379198871553
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.31851969819767956,
+    "predicted_cost_s": 0.30911079148063436,
+    "actual_status": "failed",
+    "actual_cost_s": 0.3673329590819776
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.19218489568447694,
+    "actual_status": "failed",
+    "actual_cost_s": 0.22272325004450977
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.1785534628082561,
+    "predicted_cost_s": 0.1884617290343158,
+    "actual_status": "failed",
+    "actual_cost_s": 0.21835174993611872
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.2859438360737994,
+    "predicted_cost_s": 0.2680871664779261,
+    "actual_status": "failed",
+    "actual_cost_s": 0.23959408304654062
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.19504744827281684,
+    "actual_status": "failed",
+    "actual_cost_s": 0.23298058402724564
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.4392570539784024,
+    "predicted_cost_s": 0.3425100729800761,
+    "actual_status": "certified",
+    "actual_cost_s": 0.36398695781826973
+  },
+  {
+    "statement_id": "pomdp_test_04",
+    "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.18882064550416544,
+    "actual_status": "failed",
+    "actual_cost_s": 0.22531925002112985
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.2190834375214763,
+    "actual_status": "failed",
+    "actual_cost_s": 0.1357245419640094
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.31851969819767956,
+    "predicted_cost_s": 0.30911079148063436,
+    "actual_status": "failed",
+    "actual_cost_s": 0.1650835839100182
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.19218489568447694,
+    "actual_status": "failed",
+    "actual_cost_s": 0.1120832918677479
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.1785534628082561,
+    "predicted_cost_s": 0.1884617290343158,
+    "actual_status": "failed",
+    "actual_cost_s": 0.10858362494036555
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.2859438360737994,
+    "predicted_cost_s": 0.2680871664779261,
+    "actual_status": "failed",
+    "actual_cost_s": 0.14277549996040761
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.19504744827281684,
+    "actual_status": "failed",
+    "actual_cost_s": 0.13827908295206726
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.4392570539784024,
+    "predicted_cost_s": 0.3425100729800761,
+    "actual_status": "failed",
+    "actual_cost_s": 0.15844650007784367
+  },
+  {
+    "statement_id": "pomdp_test_05",
+    "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.18882064550416544,
+    "actual_status": "failed",
+    "actual_cost_s": 0.10728658409789205
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.34201883656696647,
+    "predicted_cost_s": 0.04007631249260157,
+    "actual_status": "failed",
+    "actual_cost_s": 0.027482375036925077
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.24274564283118333,
+    "predicted_cost_s": 0.07143171853385866,
+    "actual_status": "failed",
+    "actual_cost_s": 0.05712587502785027
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.44370029227815244,
+    "predicted_cost_s": 0.026004478975664824,
+    "actual_status": "certified",
+    "actual_cost_s": 0.07275895914062858
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.10843134775394651,
+    "predicted_cost_s": 0.005643062526360154,
+    "actual_status": "failed",
+    "actual_cost_s": 0.010743875056505203
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.44370029227815244,
+    "predicted_cost_s": 0.19085288571659476,
+    "actual_status": "failed",
+    "actual_cost_s": 0.04355933400802314
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.10843134775394651,
+    "predicted_cost_s": 0.01398505229735747,
+    "actual_status": "failed",
+    "actual_cost_s": 0.012737750075757504
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.44370029227815244,
+    "predicted_cost_s": 0.22193373966729268,
+    "actual_status": "failed",
+    "actual_cost_s": 0.05075033288449049
+  },
+  {
+    "statement_id": "pomdp_test_06",
+    "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.10843134775394651,
+    "predicted_cost_s": 0.00940960377920419,
+    "actual_status": "failed",
+    "actual_cost_s": 0.011591042159125209
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "norm_num",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.2190834375214763,
+    "actual_status": "failed",
+    "actual_cost_s": 0.1526930001564324
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "norm_num",
+    "direction": "disprove",
+    "predicted_success": 0.31851969819767956,
+    "predicted_cost_s": 0.30911079148063436,
+    "actual_status": "failed",
+    "actual_cost_s": 0.2904045828618109
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "omega",
+    "direction": "prove",
+    "predicted_success": 0.13880802435076028,
+    "predicted_cost_s": 0.19218489568447694,
+    "actual_status": "failed",
+    "actual_cost_s": 0.12795133399777114
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "omega",
+    "direction": "disprove",
+    "predicted_success": 0.1785534628082561,
+    "predicted_cost_s": 0.1884617290343158,
+    "actual_status": "failed",
+    "actual_cost_s": 0.1167924590408802
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "linarith",
+    "direction": "prove",
+    "predicted_success": 0.2859438360737994,
+    "predicted_cost_s": 0.2680871664779261,
+    "actual_status": "certified",
+    "actual_cost_s": 0.28506662510335445
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "linarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.19504744827281684,
+    "actual_status": "failed",
+    "actual_cost_s": 0.11398437479510903
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "nlinarith",
+    "direction": "prove",
+    "predicted_success": 0.4392570539784024,
+    "predicted_cost_s": 0.3425100729800761,
+    "actual_status": "certified",
+    "actual_cost_s": 0.36954437498934567
+  },
+  {
+    "statement_id": "pomdp_test_07",
+    "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+    "tactic": "nlinarith",
+    "direction": "disprove",
+    "predicted_success": 0.24322167431985095,
+    "predicted_cost_s": 0.18882064550416544,
+    "actual_status": "failed",
+    "actual_cost_s": 0.1104360839817673
+  }
+]

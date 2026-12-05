@@ -1,0 +1,650 @@
+{
+  "intended_truth_audit_only": {
+    "controlled_train_00": true,
+    "controlled_train_01": false,
+    "controlled_train_02": true,
+    "controlled_train_03": false,
+    "controlled_train_04": true,
+    "controlled_train_05": true,
+    "controlled_train_06": false,
+    "controlled_train_07": false,
+    "controlled_train_08": true,
+    "controlled_train_09": true,
+    "controlled_train_10": false,
+    "controlled_train_11": true,
+    "controlled_train_12": true,
+    "controlled_train_13": true,
+    "controlled_train_14": false,
+    "controlled_train_15": true,
+    "controlled_test_00": true,
+    "controlled_test_01": false,
+    "controlled_test_02": true,
+    "controlled_test_03": false,
+    "controlled_test_04": true,
+    "controlled_test_05": true,
+    "controlled_test_06": false,
+    "controlled_test_07": true,
+    "controlled_test_08": true,
+    "controlled_test_09": true,
+    "controlled_test_10": true,
+    "controlled_test_11": true,
+    "controlled_test_12": true,
+    "controlled_test_13": true,
+    "controlled_test_14": true,
+    "controlled_test_15": false
+  },
+  "statements": [
+    {
+      "id": "controlled_train_00",
+      "proposition": "(7 : ℕ) + 5 = 12",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_01",
+      "proposition": "(9 : ℕ) * 4 = 35",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_02",
+      "proposition": "(17 : ℕ) % 5 = 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_03",
+      "proposition": "(7 : ℕ) + 6 = 12",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_04",
+      "proposition": "∀ n : ℕ, n ≤ n + 4",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_05",
+      "proposition": "∀ n m : ℕ, n ≤ m → n ≤ m + 3",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_06",
+      "proposition": "∀ n : ℕ, n + 1 < n",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_07",
+      "proposition": "∀ n : ℕ, n + 3 = n",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_08",
+      "proposition": "∀ x y : ℝ, x ≤ y → x ≤ y + 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_09",
+      "proposition": "∀ x : ℝ, 0 ≤ x → -1 ≤ x",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_10",
+      "proposition": "(3 : ℝ) / 2 < 1",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_11",
+      "proposition": "(4 : ℝ) / 2 = 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_12",
+      "proposition": "∀ x : ℝ, 0 ≤ x ^ 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_13",
+      "proposition": "∀ x : ℝ, 0 ≤ (x + 1) ^ 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_14",
+      "proposition": "(5 : ℝ) ^ 2 = 26",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_train_15",
+      "proposition": "(3 : ℝ) ^ 2 = 9",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "train",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_00",
+      "proposition": "(11 : ℕ) % 3 = 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_01",
+      "proposition": "(5 : ℕ) * 7 = 34",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_02",
+      "proposition": "(2 : ℕ) ^ 6 = 64",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_03",
+      "proposition": "(100 : ℕ) / 4 = 24",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_04",
+      "proposition": "∀ n : ℕ, (3 * n + 2) % 3 = 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_05",
+      "proposition": "∀ n m : ℕ, n ≤ m → n + 7 ≤ m + 7",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_06",
+      "proposition": "∀ n : ℕ, n + 2 ≤ n",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_07",
+      "proposition": "∀ n : ℕ, n < n + 1",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_08",
+      "proposition": "∀ x y : ℝ, x ≤ y → x + 3 ≤ y + 4",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_09",
+      "proposition": "∀ x y : ℝ, 0 ≤ (x - y) ^ 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_10",
+      "proposition": "∀ x : ℝ, 1 ≤ x * x + 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_11",
+      "proposition": "∀ x : ℝ, 0 ≤ x ^ 2 + 2 * x + 1",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_12",
+      "proposition": "∀ x y : ℝ, x + y = y + x",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_13",
+      "proposition": "∀ x : ℝ, (x - 1) * (x + 1) = x ^ 2 - 1",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_14",
+      "proposition": "(7 : ℝ) / 3 > 2",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "controlled_test_15",
+      "proposition": "(4 : ℝ) ^ 2 = 15",
+      "source": "handwritten_pilot",
+      "source_revision": "v1",
+      "source_split": "",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "workbook_1556",
+      "proposition": "∀ (x y z : ℝ) (hx : 0 < x) (hy : 0 < y) (hz : 0 < z), (x^2 + y * z) / (y + z)^2 + (y^2 + z * x) / (z + x)^2 + (z^2 + x * y) / (x + y)^2 >= x / (y + z) + y / (z + x) + z / (x + y)",
+      "source": "internlm/Lean-Workbook",
+      "source_revision": "2e066e310b2c6d2c27616927ae131f82901c8f1c",
+      "source_split": "lean_workbook",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "workbook_129263",
+      "proposition": "∀ (a b c : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) (hab : 0 < a * b + b * c + c * a), (a * (b + c) / Real.sqrt ((b + c) ^ 2 + 5 * b * c) + b * (c + a) / Real.sqrt ((c + a) ^ 2 + 5 * c * a) + c * (a + b) / Real.sqrt ((a + b) ^ 2 + 5 * a * b)) ≤ (2 * (a ^ 2 + b ^ 2 + c ^ 2)) / (a + b + c)",
+      "source": "internlm/Lean-Workbook",
+      "source_revision": "2e066e310b2c6d2c27616927ae131f82901c8f1c",
+      "source_split": "lean_workbook_plus",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "workbook_71744",
+      "proposition": "∀ (g : ℝ) (R : ℝ) (T : ℝ) (L : ℝ) (θ : ℝ), θ = (2 * π ^ 2 * R / (g * T ^ 2)) * Real.sin (2 * L)",
+      "source": "internlm/Lean-Workbook",
+      "source_revision": "2e066e310b2c6d2c27616927ae131f82901c8f1c",
+      "source_split": "lean_workbook_plus",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    },
+    {
+      "id": "workbook_32582",
+      "proposition": "∀ (a b c d : ℝ) (ha : a ≥ 0) (hb : b ≥ 0) (hc : c ≥ 0) (hd : d ≥ 0) (hab : a + b + c + d = 4), a / (3 * Real.sqrt (a * b) + 1) + b / (3 * Real.sqrt (b * c) + 1) + c / (3 * Real.sqrt (c * d) + 1) + d / (3 * Real.sqrt (d * a) + 1) ≥ 1",
+      "source": "internlm/Lean-Workbook",
+      "source_revision": "2e066e310b2c6d2c27616927ae131f82901c8f1c",
+      "source_split": "lean_workbook",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "opens": [
+        "BigOperators",
+        "Real",
+        "Topology",
+        "Rat"
+      ]
+    }
+  ]
+}

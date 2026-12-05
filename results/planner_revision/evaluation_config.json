@@ -1,0 +1,56 @@
+{
+  "seeds": 5,
+  "max_planning_s": 0.1,
+  "planning_fraction": 0.1,
+  "reserve_quantile": 0.8,
+  "depth": 6,
+  "training_rows": 256,
+  "training_targets": 32,
+  "coarse_fit": {
+    "training_rows": 256,
+    "certified_truth_labels": 30,
+    "true_labels": 21,
+    "false_labels": 9,
+    "unresolved_truth_excluded_from_conditional_fit": 2,
+    "truth_prior": 0.6764705882352942,
+    "truth_prior_source": "bounded_partial_training_labels",
+    "training_prevalence_identification_bounds": [
+      0.6470588235294118,
+      0.7058823529411765
+    ],
+    "grid_size": 21,
+    "feedback_enabled": true,
+    "feature_applicability": false,
+    "feature_families": [
+      "modular",
+      "polynomial",
+      "special_functions",
+      "linear"
+    ],
+    "feature_prior_strength": null
+  },
+  "feature_fit": {
+    "training_rows": 256,
+    "certified_truth_labels": 30,
+    "true_labels": 21,
+    "false_labels": 9,
+    "unresolved_truth_excluded_from_conditional_fit": 2,
+    "truth_prior": 0.6764705882352942,
+    "truth_prior_source": "bounded_partial_training_labels",
+    "training_prevalence_identification_bounds": [
+      0.6470588235294118,
+      0.7058823529411765
+    ],
+    "grid_size": 21,
+    "feedback_enabled": true,
+    "feature_applicability": true,
+    "feature_families": [
+      "modular",
+      "polynomial",
+      "special_functions",
+      "linear"
+    ],
+    "feature_prior_strength": 4
+  },
+  "model_updates": "training only; no fitting/tuning on development or validation outcomes"
+}

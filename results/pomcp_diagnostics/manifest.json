@@ -1,0 +1,56 @@
+{
+  "config": {
+    "model_sha256": "abec6b33ad2d5a235f9c971c59c6e094401ded51b02908bc44e4d319d20c3a1e",
+    "files": {
+      "results/allocation_pilot/attempts.jsonl": "27cd1dc99a601fbb951a1d2dacb66e8d27460292a03e933bd4082356a5f209b2",
+      "results/pomdp_pilot/attempts.jsonl": "0a9a7e8c4fe7923ffe21427aa878e806a3e3c142d30f55867f00e5b6978324b3",
+      "src/lean_budgeting/pomcp.py": "e3f5b4085144c32a8bcf5ee67c53d322a011fa23d932867b619fda6548324272",
+      "src/lean_budgeting/pomdp_model.py": "21130d51c35a05c4b074442d958a2d6c8607199c6a121b329ee5f18ec9cf318f",
+      "src/lean_budgeting/allocation.py": "012df687e8942c40492fe6fb64850da0f7a1759e74abf66b9b8f29380d63965e"
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "simulations": [
+      256,
+      1024,
+      4096
+    ],
+    "budgets": [
+      [
+        "attempts",
+        8
+      ],
+      [
+        "seconds",
+        5
+      ],
+      [
+        "seconds",
+        15
+      ]
+    ],
+    "depth": 6,
+    "exploration": 1,
+    "feedback": true,
+    "candidate_cap": null,
+    "cohort": [
+      "pomdp_test_00",
+      "pomdp_test_01",
+      "pomdp_test_02",
+      "pomdp_test_03",
+      "pomdp_test_04",
+      "pomdp_test_05",
+      "pomdp_test_06",
+      "pomdp_test_07"
+    ],
+    "runner_version": 1
+  },
+  "config_sha256": "231ae88036a9c4259b863bf233d117c9ce63090d2af93c66281f1aac35c5d2a4",
+  "scope": "Replay of existing real Lean checks; no new Lean/API calls",
+  "shared_setup_s": 30.97948983311653
+}

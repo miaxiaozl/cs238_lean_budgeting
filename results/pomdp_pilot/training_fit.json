@@ -1,0 +1,1804 @@
+{
+  "metadata": {
+    "training_rows": 128,
+    "certified_truth_labels": 16,
+    "true_labels": 10,
+    "false_labels": 6,
+    "unresolved_truth_excluded_from_conditional_fit": 0,
+    "truth_prior": 0.6111111111111112,
+    "truth_prior_source": "all_training_certificates",
+    "grid_size": 21,
+    "feedback_enabled": true
+  },
+  "offsets": [
+    {
+      "key": [
+        "nat/closed",
+        "norm_num",
+        "prove"
+      ],
+      "value": 0.25131442828090633
+    },
+    {
+      "key": [
+        "*",
+        "norm_num",
+        "prove"
+      ],
+      "value": -0.48550781578170094
+    },
+    {
+      "key": [
+        "nat/closed",
+        "omega",
+        "prove"
+      ],
+      "value": 0.25131442828090633
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "prove"
+      ],
+      "value": -0.8219800524029137
+    },
+    {
+      "key": [
+        "nat/closed",
+        "linarith",
+        "prove"
+      ],
+      "value": -0.8472978603872034
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "prove"
+      ],
+      "value": 0.20763936477824424
+    },
+    {
+      "key": [
+        "nat/closed",
+        "nlinarith",
+        "prove"
+      ],
+      "value": -0.8472978603872034
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "prove"
+      ],
+      "value": 1.1239300966523997
+    },
+    {
+      "key": [
+        "nat/closed",
+        "norm_num",
+        "disprove"
+      ],
+      "value": -1.0986122886681098
+    },
+    {
+      "key": [
+        "*",
+        "norm_num",
+        "disprove"
+      ],
+      "value": 1.3099213823353164
+    },
+    {
+      "key": [
+        "nat/closed",
+        "omega",
+        "disprove"
+      ],
+      "value": -1.0986122886681098
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "disprove"
+      ],
+      "value": -1.1468143904859875
+    },
+    {
+      "key": [
+        "nat/closed",
+        "linarith",
+        "disprove"
+      ],
+      "value": -1.0986122886681098
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "disprove"
+      ],
+      "value": -0.1251631429540061
+    },
+    {
+      "key": [
+        "nat/closed",
+        "nlinarith",
+        "disprove"
+      ],
+      "value": -1.0986122886681098
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "disprove"
+      ],
+      "value": -0.1251631429540061
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "norm_num",
+        "prove"
+      ],
+      "value": -1.3862943611198908
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "omega",
+        "prove"
+      ],
+      "value": -0.287682072451781
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "linarith",
+        "prove"
+      ],
+      "value": -0.287682072451781
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "nlinarith",
+        "prove"
+      ],
+      "value": -0.287682072451781
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "norm_num",
+        "disprove"
+      ],
+      "value": 1.9459101490553135
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "omega",
+        "disprove"
+      ],
+      "value": -0.2513144282809062
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "linarith",
+        "disprove"
+      ],
+      "value": -0.2513144282809062
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "nlinarith",
+        "disprove"
+      ],
+      "value": -0.2513144282809062
+    },
+    {
+      "key": [
+        "real/quantified",
+        "norm_num",
+        "prove"
+      ],
+      "value": -1.1574527886910433
+    },
+    {
+      "key": [
+        "real/quantified",
+        "omega",
+        "prove"
+      ],
+      "value": -1.1574527886910433
+    },
+    {
+      "key": [
+        "real/quantified",
+        "linarith",
+        "prove"
+      ],
+      "value": 0.45198512374305727
+    },
+    {
+      "key": [
+        "real/quantified",
+        "nlinarith",
+        "prove"
+      ],
+      "value": 2.061423036177158
+    },
+    {
+      "key": [
+        "real/closed",
+        "norm_num",
+        "disprove"
+      ],
+      "value": 0.25131442828090633
+    },
+    {
+      "key": [
+        "real/closed",
+        "omega",
+        "disprove"
+      ],
+      "value": -1.9459101490553132
+    },
+    {
+      "key": [
+        "real/closed",
+        "linarith",
+        "disprove"
+      ],
+      "value": 0.25131442828090633
+    },
+    {
+      "key": [
+        "real/closed",
+        "nlinarith",
+        "disprove"
+      ],
+      "value": 0.25131442828090633
+    },
+    {
+      "key": [
+        "real/closed",
+        "norm_num",
+        "prove"
+      ],
+      "value": 0.25131442828090633
+    },
+    {
+      "key": [
+        "real/closed",
+        "omega",
+        "prove"
+      ],
+      "value": -1.9459101490553132
+    },
+    {
+      "key": [
+        "real/closed",
+        "linarith",
+        "prove"
+      ],
+      "value": 0.25131442828090633
+    },
+    {
+      "key": [
+        "real/closed",
+        "nlinarith",
+        "prove"
+      ],
+      "value": 0.25131442828090633
+    }
+  ],
+  "beta_shapes": [
+    {
+      "key": [
+        "nat/closed",
+        "prove"
+      ],
+      "value": [
+        1.4,
+        0.6000000000000001
+      ]
+    },
+    {
+      "key": [
+        "*",
+        "prove"
+      ],
+      "value": [
+        1.2380952380952381,
+        0.7619047619047619
+      ]
+    },
+    {
+      "key": [
+        "nat/closed",
+        "disprove"
+      ],
+      "value": [
+        1.8,
+        0.19999999999999996
+      ]
+    },
+    {
+      "key": [
+        "*",
+        "disprove"
+      ],
+      "value": [
+        1.3076923076923077,
+        0.6923076923076923
+      ]
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "prove"
+      ],
+      "value": [
+        1.6,
+        0.3999999999999999
+      ]
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "disprove"
+      ],
+      "value": [
+        0.6,
+        1.4
+      ]
+    },
+    {
+      "key": [
+        "real/quantified",
+        "prove"
+      ],
+      "value": [
+        0.7777777777777778,
+        1.2222222222222223
+      ]
+    },
+    {
+      "key": [
+        "real/closed",
+        "disprove"
+      ],
+      "value": [
+        1.4,
+        0.6000000000000001
+      ]
+    },
+    {
+      "key": [
+        "real/closed",
+        "prove"
+      ],
+      "value": [
+        1.4,
+        0.6000000000000001
+      ]
+    }
+  ],
+  "feedback": [
+    {
+      "key": [
+        "*",
+        "norm_num",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.05,
+        "heartbeat_limit": 0.05,
+        "lean_error": 0.05,
+        "other": 0.05,
+        "rejected": 0.05,
+        "syntax_error": 0.05,
+        "timeout": 0.05,
+        "type_mismatch": 0.05,
+        "unknown_identifier": 0.05,
+        "unsolved_goals": 0.55
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "norm_num",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "omega",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.05,
+        "heartbeat_limit": 0.05,
+        "lean_error": 0.55,
+        "other": 0.05,
+        "rejected": 0.05,
+        "syntax_error": 0.05,
+        "timeout": 0.05,
+        "type_mismatch": 0.05,
+        "unknown_identifier": 0.05,
+        "unsolved_goals": 0.05
+      }
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.05,
+        "heartbeat_limit": 0.05,
+        "lean_error": 0.55,
+        "other": 0.05,
+        "rejected": 0.05,
+        "syntax_error": 0.05,
+        "timeout": 0.05,
+        "type_mismatch": 0.05,
+        "unknown_identifier": 0.05,
+        "unsolved_goals": 0.05
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "linarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "nlinarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.05,
+        "heartbeat_limit": 0.05,
+        "lean_error": 0.55,
+        "other": 0.05,
+        "rejected": 0.05,
+        "syntax_error": 0.05,
+        "timeout": 0.05,
+        "type_mismatch": 0.05,
+        "unknown_identifier": 0.05,
+        "unsolved_goals": 0.05
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "norm_num",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "*",
+        "norm_num",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.0625,
+        "heartbeat_limit": 0.0625,
+        "lean_error": 0.0625,
+        "other": 0.0625,
+        "rejected": 0.0625,
+        "syntax_error": 0.0625,
+        "timeout": 0.0625,
+        "type_mismatch": 0.0625,
+        "unknown_identifier": 0.0625,
+        "unsolved_goals": 0.4375
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.0625,
+        "heartbeat_limit": 0.0625,
+        "lean_error": 0.4375,
+        "other": 0.0625,
+        "rejected": 0.0625,
+        "syntax_error": 0.0625,
+        "timeout": 0.0625,
+        "type_mismatch": 0.0625,
+        "unknown_identifier": 0.0625,
+        "unsolved_goals": 0.0625
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "omega",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.0625,
+        "heartbeat_limit": 0.0625,
+        "lean_error": 0.4375,
+        "other": 0.0625,
+        "rejected": 0.0625,
+        "syntax_error": 0.0625,
+        "timeout": 0.0625,
+        "type_mismatch": 0.0625,
+        "unknown_identifier": 0.0625,
+        "unsolved_goals": 0.0625
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "linarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.0625,
+        "heartbeat_limit": 0.0625,
+        "lean_error": 0.4375,
+        "other": 0.0625,
+        "rejected": 0.0625,
+        "syntax_error": 0.0625,
+        "timeout": 0.0625,
+        "type_mismatch": 0.0625,
+        "unknown_identifier": 0.0625,
+        "unsolved_goals": 0.0625
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "nlinarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "linarith",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.09090909090909091,
+        "heartbeat_limit": 0.09090909090909091,
+        "lean_error": 0.18181818181818182,
+        "other": 0.09090909090909091,
+        "rejected": 0.09090909090909091,
+        "syntax_error": 0.09090909090909091,
+        "timeout": 0.09090909090909091,
+        "type_mismatch": 0.09090909090909091,
+        "unknown_identifier": 0.09090909090909091,
+        "unsolved_goals": 0.09090909090909091
+      }
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "prove",
+        true,
+        null
+      ],
+      "value": {
+        "failed": 0.07692307692307693,
+        "heartbeat_limit": 0.07692307692307693,
+        "lean_error": 0.3076923076923077,
+        "other": 0.07692307692307693,
+        "rejected": 0.07692307692307693,
+        "syntax_error": 0.07692307692307693,
+        "timeout": 0.07692307692307693,
+        "type_mismatch": 0.07692307692307693,
+        "unknown_identifier": 0.07692307692307693,
+        "unsolved_goals": 0.07692307692307693
+      }
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.09090909090909091,
+        "heartbeat_limit": 0.09090909090909091,
+        "lean_error": 0.18181818181818182,
+        "other": 0.09090909090909091,
+        "rejected": 0.09090909090909091,
+        "syntax_error": 0.09090909090909091,
+        "timeout": 0.09090909090909091,
+        "type_mismatch": 0.09090909090909091,
+        "unknown_identifier": 0.09090909090909091,
+        "unsolved_goals": 0.09090909090909091
+      }
+    },
+    {
+      "key": [
+        "nat/closed",
+        "nlinarith",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.09090909090909091,
+        "heartbeat_limit": 0.09090909090909091,
+        "lean_error": 0.18181818181818182,
+        "other": 0.09090909090909091,
+        "rejected": 0.09090909090909091,
+        "syntax_error": 0.09090909090909091,
+        "timeout": 0.09090909090909091,
+        "type_mismatch": 0.09090909090909091,
+        "unknown_identifier": 0.09090909090909091,
+        "unsolved_goals": 0.09090909090909091
+      }
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "prove",
+        true,
+        null
+      ],
+      "value": {
+        "failed": 0.09090909090909091,
+        "heartbeat_limit": 0.09090909090909091,
+        "lean_error": 0.18181818181818182,
+        "other": 0.09090909090909091,
+        "rejected": 0.09090909090909091,
+        "syntax_error": 0.09090909090909091,
+        "timeout": 0.09090909090909091,
+        "type_mismatch": 0.09090909090909091,
+        "unknown_identifier": 0.09090909090909091,
+        "unsolved_goals": 0.09090909090909091
+      }
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.09090909090909091,
+        "heartbeat_limit": 0.09090909090909091,
+        "lean_error": 0.18181818181818182,
+        "other": 0.09090909090909091,
+        "rejected": 0.09090909090909091,
+        "syntax_error": 0.09090909090909091,
+        "timeout": 0.09090909090909091,
+        "type_mismatch": 0.09090909090909091,
+        "unknown_identifier": 0.09090909090909091,
+        "unsolved_goals": 0.09090909090909091
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "norm_num",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "omega",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "linarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "nlinarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "norm_num",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.07692307692307693,
+        "heartbeat_limit": 0.07692307692307693,
+        "lean_error": 0.07692307692307693,
+        "other": 0.07692307692307693,
+        "rejected": 0.07692307692307693,
+        "syntax_error": 0.07692307692307693,
+        "timeout": 0.07692307692307693,
+        "type_mismatch": 0.07692307692307693,
+        "unknown_identifier": 0.07692307692307693,
+        "unsolved_goals": 0.3076923076923077
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "norm_num",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.09090909090909091,
+        "heartbeat_limit": 0.09090909090909091,
+        "lean_error": 0.09090909090909091,
+        "other": 0.09090909090909091,
+        "rejected": 0.09090909090909091,
+        "syntax_error": 0.09090909090909091,
+        "timeout": 0.09090909090909091,
+        "type_mismatch": 0.09090909090909091,
+        "unknown_identifier": 0.09090909090909091,
+        "unsolved_goals": 0.18181818181818182
+      }
+    },
+    {
+      "key": [
+        "*",
+        "norm_num",
+        "prove",
+        true,
+        null
+      ],
+      "value": {
+        "failed": 0.06666666666666667,
+        "heartbeat_limit": 0.06666666666666667,
+        "lean_error": 0.06666666666666667,
+        "other": 0.06666666666666667,
+        "rejected": 0.06666666666666667,
+        "syntax_error": 0.06666666666666667,
+        "timeout": 0.06666666666666667,
+        "type_mismatch": 0.06666666666666667,
+        "unknown_identifier": 0.06666666666666667,
+        "unsolved_goals": 0.4
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "norm_num",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "omega",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "disprove",
+        true,
+        null
+      ],
+      "value": {
+        "failed": 0.07142857142857142,
+        "heartbeat_limit": 0.07142857142857142,
+        "lean_error": 0.35714285714285715,
+        "other": 0.07142857142857142,
+        "rejected": 0.07142857142857142,
+        "syntax_error": 0.07142857142857142,
+        "timeout": 0.07142857142857142,
+        "type_mismatch": 0.07142857142857142,
+        "unknown_identifier": 0.07142857142857142,
+        "unsolved_goals": 0.07142857142857142
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "omega",
+        "disprove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "disprove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "linarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "disprove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "linarith",
+        "disprove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "disprove",
+        true,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "nlinarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "disprove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "nat/quantified",
+        "nlinarith",
+        "disprove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "nlinarith",
+        "disprove",
+        true,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "norm_num",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "norm_num",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.07142857142857142,
+        "heartbeat_limit": 0.07142857142857142,
+        "lean_error": 0.07142857142857142,
+        "other": 0.07142857142857142,
+        "rejected": 0.07142857142857142,
+        "syntax_error": 0.07142857142857142,
+        "timeout": 0.07142857142857142,
+        "type_mismatch": 0.07142857142857142,
+        "unknown_identifier": 0.07142857142857142,
+        "unsolved_goals": 0.35714285714285715
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "prove",
+        true,
+        null
+      ],
+      "value": {
+        "failed": 0.0625,
+        "heartbeat_limit": 0.0625,
+        "lean_error": 0.4375,
+        "other": 0.0625,
+        "rejected": 0.0625,
+        "syntax_error": 0.0625,
+        "timeout": 0.0625,
+        "type_mismatch": 0.0625,
+        "unknown_identifier": 0.0625,
+        "unsolved_goals": 0.0625
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.07142857142857142,
+        "heartbeat_limit": 0.07142857142857142,
+        "lean_error": 0.35714285714285715,
+        "other": 0.07142857142857142,
+        "rejected": 0.07142857142857142,
+        "syntax_error": 0.07142857142857142,
+        "timeout": 0.07142857142857142,
+        "type_mismatch": 0.07142857142857142,
+        "unknown_identifier": 0.07142857142857142,
+        "unsolved_goals": 0.07142857142857142
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "omega",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "omega",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.07142857142857142,
+        "heartbeat_limit": 0.07142857142857142,
+        "lean_error": 0.35714285714285715,
+        "other": 0.07142857142857142,
+        "rejected": 0.07142857142857142,
+        "syntax_error": 0.07142857142857142,
+        "timeout": 0.07142857142857142,
+        "type_mismatch": 0.07142857142857142,
+        "unknown_identifier": 0.07142857142857142,
+        "unsolved_goals": 0.07142857142857142
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "linarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.07142857142857142,
+        "heartbeat_limit": 0.07142857142857142,
+        "lean_error": 0.35714285714285715,
+        "other": 0.07142857142857142,
+        "rejected": 0.07142857142857142,
+        "syntax_error": 0.07142857142857142,
+        "timeout": 0.07142857142857142,
+        "type_mismatch": 0.07142857142857142,
+        "unknown_identifier": 0.07142857142857142,
+        "unsolved_goals": 0.07142857142857142
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "nlinarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.07142857142857142,
+        "heartbeat_limit": 0.07142857142857142,
+        "lean_error": 0.35714285714285715,
+        "other": 0.07142857142857142,
+        "rejected": 0.07142857142857142,
+        "syntax_error": 0.07142857142857142,
+        "timeout": 0.07142857142857142,
+        "type_mismatch": 0.07142857142857142,
+        "unknown_identifier": 0.07142857142857142,
+        "unsolved_goals": 0.07142857142857142
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "norm_num",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "omega",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "disprove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "omega",
+        "disprove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "linarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "nlinarith",
+        "prove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "norm_num",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "omega",
+        "prove",
+        true,
+        false
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "omega",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "linarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/closed",
+        "nlinarith",
+        "disprove",
+        false,
+        null
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "norm_num",
+        "prove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "norm_num",
+        "prove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.08333333333333333,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.25
+      }
+    },
+    {
+      "key": [
+        "*",
+        "omega",
+        "prove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "omega",
+        "prove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "*",
+        "linarith",
+        "prove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    },
+    {
+      "key": [
+        "real/quantified",
+        "linarith",
+        "prove",
+        true,
+        true
+      ],
+      "value": {
+        "failed": 0.08333333333333333,
+        "heartbeat_limit": 0.08333333333333333,
+        "lean_error": 0.25,
+        "other": 0.08333333333333333,
+        "rejected": 0.08333333333333333,
+        "syntax_error": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "type_mismatch": 0.08333333333333333,
+        "unknown_identifier": 0.08333333333333333,
+        "unsolved_goals": 0.08333333333333333
+      }
+    }
+  ]
+}

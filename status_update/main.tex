@@ -1,0 +1,87 @@
+\documentclass[twoside,11pt]{article}
+
+\usepackage{aa228-jmlr2e}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{cleveref}
+\usepackage{subcaption}
+
+% Compact vertical spacing; retain the course margins and 11pt body text.
+\setlength{\beforetitskip}{0pt}
+\setlength{\aftertitskip}{0pt}
+\makeatletter
+\renewcommand{\section}{\@startsiction{section}{1}{\z@}{-0.12in}{0.06in}
+  {\large\bf\raggedright}}
+\makeatother
+
+\begin{document}
+
+\title{Status Update: Adaptive Compute Allocation\\for Proving and Disproving Lean Statements}
+\newcommand{\shorttitle}{Adaptive Compute Allocation}
+\name{Sophie Li}
+\email{sophielg@stanford.edu}
+\name{Mia Xiao}
+\email{miaxiao@stanford.edu}
+\maketitle
+
+\section{Problem and Approach}
+A failed proof attempt may reflect a false statement or a difficult proof.
+Our agent chooses which statement and tool to try next to resolve as many
+statements as possible within a budget. We model truth and difficulty as hidden
+information in a POMDP and compare greedy decisions with planning through POMCP.
+
+\section{Progress and Preliminary Results}
+We built a Python pipeline to run Lean tools and replay recorded results and
+runtimes. Greedy, Thompson, and POMCP policies are implemented, and we fixed
+planning-budget overruns. Lean Workbook is downloaded; LLM testing is pending.
+
+Each run allocates 12 tool attempts across the same 12 handwritten
+problems. Entries are problems proved or disproved, averaged over five
+runs, hence the decimals. Columns specify how many separate training problems
+supplied prior tool results; methods share these results within each column.
+Training attempts are outside the test budget. Our recorded tools can resolve
+11 of the 12 test problems.
+
+\smallskip
+\noindent\hfill
+\begin{tabular}{lccc}
+\hline
+Method & \shortstack{No training\\problems} & \shortstack{8 training\\problems} & \shortstack{32 training\\problems} \\
+\hline
+Greedy, fixed tool estimates & 2.8 & 8.0 & 10.6 \\
+Greedy, updates tool estimates & \textbf{5.0} & \textbf{9.2} & \textbf{10.8} \\
+POMCP, plans ahead & 4.2 & 6.4 & 7.6 \\
+\hline
+\end{tabular}
+\hfill\null\par
+\smallskip
+
+The greedy rows differ only in whether tool estimates update after attempts.
+Updating helps more without prior data (2.8 to 5.0) than with 32 training problems
+(10.6 to 10.8). POMCP updates statement beliefs, not shared tool rates, and loses
+to online greedy here. This small, reused set has predictable links between
+problem type and truth; broader testing is needed.
+
+\section{Revised Timeline to Completion}
+\noindent November 16--22: Collect fresh true/false problems within each
+type and reserve a test set. Pilot an LLM prover if compute permits;
+otherwise focus on symbolic tools.
+
+\noindent November 23--27: Add tool-rate learning to POMCP and test
+whether Lean's error messages help beyond success/failure. Freeze policies
+and evaluation settings.
+
+\noindent November 28--December 1: Evaluate on the reserved test set
+at several budgets, including an oracle that knows outcomes in advance.
+Report training costs, planning time, and failures.
+
+\noindent December 2--4: Finish figures and writing, check reproducibility,
+review together, and submit by December 4.
+
+\smallskip
+\noindent AI disclosure: We used OpenAI Codex to help install Lean and set up
+the Python pipeline. We steered the direction of the experiments ourselves, coming up with the policies to compare and drafted this report.
+
+\end{document}

@@ -1,0 +1,228 @@
+{
+  "config": {
+    "statements": [
+      {
+        "id": "pomdp_test_00",
+        "proposition": "(13 : ℕ) * 7 = 91",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "pomdp_test_01",
+        "proposition": "(19 : ℕ) % 4 = 2",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "pomdp_test_02",
+        "proposition": "∀ n : ℕ, n + 3 ≤ 2 * n + 5",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "pomdp_test_03",
+        "proposition": "∀ x y : ℝ, x + 2 ≤ y → x ≤ y",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "pomdp_test_04",
+        "proposition": "∀ x : ℝ, 0 ≤ (x - 3) ^ 2",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "pomdp_test_05",
+        "proposition": "∀ x : ℝ, 1 ≤ x ^ 2",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "pomdp_test_06",
+        "proposition": "∀ n : ℕ, (4 * n + 3) % 4 = 3",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "pomdp_test_07",
+        "proposition": "∀ x y : ℝ, (x + y) * (x - y) = x ^ 2 - y ^ 2",
+        "source": "handwritten_pomdp_pilot",
+        "source_revision": "v1",
+        "source_split": "",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "workbook_4265",
+        "proposition": "∀ (z ω : ℂ) (hz : ‖z‖ = 1) (hω : ‖ω - 1‖ = 1), 2 ≤ ‖2 * z - 1‖ ^ 2 + ‖2 * ω - 1‖ ^ 2 ∧ ‖2 * z - 1‖ ^ 2 + ‖2 * ω - 1‖ ^ 2 ≤ 18",
+        "source": "internlm/Lean-Workbook",
+        "source_revision": "2e066e310b2c6d2c27616927ae131f82901c8f1c",
+        "source_split": "lean_workbook",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      },
+      {
+        "id": "workbook_117827",
+        "proposition": "∀ (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c), (Real.sqrt (1 + b / a) + Real.sqrt (1 + c / b) + Real.sqrt (1 + a / c)) ≥ 3 * Real.sqrt 2",
+        "source": "internlm/Lean-Workbook",
+        "source_revision": "2e066e310b2c6d2c27616927ae131f82901c8f1c",
+        "source_split": "lean_workbook_plus",
+        "split": "test",
+        "imports": [
+          "Mathlib"
+        ],
+        "opens": [
+          "BigOperators",
+          "Real",
+          "Topology",
+          "Rat"
+        ]
+      }
+    ],
+    "actions": [
+      [
+        "norm_num",
+        "prove"
+      ],
+      [
+        "norm_num",
+        "disprove"
+      ],
+      [
+        "omega",
+        "prove"
+      ],
+      [
+        "omega",
+        "disprove"
+      ],
+      [
+        "linarith",
+        "prove"
+      ],
+      [
+        "linarith",
+        "disprove"
+      ],
+      [
+        "nlinarith",
+        "prove"
+      ],
+      [
+        "nlinarith",
+        "disprove"
+      ]
+    ],
+    "environment": {
+      "lean_toolchain": "leanprover/lean4:v4.8.0-rc1",
+      "mathlib_revision": "db651742f2c631e5b8525e9aabcf3d61ed094a4a",
+      "python_executable": "/opt/miniconda3/envs/cs238/bin/python",
+      "python_version": "3.12.15",
+      "verification_mode": "whole proof; axiom audit (backend logged per attempt)",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "repl_revision": "6d5b2c3dbfe7f8619d264bbc473ae13ac4aacf17"
+    },
+    "timeout_s": 5,
+    "heartbeats": 200000
+  },
+  "sha256": "7a4a625da704150ef9d24f16a48babcb9c7ee6d27d025c6e50d48827a3771566",
+  "shared_setup_s": 30.97948983311653,
+  "complete": true
+}

@@ -1,0 +1,7146 @@
+{
+  "manifest": {
+    "regimes": {
+      "none": 0,
+      "small": 8,
+      "all": 32
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "methods": [
+      "uniform",
+      "tool_frozen",
+      "tool_online_greedy",
+      "tool_thompson",
+      "statement_frozen",
+      "statement_online",
+      "pomcp"
+    ],
+    "budgets": [
+      [
+        "attempts",
+        8
+      ],
+      [
+        "attempts",
+        12
+      ],
+      [
+        "seconds",
+        5
+      ],
+      [
+        "seconds",
+        15
+      ]
+    ],
+    "small_sampling": "uniform target sample, Random(1000+seed), no outcome stratification",
+    "prior_note": "Tool rates Beta(1,1), mean time pseudo-observation 0.05s. Statement model: truth 0.5, conditional success uniform grid; 0.05s unseen cost. Hand-set assumptions, not measured zero-data knowledge.",
+    "fairness": "Same raw training rows, target and action orders, and episode budget per paired block. Matched frozen/updating pairs share identical initial estimates; tool-rate and latent-statement families have different model assumptions.",
+    "objective": "Success probability for call budgets; success per estimated mean duration for seconds budgets. All policy/update time charged in seconds mode.",
+    "pomcp": {
+      "simulations_cap": 256,
+      "max_depth": 6,
+      "max_planning_s": 0.1,
+      "planning_fraction": 0.1,
+      "reserve_quantile": 0.8,
+      "allow_abandon": true,
+      "progressive_widening": false
+    },
+    "budget_note": "Equal deployment budgets within each regime. Offline collection reported separately; no free calibration for zero-data agents. No cross-episode online memory.",
+    "evaluation_note": "Existing cohorts reused, not fresh holdouts. Five small-subset/order/search seeds confounded by design; descriptive paired pilot only.",
+    "source_and_data_sha256": {
+      "src/lean_budgeting/__init__.py": "69091ec32f53d3d1296895b25cdf44803c4be1cc509b934baebf934499e6107b",
+      "src/lean_budgeting/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "src/lean_budgeting/allocation.py": "6b2ba081d758d358ab8b9e60c34dd8dc274e2ee0934e5a248bcd34a9f25597d2",
+      "src/lean_budgeting/cli.py": "07bca236272c5d837d38a7c3731bf03fa8ca2b4322a9b88d40b11b0997f6fd8b",
+      "src/lean_budgeting/data.py": "870573f0c7966240f89e5085449a4389512887ed3f5fc3d7784d677176893e43",
+      "src/lean_budgeting/learning.py": "893901327718f8b785b26e78d200d111133d868a108f1114c2c3c536a6f026ee",
+      "src/lean_budgeting/pomcp.py": "5b3e7f44a37ff0c349123febc556d18aab52de9b6b4a1418f855a9d715c45ef7",
+      "src/lean_budgeting/pomdp_model.py": "f01bd89b358cc5df0f0895db5c15d25629e89b63bc4144e2f042b4eabdc789e7",
+      "src/lean_budgeting/schema.py": "e3364878565df4e0f63a871ffe86a93160b55c4ad91d284ebf628527f5eed78e",
+      "src/lean_budgeting/session.py": "41596242deb0e698bb54b271166027ae53e0e855187004771941107d44fd8b47",
+      "src/lean_budgeting/verifier.py": "115d7b45fcefa3f1f248fae251a3fd1f6848d5358e068e2bc1eb89cfb6ba9c16",
+      "src/lean_budgeting/workers.py": "856f130fa4e6d0fc864af7d3af4f4cb09d9f885b6a58f80976c5b681dd289265",
+      "scripts/learning_comparison.py": "39883dd5c09c6fd5548299f0eb59c4cc025e96df850421824288c7c5519bf4f5",
+      "results/allocation_pilot/attempts.jsonl": "27cd1dc99a601fbb951a1d2dacb66e8d27460292a03e933bd4082356a5f209b2",
+      "results/planner_revision/attempts.jsonl": "dcaa20944fc7821d9bf639f6537fb635a587b474d87c9a3e16f5b2079388470f",
+      "results/pomdp_pilot/attempts.jsonl": "0a9a7e8c4fe7923ffe21427aa878e806a3e3c142d30f55867f00e5b6978324b3"
+    },
+    "starting_information": [
+      {
+        "regime": "none",
+        "seed": 0,
+        "training_ids": [],
+        "training_attempts": 0,
+        "offline_warm_check_s": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21",
+        "model_fit": {
+          "training_rows": 0,
+          "certified_truth_labels": 0,
+          "true_labels": 0,
+          "false_labels": 0,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.5,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.5,
+            0.5
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "none",
+        "seed": 1,
+        "training_ids": [],
+        "training_attempts": 0,
+        "offline_warm_check_s": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21",
+        "model_fit": {
+          "training_rows": 0,
+          "certified_truth_labels": 0,
+          "true_labels": 0,
+          "false_labels": 0,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.5,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.5,
+            0.5
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "none",
+        "seed": 2,
+        "training_ids": [],
+        "training_attempts": 0,
+        "offline_warm_check_s": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21",
+        "model_fit": {
+          "training_rows": 0,
+          "certified_truth_labels": 0,
+          "true_labels": 0,
+          "false_labels": 0,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.5,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.5,
+            0.5
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "none",
+        "seed": 3,
+        "training_ids": [],
+        "training_attempts": 0,
+        "offline_warm_check_s": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21",
+        "model_fit": {
+          "training_rows": 0,
+          "certified_truth_labels": 0,
+          "true_labels": 0,
+          "false_labels": 0,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.5,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.5,
+            0.5
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "none",
+        "seed": 4,
+        "training_ids": [],
+        "training_attempts": 0,
+        "offline_warm_check_s": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21",
+        "model_fit": {
+          "training_rows": 0,
+          "certified_truth_labels": 0,
+          "true_labels": 0,
+          "false_labels": 0,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.5,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.5,
+            0.5
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "small",
+        "seed": 0,
+        "training_ids": [
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_14",
+          "revision_train_05",
+          "revision_train_08",
+          "revision_train_11"
+        ],
+        "training_attempts": 64,
+        "offline_warm_check_s": 11.230760913342237,
+        "model_signature": "9d5222a941bdb8c9026866dd43315488d0ec4de943fb028d461cb348b2a098b6",
+        "model_fit": {
+          "training_rows": 64,
+          "certified_truth_labels": 7,
+          "true_labels": 5,
+          "false_labels": 2,
+          "unresolved_truth_excluded_from_conditional_fit": 1,
+          "truth_prior": 0.6499999999999999,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.6,
+            0.7
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "small",
+        "seed": 1,
+        "training_ids": [
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_06",
+          "controlled_train_12",
+          "revision_train_01",
+          "revision_train_08",
+          "revision_train_11",
+          "revision_train_14"
+        ],
+        "training_attempts": 64,
+        "offline_warm_check_s": 9.242852747207507,
+        "model_signature": "1cda0f48cd343d23b3ddf627bf5796ed77cab785beb5a0123a0c8b83410b1df3",
+        "model_fit": {
+          "training_rows": 64,
+          "certified_truth_labels": 8,
+          "true_labels": 5,
+          "false_labels": 3,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.6,
+          "truth_prior_source": "all_training_certificates",
+          "training_prevalence_identification_bounds": [
+            0.6,
+            0.6
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "small",
+        "seed": 2,
+        "training_ids": [
+          "controlled_train_04",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_15",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_14"
+        ],
+        "training_attempts": 64,
+        "offline_warm_check_s": 10.97703133453615,
+        "model_signature": "6059228ae2a3f67126dd57f454e749ae051ce963e68cb60afc3d5ce6ab73f1d9",
+        "model_fit": {
+          "training_rows": 64,
+          "certified_truth_labels": 8,
+          "true_labels": 5,
+          "false_labels": 3,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.6,
+          "truth_prior_source": "all_training_certificates",
+          "training_prevalence_identification_bounds": [
+            0.6,
+            0.6
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "small",
+        "seed": 3,
+        "training_ids": [
+          "controlled_train_07",
+          "controlled_train_11",
+          "controlled_train_14",
+          "revision_train_01",
+          "revision_train_07",
+          "revision_train_10",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 64,
+        "offline_warm_check_s": 15.026022419333458,
+        "model_signature": "a3a080cf47c717a2ed5e9c9400e928b0b2402333446f64b4f01c2a3c007f4886",
+        "model_fit": {
+          "training_rows": 64,
+          "certified_truth_labels": 8,
+          "true_labels": 4,
+          "false_labels": 4,
+          "unresolved_truth_excluded_from_conditional_fit": 0,
+          "truth_prior": 0.5,
+          "truth_prior_source": "all_training_certificates",
+          "training_prevalence_identification_bounds": [
+            0.5,
+            0.5
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "small",
+        "seed": 4,
+        "training_ids": [
+          "controlled_train_03",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_03",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_10"
+        ],
+        "training_attempts": 64,
+        "offline_warm_check_s": 12.768699417356402,
+        "model_signature": "b2b99f8640563318a8a3ab85506931226c55ae34fc90709f9c26aaccd33b9767",
+        "model_fit": {
+          "training_rows": 64,
+          "certified_truth_labels": 6,
+          "true_labels": 5,
+          "false_labels": 1,
+          "unresolved_truth_excluded_from_conditional_fit": 2,
+          "truth_prior": 0.7,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.6,
+            0.8
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "all",
+        "seed": 0,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "offline_warm_check_s": 46.437004327075556,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64",
+        "model_fit": {
+          "training_rows": 256,
+          "certified_truth_labels": 30,
+          "true_labels": 21,
+          "false_labels": 9,
+          "unresolved_truth_excluded_from_conditional_fit": 2,
+          "truth_prior": 0.6764705882352942,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.6470588235294118,
+            0.7058823529411765
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "all",
+        "seed": 1,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "offline_warm_check_s": 46.437004327075556,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64",
+        "model_fit": {
+          "training_rows": 256,
+          "certified_truth_labels": 30,
+          "true_labels": 21,
+          "false_labels": 9,
+          "unresolved_truth_excluded_from_conditional_fit": 2,
+          "truth_prior": 0.6764705882352942,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.6470588235294118,
+            0.7058823529411765
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "all",
+        "seed": 2,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "offline_warm_check_s": 46.437004327075556,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64",
+        "model_fit": {
+          "training_rows": 256,
+          "certified_truth_labels": 30,
+          "true_labels": 21,
+          "false_labels": 9,
+          "unresolved_truth_excluded_from_conditional_fit": 2,
+          "truth_prior": 0.6764705882352942,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.6470588235294118,
+            0.7058823529411765
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "all",
+        "seed": 3,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "offline_warm_check_s": 46.437004327075556,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64",
+        "model_fit": {
+          "training_rows": 256,
+          "certified_truth_labels": 30,
+          "true_labels": 21,
+          "false_labels": 9,
+          "unresolved_truth_excluded_from_conditional_fit": 2,
+          "truth_prior": 0.6764705882352942,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.6470588235294118,
+            0.7058823529411765
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      },
+      {
+        "regime": "all",
+        "seed": 4,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "offline_warm_check_s": 46.437004327075556,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64",
+        "model_fit": {
+          "training_rows": 256,
+          "certified_truth_labels": 30,
+          "true_labels": 21,
+          "false_labels": 9,
+          "unresolved_truth_excluded_from_conditional_fit": 2,
+          "truth_prior": 0.6764705882352942,
+          "truth_prior_source": "bounded_partial_training_labels",
+          "training_prevalence_identification_bounds": [
+            0.6470588235294118,
+            0.7058823529411765
+          ],
+          "grid_size": 21,
+          "feedback_enabled": true,
+          "feature_applicability": true,
+          "feature_families": [
+            "modular",
+            "polynomial",
+            "special_functions",
+            "linear"
+          ],
+          "feature_prior_strength": 4
+        }
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mean_certified": 0.6,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 4.4132350012660027e-05,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 5,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mean_certified": 0.6,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.0002995925024151802,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 5,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        3,
+        4,
+        1,
+        3,
+        0
+      ],
+      "mean_certified": 2.2,
+      "sd_certified": 1.469693845669907,
+      "mean_policy_s": 0.0003184662200510502,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        5,
+        3,
+        3,
+        2,
+        1
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 1.3266499161421599,
+      "mean_policy_s": 0.0003910828847438097,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "mean_certified": 1.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0009838499128818512,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        2,
+        2,
+        3,
+        1,
+        1
+      ],
+      "mean_certified": 1.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0011638091877102853,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        3,
+        3,
+        2,
+        3,
+        0
+      ],
+      "mean_certified": 2.2,
+      "sd_certified": 1.1661903789690602,
+      "mean_policy_s": 0.8344985081348568,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 1.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.06521739130434782,
+      "mean_simulations": 145.17391304347825
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mean_certified": 0.6,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 4.260768182575703e-05,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 5,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        3,
+        6,
+        4,
+        4,
+        3
+      ],
+      "mean_certified": 4,
+      "sd_certified": 1.0954451150103321,
+      "mean_policy_s": 0.0002659654710441828,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        3,
+        6,
+        3,
+        4,
+        3
+      ],
+      "mean_certified": 3.8,
+      "sd_certified": 1.1661903789690602,
+      "mean_policy_s": 0.0002726090606302023,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        3,
+        4,
+        5,
+        3,
+        3
+      ],
+      "mean_certified": 3.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.0005065751727670431,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        5,
+        4,
+        4,
+        1,
+        4
+      ],
+      "mean_certified": 3.6,
+      "sd_certified": 1.3564659966250536,
+      "mean_policy_s": 0.0014000251889228822,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        5,
+        4,
+        5,
+        3,
+        3
+      ],
+      "mean_certified": 4,
+      "sd_certified": 0.8944271909999159,
+      "mean_policy_s": 0.0014317326713353395,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        3,
+        3,
+        3,
+        4,
+        3
+      ],
+      "mean_certified": 3.2,
+      "sd_certified": 0.4,
+      "mean_policy_s": 0.8245542998891324,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.6,
+      "mean_abandoned": 1,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.044444444444444446,
+      "mean_simulations": 146.2888888888889
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mean_certified": 0.6,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 4.444117657840252e-05,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 5,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "mean_certified": 6,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00022526574321091175,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "mean_certified": 6,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0002565754111856222,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        6,
+        7,
+        5,
+        5,
+        6
+      ],
+      "mean_certified": 5.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.00040669119916856287,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "mean_certified": 5,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0009509492665529251,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "mean_certified": 5,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00110405795276165,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        5,
+        5,
+        5,
+        3,
+        5
+      ],
+      "mean_certified": 4.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.7807141670957207,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.2,
+      "mean_abandoned": 1.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.043478260869565216,
+      "mean_simulations": 163.80434782608697
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "mean_certified": 1.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 7.062386721372605e-05,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 7.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "mean_certified": 1.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.0004805409349501133,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 7.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        4,
+        4,
+        1,
+        5,
+        0
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 1.9390719429665315,
+      "mean_policy_s": 0.0004010165110230446,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        6,
+        5,
+        3,
+        2,
+        2
+      ],
+      "mean_certified": 3.6,
+      "sd_certified": 1.624807680927192,
+      "mean_policy_s": 0.0004938514903187752,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 5.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        2,
+        3,
+        0,
+        2,
+        2
+      ],
+      "mean_certified": 1.8,
+      "sd_certified": 0.9797958971132712,
+      "mean_policy_s": 0.0015434418804943562,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        4,
+        4,
+        4,
+        2,
+        2
+      ],
+      "mean_certified": 3.2,
+      "sd_certified": 0.9797958971132712,
+      "mean_policy_s": 0.0016657412517815829,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        2,
+        3,
+        4,
+        2,
+        2
+      ],
+      "mean_certified": 2.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 1.1340651333797722,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4.6,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 131.5
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "mean_certified": 1.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 5.374131724238396e-05,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 7.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        6,
+        7,
+        6,
+        7,
+        5
+      ],
+      "mean_certified": 6.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0003046082798391581,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        5,
+        7,
+        6,
+        7,
+        6
+      ],
+      "mean_certified": 6.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.00032888222485780714,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        4,
+        6,
+        7,
+        5,
+        5
+      ],
+      "mean_certified": 5.4,
+      "sd_certified": 1.019803902718557,
+      "mean_policy_s": 0.0005867825821042061,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        6,
+        7,
+        6,
+        1,
+        6
+      ],
+      "mean_certified": 5.2,
+      "sd_certified": 2.1354156504062622,
+      "mean_policy_s": 0.0012978321406990289,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        6,
+        7,
+        6,
+        5
+      ],
+      "mean_certified": 6.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0015798247419297694,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        5,
+        4,
+        5,
+        2,
+        6
+      ],
+      "mean_certified": 4.4,
+      "sd_certified": 1.3564659966250536,
+      "mean_policy_s": 1.1314230255782605,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.8,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.08064516129032258,
+      "mean_simulations": 131.38709677419354
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "mean_certified": 1.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 5.5884290486574176e-05,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 7.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00024984898045659064,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 1.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0002833675593137741,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 1.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0004207170568406582,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 1.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0010265263728797436,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0014396916609257459,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 1,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        7,
+        7,
+        5,
+        6,
+        6
+      ],
+      "mean_certified": 6.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 1.061123682744801,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.8,
+      "mean_abandoned": 0.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.03278688524590164,
+      "mean_simulations": 148.39344262295083
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.00011693434789776802,
+      "mean_calls": 31.8,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.0009550995193421841,
+      "mean_calls": 31.8,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0008567090146243573,
+      "mean_calls": 30.8,
+      "mean_wrong_direction_calls": 12,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "mean_certified": 6.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 0.0010822173673659563,
+      "mean_calls": 28.6,
+      "mean_wrong_direction_calls": 9.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.0032835963647812605,
+      "mean_calls": 31.8,
+      "mean_wrong_direction_calls": 14,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.002741986559703946,
+      "mean_calls": 27.4,
+      "mean_wrong_direction_calls": 9,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        5,
+        3,
+        3,
+        5,
+        5
+      ],
+      "mean_certified": 4.2,
+      "sd_certified": 0.9797958971132712,
+      "mean_policy_s": 1.9049483568407595,
+      "mean_calls": 20.6,
+      "mean_wrong_direction_calls": 9.4,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.15315315315315314,
+      "mean_simulations": 87.990990990991
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.00011037597432732582,
+      "mean_calls": 31.8,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0005098660942167044,
+      "mean_calls": 21.4,
+      "mean_wrong_direction_calls": 4.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0004983012564480305,
+      "mean_calls": 20.6,
+      "mean_wrong_direction_calls": 4.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0009903378318995236,
+      "mean_calls": 26.8,
+      "mean_wrong_direction_calls": 8.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        5,
+        7
+      ],
+      "mean_certified": 6.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.004336540494114161,
+      "mean_calls": 30.6,
+      "mean_wrong_direction_calls": 12.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0035465165507048368,
+      "mean_calls": 27.4,
+      "mean_wrong_direction_calls": 8.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        6,
+        7,
+        6,
+        3,
+        7
+      ],
+      "mean_certified": 5.8,
+      "sd_certified": 1.469693845669907,
+      "mean_policy_s": 1.910799090890214,
+      "mean_calls": 22.4,
+      "mean_wrong_direction_calls": 7.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.2608695652173913,
+      "mean_simulations": 118.15652173913044
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.00023956713266670704,
+      "mean_calls": 31.8,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00041609141044318676,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0004955493845045566,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0006039427127689124,
+      "mean_calls": 18.4,
+      "mean_wrong_direction_calls": 2.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0023511261213570835,
+      "mean_calls": 19,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0022076999768614767,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 1.634262990253046,
+      "mean_calls": 20.6,
+      "mean_wrong_direction_calls": 5.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.21495327102803738,
+      "mean_simulations": 144.19626168224298
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00011746496893465519,
+      "mean_calls": 33.2,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0010397342033684255,
+      "mean_calls": 33.2,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0008012587204575539,
+      "mean_calls": 31.6,
+      "mean_wrong_direction_calls": 12,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0009931320790201425,
+      "mean_calls": 29.2,
+      "mean_wrong_direction_calls": 9.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0032226494513452053,
+      "mean_calls": 33.2,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0027929406147450208,
+      "mean_calls": 27.4,
+      "mean_wrong_direction_calls": 9,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 2.442235824465752,
+      "mean_calls": 30.6,
+      "mean_wrong_direction_calls": 11.4,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.08387096774193549,
+      "mean_simulations": 162.4
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00012986627407371998,
+      "mean_calls": 33.2,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0004827157128602266,
+      "mean_calls": 21.4,
+      "mean_wrong_direction_calls": 4.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0005053660832345485,
+      "mean_calls": 20.6,
+      "mean_wrong_direction_calls": 4.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0008729770313948392,
+      "mean_calls": 26.8,
+      "mean_wrong_direction_calls": 8.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.003624132787808776,
+      "mean_calls": 31.8,
+      "mean_wrong_direction_calls": 13,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0034604930318892003,
+      "mean_calls": 27.4,
+      "mean_wrong_direction_calls": 8.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        7,
+        6,
+        7,
+        6,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 2.039076351001859,
+      "mean_calls": 24.4,
+      "mean_wrong_direction_calls": 8.4,
+      "mean_abandoned": 0.8,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.2222222222222222,
+      "mean_simulations": 144.87301587301587
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00011263284832239152,
+      "mean_calls": 33.2,
+      "mean_wrong_direction_calls": 14.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00042083170264959333,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00039512403309345246,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0006555927451699972,
+      "mean_calls": 18.4,
+      "mean_wrong_direction_calls": 2.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.001891775196418166,
+      "mean_calls": 19,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0019271685276180505,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 6.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 1.9045997406821698,
+      "mean_calls": 26.6,
+      "mean_wrong_direction_calls": 7.6,
+      "mean_abandoned": 0.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.09701492537313433,
+      "mean_simulations": 185.88805970149255
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "mean_certified": 2.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 4.346664063632488e-05,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "mean_certified": 2.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0005756573751568794,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        3,
+        4,
+        3,
+        2,
+        4
+      ],
+      "mean_certified": 3.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.000431467080488801,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "mean_certified": 1.2,
+      "sd_certified": 0.4,
+      "mean_policy_s": 0.0006571332458406686,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 4.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 0.9797958971132712,
+      "mean_policy_s": 0.0015110252890735865,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        3,
+        4,
+        1,
+        3,
+        3
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 0.9797958971132712,
+      "mean_policy_s": 0.0015313254203647374,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        2,
+        4,
+        1,
+        2,
+        3
+      ],
+      "mean_certified": 2.4,
+      "sd_certified": 1.019803902718557,
+      "mean_policy_s": 0.8063614667858928,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.5476190476190477,
+      "mean_simulations": 107.66666666666667
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "mean_certified": 2.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 4.507461562752724e-05,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        2,
+        7,
+        6,
+        6,
+        7
+      ],
+      "mean_certified": 5.6,
+      "sd_certified": 1.8547236990991407,
+      "mean_policy_s": 0.0005166924558579922,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        6,
+        7,
+        6,
+        5,
+        7
+      ],
+      "mean_certified": 6.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0004406324587762356,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        6,
+        6,
+        5,
+        5,
+        6
+      ],
+      "mean_certified": 5.6,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.000730833737179637,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        2,
+        4,
+        2,
+        4,
+        5
+      ],
+      "mean_certified": 3.4,
+      "sd_certified": 1.2,
+      "mean_policy_s": 0.0016163074877113103,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        4,
+        6,
+        5,
+        3,
+        5
+      ],
+      "mean_certified": 4.6,
+      "sd_certified": 1.019803902718557,
+      "mean_policy_s": 0.0018899592105299234,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        5,
+        6,
+        4,
+        4,
+        6
+      ],
+      "mean_certified": 5,
+      "sd_certified": 0.8944271909999159,
+      "mean_policy_s": 0.8386405925266445,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.8,
+      "mean_abandoned": 1,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.5111111111111111,
+      "mean_simulations": 113.57777777777778
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "mean_certified": 2.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 4.183291457593441e-05,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00037299171090126037,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00041110878810286523,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        7,
+        8,
+        7,
+        6,
+        6
+      ],
+      "mean_certified": 6.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0006236840039491653,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00144919091835618,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        7,
+        7,
+        6,
+        6,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.0016031922306865454,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        6,
+        4,
+        6,
+        5,
+        4
+      ],
+      "mean_certified": 5,
+      "sd_certified": 0.8944271909999159,
+      "mean_policy_s": 0.8533616318833083,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.8,
+      "mean_abandoned": 1.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.425531914893617,
+      "mean_simulations": 128.74468085106383
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        3,
+        4,
+        2,
+        2,
+        3
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 6.661624647676944e-05,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 6.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        3,
+        4,
+        2,
+        2,
+        3
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0006799762602895498,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 6.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        5,
+        5,
+        4,
+        5,
+        6
+      ],
+      "mean_certified": 5,
+      "sd_certified": 0.6324555320336759,
+      "mean_policy_s": 0.000568866916000843,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        4,
+        2,
+        4,
+        1,
+        2
+      ],
+      "mean_certified": 2.6,
+      "sd_certified": 1.2,
+      "mean_policy_s": 0.0008586250711232424,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 6.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        4,
+        4,
+        3,
+        5,
+        4
+      ],
+      "mean_certified": 4,
+      "sd_certified": 0.6324555320336759,
+      "mean_policy_s": 0.0020441407337784766,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 5,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        4,
+        6,
+        3,
+        3,
+        5
+      ],
+      "mean_certified": 4.2,
+      "sd_certified": 1.1661903789690602,
+      "mean_policy_s": 0.002784483740106225,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        5,
+        3,
+        4,
+        4,
+        5
+      ],
+      "mean_certified": 4.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 1.2267927010543644,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4.8,
+      "mean_abandoned": 0.8,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.59375,
+      "mean_simulations": 100.25
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        3,
+        4,
+        2,
+        2,
+        3
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 7.113474421203137e-05,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 6.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        5,
+        11,
+        7,
+        7,
+        10
+      ],
+      "mean_certified": 8,
+      "sd_certified": 2.1908902300206643,
+      "mean_policy_s": 0.00053825699724257,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 0.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        9,
+        11,
+        9,
+        7,
+        10
+      ],
+      "mean_certified": 9.2,
+      "sd_certified": 1.3266499161421599,
+      "mean_policy_s": 0.0006475828588008881,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        8,
+        7,
+        8,
+        7,
+        10
+      ],
+      "mean_certified": 8,
+      "sd_certified": 1.0954451150103321,
+      "mean_policy_s": 0.0008780851028859615,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 1.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        3,
+        4,
+        4,
+        4,
+        6
+      ],
+      "mean_certified": 4.2,
+      "sd_certified": 0.9797958971132712,
+      "mean_policy_s": 0.002534373803064227,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        6,
+        6,
+        6,
+        7,
+        5
+      ],
+      "mean_certified": 6,
+      "sd_certified": 0.6324555320336759,
+      "mean_policy_s": 0.0022460005711764097,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        5,
+        8,
+        6,
+        5,
+        8
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 1.3564659966250536,
+      "mean_policy_s": 1.172816841956228,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.8,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.4603174603174603,
+      "mean_simulations": 109.4920634920635
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        3,
+        4,
+        2,
+        2,
+        3
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 6.675808690488338e-05,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 6.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        9,
+        11
+      ],
+      "mean_certified": 10.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.00045034182257950304,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 0.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        11,
+        11,
+        10,
+        11
+      ],
+      "mean_certified": 10.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 0.00047366656363010404,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 0.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        11,
+        11,
+        11,
+        10,
+        9
+      ],
+      "mean_certified": 10.4,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.0007614083122462034,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 0.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0017778916750103234,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        8,
+        8,
+        8,
+        7,
+        8
+      ],
+      "mean_certified": 7.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 0.002059807302430272,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        8,
+        7,
+        7,
+        7,
+        9
+      ],
+      "mean_certified": 7.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 1.2346685342025012,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.6,
+      "mean_abandoned": 1.8,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.3188405797101449,
+      "mean_simulations": 125.78260869565217
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        6,
+        5,
+        4,
+        6,
+        5
+      ],
+      "mean_certified": 5.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.00012122457846999168,
+      "mean_calls": 23.8,
+      "mean_wrong_direction_calls": 13.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        6,
+        5,
+        4,
+        6,
+        5
+      ],
+      "mean_certified": 5.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.00134099954739213,
+      "mean_calls": 23.8,
+      "mean_wrong_direction_calls": 13.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        6,
+        9,
+        9,
+        6,
+        9
+      ],
+      "mean_certified": 7.8,
+      "sd_certified": 1.469693845669907,
+      "mean_policy_s": 0.0011792520992457867,
+      "mean_calls": 27.2,
+      "mean_wrong_direction_calls": 11.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        8,
+        6,
+        7,
+        5,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 1.019803902718557,
+      "mean_policy_s": 0.0019820269197225572,
+      "mean_calls": 27.2,
+      "mean_wrong_direction_calls": 14,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        8,
+        6,
+        3,
+        6,
+        9
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 2.0591260281974,
+      "mean_policy_s": 0.004274675855413079,
+      "mean_calls": 20.6,
+      "mean_wrong_direction_calls": 9.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        6,
+        7,
+        6,
+        5,
+        9
+      ],
+      "mean_certified": 6.6,
+      "sd_certified": 1.3564659966250536,
+      "mean_policy_s": 0.004113161005079746,
+      "mean_calls": 20.2,
+      "mean_wrong_direction_calls": 8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        4,
+        5,
+        2,
+        4,
+        5
+      ],
+      "mean_certified": 4,
+      "sd_certified": 1.0954451150103321,
+      "mean_policy_s": 1.4634996746666729,
+      "mean_calls": 14.6,
+      "mean_wrong_direction_calls": 6.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.8974358974358975,
+      "mean_simulations": 46.07692307692308
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        6,
+        5,
+        4,
+        6,
+        5
+      ],
+      "mean_certified": 5.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.00012668496929109098,
+      "mean_calls": 23.8,
+      "mean_wrong_direction_calls": 13.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        11,
+        11,
+        10,
+        10,
+        11
+      ],
+      "mean_certified": 10.6,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.0007050928194075823,
+      "mean_calls": 18.6,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        10,
+        10,
+        10,
+        11
+      ],
+      "mean_certified": 10.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.0008309497032314539,
+      "mean_calls": 20,
+      "mean_wrong_direction_calls": 4.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        8,
+        8,
+        8,
+        9,
+        10
+      ],
+      "mean_certified": 8.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.0016443423461169004,
+      "mean_calls": 25.4,
+      "mean_wrong_direction_calls": 11.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        8,
+        9,
+        6,
+        6,
+        10
+      ],
+      "mean_certified": 7.8,
+      "sd_certified": 1.6,
+      "mean_policy_s": 0.007450591819360852,
+      "mean_calls": 35.4,
+      "mean_wrong_direction_calls": 22.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        9,
+        8,
+        7,
+        7,
+        8
+      ],
+      "mean_certified": 7.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.006564641976729036,
+      "mean_calls": 28.6,
+      "mean_wrong_direction_calls": 14,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        8,
+        7,
+        7,
+        4,
+        8
+      ],
+      "mean_certified": 6.8,
+      "sd_certified": 1.469693845669907,
+      "mean_policy_s": 2.0468935841694473,
+      "mean_calls": 20.8,
+      "mean_wrong_direction_calls": 10.8,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.6875,
+      "mean_simulations": 56.026785714285715
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        6,
+        5,
+        4,
+        6,
+        5
+      ],
+      "mean_certified": 5.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.00011997758410871029,
+      "mean_calls": 23.8,
+      "mean_wrong_direction_calls": 13.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0005342072807252407,
+      "mean_calls": 16,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0005729576572775841,
+      "mean_calls": 16,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.001112615643069148,
+      "mean_calls": 18,
+      "mean_wrong_direction_calls": 3,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mean_certified": 8,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.006349400570616126,
+      "mean_calls": 27.6,
+      "mean_wrong_direction_calls": 18,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.004520508274435997,
+      "mean_calls": 21,
+      "mean_wrong_direction_calls": 7,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        8,
+        7,
+        6,
+        8,
+        6
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.8944271909999159,
+      "mean_policy_s": 1.7596538322977722,
+      "mean_calls": 17.6,
+      "mean_wrong_direction_calls": 7.8,
+      "mean_abandoned": 0.8,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.5876288659793815,
+      "mean_simulations": 59.7319587628866
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00019753174856305123,
+      "mean_calls": 44.6,
+      "mean_wrong_direction_calls": 19.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0018686163239181042,
+      "mean_calls": 44.6,
+      "mean_wrong_direction_calls": 19.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.001309857051819563,
+      "mean_calls": 39,
+      "mean_wrong_direction_calls": 13.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.002165771462023258,
+      "mean_calls": 45,
+      "mean_wrong_direction_calls": 18.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.005820208648219705,
+      "mean_calls": 44.6,
+      "mean_wrong_direction_calls": 19.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_online",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00507652647793293,
+      "mean_calls": 37.6,
+      "mean_wrong_direction_calls": 12.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp",
+      "counts": [
+        11,
+        11,
+        11,
+        10,
+        11
+      ],
+      "mean_certified": 10.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 3.4511615491472183,
+      "mean_calls": 38.6,
+      "mean_wrong_direction_calls": 13.4,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.31794871794871793,
+      "mean_simulations": 125.2102564102564
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00017601451836526393,
+      "mean_calls": 44.6,
+      "mean_wrong_direction_calls": 19.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0008122914005070925,
+      "mean_calls": 24.8,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0008355577941983938,
+      "mean_calls": 26.4,
+      "mean_wrong_direction_calls": 4.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0017907837871462106,
+      "mean_calls": 37.4,
+      "mean_wrong_direction_calls": 14,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.008224642788991331,
+      "mean_calls": 50,
+      "mean_wrong_direction_calls": 25.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_online",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.006710982369259,
+      "mean_calls": 39.6,
+      "mean_wrong_direction_calls": 15.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 3.272415285697207,
+      "mean_calls": 38,
+      "mean_wrong_direction_calls": 16,
+      "mean_abandoned": 0.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.38219895287958117,
+      "mean_simulations": 119.5130890052356
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00018402710556983948,
+      "mean_calls": 44.6,
+      "mean_wrong_direction_calls": 19.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0005522993393242359,
+      "mean_calls": 19,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0005672837141901255,
+      "mean_calls": 19,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0010279320180416108,
+      "mean_calls": 22.8,
+      "mean_wrong_direction_calls": 3,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_frozen",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.00616373484954238,
+      "mean_calls": 37,
+      "mean_wrong_direction_calls": 18,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_online",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.004598395386710763,
+      "mean_calls": 26,
+      "mean_wrong_direction_calls": 7,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 2.7358466664329173,
+      "mean_calls": 33.8,
+      "mean_wrong_direction_calls": 11.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.30177514792899407,
+      "mean_simulations": 139.33136094674558
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        3,
+        3,
+        0,
+        2,
+        0
+      ],
+      "mean_delta": 1.6,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        5,
+        2,
+        2,
+        1,
+        1
+      ],
+      "mean_delta": 2.2,
+      "wins_ties_losses": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        2,
+        -1,
+        2,
+        -1,
+        1
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        1,
+        3,
+        0,
+        -1
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        1,
+        1,
+        -1,
+        2,
+        -1
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        -2,
+        1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.4,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -2,
+        2,
+        -1,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        1,
+        2,
+        -1
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -2,
+        -1,
+        -2,
+        1,
+        0
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "mean_delta": -0.4,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        2,
+        3,
+        0,
+        3,
+        -1
+      ],
+      "mean_delta": 1.4,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        4,
+        4,
+        2,
+        0,
+        1
+      ],
+      "mean_delta": 2.2,
+      "wins_ties_losses": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        2,
+        1,
+        2,
+        -3,
+        2
+      ],
+      "mean_delta": 0.8,
+      "wins_ties_losses": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        2,
+        1,
+        4,
+        0,
+        0
+      ],
+      "mean_delta": 1.4,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -2,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        -2,
+        -1,
+        1,
+        -2,
+        0
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -1,
+        1,
+        -2,
+        -1
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        1,
+        -1,
+        1,
+        5,
+        -1
+      ],
+      "mean_delta": 1,
+      "wins_ties_losses": [
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -2,
+        -2,
+        -2,
+        -4,
+        1
+      ],
+      "mean_delta": -1.8,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        -2,
+        -1,
+        -1
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -2,
+        -4,
+        -4,
+        -2,
+        -2
+      ],
+      "mean_delta": -2.8,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -1,
+        0,
+        -1,
+        -4,
+        0
+      ],
+      "mean_delta": -1.2,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "mean_delta": 1,
+      "wins_ties_losses": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        -1,
+        -2,
+        1,
+        -1,
+        -2
+      ],
+      "mean_delta": -1,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -2,
+        -3,
+        -1,
+        -1,
+        -3
+      ],
+      "mean_delta": -2,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        1,
+        2,
+        -1,
+        -1,
+        -1
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -1,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "mean_delta": -0.4,
+      "wins_ties_losses": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        4,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        2,
+        2,
+        3,
+        -1,
+        0
+      ],
+      "mean_delta": 1.2,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        1,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        -1,
+        -1,
+        -1
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -1,
+        -3,
+        0,
+        -1,
+        -2
+      ],
+      "mean_delta": -1.4,
+      "wins_ties_losses": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      "mean_delta": 2.2,
+      "wins_ties_losses": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        1,
+        -2,
+        2,
+        -1,
+        -1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -3,
+        0,
+        -4,
+        -4
+      ],
+      "mean_delta": -2.4,
+      "wins_ties_losses": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        2,
+        0,
+        -2,
+        1
+      ],
+      "mean_delta": 0.2,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        1,
+        -3,
+        1,
+        1,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        4,
+        0,
+        2,
+        0,
+        0
+      ],
+      "mean_delta": 1.2,
+      "wins_ties_losses": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        3,
+        -4,
+        1,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -4,
+        -1,
+        0,
+        0
+      ],
+      "mean_delta": -1.2,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        3,
+        2,
+        2,
+        3,
+        -1
+      ],
+      "mean_delta": 1.8,
+      "wins_ties_losses": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -1,
+        2,
+        0,
+        -2,
+        3
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "mean_delta": 0.2,
+      "wins_ties_losses": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "mean_delta": -0.4,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "mean_delta": 0.8,
+      "wins_ties_losses": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        4,
+        5,
+        0,
+        4
+      ],
+      "mean_delta": 2.6,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        2,
+        1,
+        3,
+        -1,
+        1
+      ],
+      "mean_delta": 1.2,
+      "wins_ties_losses": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        2,
+        -3,
+        -2,
+        -1,
+        -3
+      ],
+      "mean_delta": -1.4,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        -2,
+        1,
+        3,
+        -1,
+        0
+      ],
+      "mean_delta": 0.2,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -2,
+        -2,
+        -4,
+        -1,
+        -4
+      ],
+      "mean_delta": -2.6,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        -3,
+        -3,
+        -2,
+        -1,
+        -1
+      ],
+      "mean_delta": -2,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -3,
+        -2,
+        -2,
+        -1,
+        -1
+      ],
+      "mean_delta": -1.8,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        1,
+        -1,
+        1,
+        1,
+        -2
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -1,
+        -1,
+        0,
+        -3,
+        0
+      ],
+      "mean_delta": -1,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "mean_delta": 3,
+      "wins_ties_losses": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        -3,
+        -4,
+        -5,
+        -3,
+        -5
+      ],
+      "mean_delta": -4,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "tool_thompson",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_online",
+      "control": "statement_frozen",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    }
+  ],
+  "episodes": 840,
+  "solvable": {
+    "development": 7,
+    "reused_validation": 11
+  }
+}

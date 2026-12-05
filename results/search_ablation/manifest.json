@@ -1,0 +1,61 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "methods": [
+    "uniform",
+    "frozen_cost",
+    "belief_greedy",
+    "current",
+    "no_abandon",
+    "widening"
+  ],
+  "simulations_cap": 256,
+  "depth": 6,
+  "max_planning_s": 0.1,
+  "planning_fraction": 0.1,
+  "reserve_quantile": 0.8,
+  "widening_k": 2,
+  "widening_alpha": 0.5,
+  "widening_retains_abandonment": true,
+  "widening_formula": "min(actions, max(2, ceil(2*sqrt(node_visits+1)))) tool actions; all control actions retained",
+  "widening_direction_coverage": "best prove and best disprove then score order; rollout unchanged",
+  "model_sha256": "fd4a5687d219c21d2aa53a4a8b34d2508e8bfdbae3f7b9d9a49d90279c889494",
+  "fit": {
+    "training_rows": 256,
+    "certified_truth_labels": 30,
+    "true_labels": 21,
+    "false_labels": 9,
+    "unresolved_truth_excluded_from_conditional_fit": 2,
+    "truth_prior": 0.6764705882352942,
+    "truth_prior_source": "bounded_partial_training_labels",
+    "training_prevalence_identification_bounds": [
+      0.6470588235294118,
+      0.7058823529411765
+    ],
+    "grid_size": 21,
+    "feedback_enabled": true,
+    "feature_applicability": true,
+    "feature_families": [
+      "modular",
+      "polynomial",
+      "special_functions",
+      "linear"
+    ],
+    "feature_prior_strength": 4
+  },
+  "data_note": "Existing development and previously evaluated validation outcomes reused; no fresh holdout, no model or parameter tuning.",
+  "source_and_data_sha256": {
+    "src/lean_budgeting/pomdp_model.py": "f01bd89b358cc5df0f0895db5c15d25629e89b63bc4144e2f042b4eabdc789e7",
+    "results/planner_revision/attempts.jsonl": "dcaa20944fc7821d9bf639f6537fb635a587b474d87c9a3e16f5b2079388470f",
+    "results/allocation_pilot/attempts.jsonl": "27cd1dc99a601fbb951a1d2dacb66e8d27460292a03e933bd4082356a5f209b2",
+    "results/pomdp_pilot/attempts.jsonl": "0a9a7e8c4fe7923ffe21427aa878e806a3e3c142d30f55867f00e5b6978324b3",
+    "src/lean_budgeting/pomcp.py": "5b3e7f44a37ff0c349123febc556d18aab52de9b6b4a1418f855a9d715c45ef7",
+    "src/lean_budgeting/allocation.py": "6b2ba081d758d358ab8b9e60c34dd8dc274e2ee0934e5a248bcd34a9f25597d2",
+    "scripts/search_ablation.py": "127e9578e57492895fc44beabd87c3af9b23e606b2fcfb99e041ef9fe6708730"
+  }
+}

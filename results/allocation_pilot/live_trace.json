@@ -1,0 +1,99 @@
+{
+  "unit": "attempts",
+  "budget": 8,
+  "spent": 8.0,
+  "certified": 5,
+  "attempts_observed": 8,
+  "resolved_ids": [
+    "controlled_test_00",
+    "controlled_test_01",
+    "controlled_test_02",
+    "controlled_test_03",
+    "controlled_test_05"
+  ],
+  "trace": [
+    {
+      "action": {
+        "statement_id": "controlled_test_00",
+        "tactic": "norm_num",
+        "direction": "prove"
+      },
+      "spent": 1.0,
+      "status": "certified",
+      "certified": 1
+    },
+    {
+      "action": {
+        "statement_id": "controlled_test_01",
+        "tactic": "omega",
+        "direction": "prove"
+      },
+      "spent": 2.0,
+      "status": "failed",
+      "certified": 1
+    },
+    {
+      "action": {
+        "statement_id": "controlled_test_04",
+        "tactic": "nlinarith",
+        "direction": "disprove"
+      },
+      "spent": 3.0,
+      "status": "failed",
+      "certified": 1
+    },
+    {
+      "action": {
+        "statement_id": "controlled_test_02",
+        "tactic": "norm_num",
+        "direction": "prove"
+      },
+      "spent": 4.0,
+      "status": "certified",
+      "certified": 2
+    },
+    {
+      "action": {
+        "statement_id": "controlled_test_03",
+        "tactic": "norm_num",
+        "direction": "disprove"
+      },
+      "spent": 5.0,
+      "status": "certified",
+      "certified": 3
+    },
+    {
+      "action": {
+        "statement_id": "controlled_test_01",
+        "tactic": "norm_num",
+        "direction": "prove"
+      },
+      "spent": 6.0,
+      "status": "failed",
+      "certified": 3
+    },
+    {
+      "action": {
+        "statement_id": "controlled_test_01",
+        "tactic": "omega",
+        "direction": "disprove"
+      },
+      "spent": 7.0,
+      "status": "certified",
+      "certified": 4
+    },
+    {
+      "action": {
+        "statement_id": "controlled_test_05",
+        "tactic": "omega",
+        "direction": "prove"
+      },
+      "spent": 8.0,
+      "status": "certified",
+      "certified": 5
+    }
+  ],
+  "policy_s": 0.0012708338908851147,
+  "shared_setup_s": 51.06257487507537,
+  "total_modeled_s": null
+}

@@ -1,0 +1,4915 @@
+{
+  "config_sha256": "231ae88036a9c4259b863bf233d117c9ce63090d2af93c66281f1aac35c5d2a4",
+  "simulations": 4096,
+  "seed": 4,
+  "unit": "attempts",
+  "budget": 8,
+  "episode": {
+    "unit": "attempts",
+    "budget": 8,
+    "spent": 8.0,
+    "certified": 5,
+    "attempts_observed": 8,
+    "resolved_ids": [
+      "pomdp_test_00",
+      "pomdp_test_01",
+      "pomdp_test_02",
+      "pomdp_test_03",
+      "pomdp_test_07"
+    ],
+    "trace": [
+      {
+        "action": {
+          "statement_id": "pomdp_test_01",
+          "tactic": "omega",
+          "direction": "prove"
+        },
+        "spent": 1.0,
+        "status": "failed",
+        "certified": 0
+      },
+      {
+        "action": {
+          "statement_id": "pomdp_test_02",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "spent": 2.0,
+        "status": "certified",
+        "certified": 1
+      },
+      {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "spent": 3.0,
+        "status": "failed",
+        "certified": 1
+      },
+      {
+        "action": {
+          "statement_id": "pomdp_test_01",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "spent": 4.0,
+        "status": "certified",
+        "certified": 2
+      },
+      {
+        "action": {
+          "statement_id": "pomdp_test_03",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "spent": 5.0,
+        "status": "certified",
+        "certified": 3
+      },
+      {
+        "action": {
+          "statement_id": "pomdp_test_00",
+          "tactic": "omega",
+          "direction": "prove"
+        },
+        "spent": 6.0,
+        "status": "certified",
+        "certified": 4
+      },
+      {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "spent": 7.0,
+        "status": "failed",
+        "certified": 4
+      },
+      {
+        "action": {
+          "statement_id": "pomdp_test_07",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "spent": 8.0,
+        "status": "certified",
+        "certified": 5
+      }
+    ],
+    "abandoned_ids": [],
+    "policy_s": 58.2334027918987,
+    "shared_setup_s": 30.97948983311653,
+    "total_modeled_s": null
+  },
+  "evaluation_wall_s": 58.23386079212651,
+  "decision_clocks": [
+    {
+      "wall_s": 20.5722433750052,
+      "cpu_s": 12.572175000000016
+    },
+    {
+      "wall_s": 15.745814832858741,
+      "cpu_s": 11.235172000000034
+    },
+    {
+      "wall_s": 7.6638747081160545,
+      "cpu_s": 7.429548000000011
+    },
+    {
+      "wall_s": 5.646364249987528,
+      "cpu_s": 5.632919000000015
+    },
+    {
+      "wall_s": 3.9810083340853453,
+      "cpu_s": 3.9712769999999864
+    },
+    {
+      "wall_s": 2.5526296249590814,
+      "cpu_s": 2.5451630000000023
+    },
+    {
+      "wall_s": 1.3596112499944866,
+      "cpu_s": 1.355608000000018
+    },
+    {
+      "wall_s": 0.7118019580375403,
+      "cpu_s": 0.7057949999999664
+    }
+  ],
+  "clock": {
+    "completed_tool_s": 1.3264237064868212,
+    "planning_wall_s": 58.2334027918987,
+    "planning_overrun_s": 0.0,
+    "searches_without_executed_action": 0
+  },
+  "decisions": [
+    {
+      "decision": 0,
+      "remaining_budget": 8.0,
+      "root_candidates": 73,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_01",
+          "tactic": "omega",
+          "direction": "prove"
+        },
+        "visits": 306,
+        "model_future_reward": 2.7745098039215685,
+        "predicted_immediate_success": 0.44071899321205227,
+        "predicted_cost_s": 0.030392426706384867,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.0358156249858439
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "omega",
+          "direction": "prove"
+        },
+        "visits": 1,
+        "model_future_reward": 0.0,
+        "predicted_immediate_success": 0.44370029227815244,
+        "predicted_cost_s": 0.026004478975664824,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.07275895914062858
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_01",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "visits": 48,
+        "model_future_reward": 2.520833333333334,
+        "predicted_immediate_success": 0.26811103296455313,
+        "predicted_cost_s": 0.018543145793955773,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.034618582809343934
+      },
+      "offline_immediately_successful_options": 15,
+      "selected_status": "failed",
+      "selected_statement_belief": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.685284665123306,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.2304055346121547,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      }
+    },
+    {
+      "decision": 1,
+      "remaining_budget": 7.0,
+      "root_candidates": 72,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_02",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "visits": 324,
+        "model_future_reward": 2.7500000000000027,
+        "predicted_immediate_success": 0.44370029227815244,
+        "predicted_cost_s": 0.22193373966729268,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.3458422909025103
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_01",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "visits": 164,
+        "model_future_reward": 2.682926829268294,
+        "predicted_immediate_success": 0.4527712403585281,
+        "predicted_cost_s": 0.026762739522382617,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.05616795807145536
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_00",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "visits": 34,
+        "model_future_reward": 2.411764705882353,
+        "predicted_immediate_success": 0.26811103296455313,
+        "predicted_cost_s": 0.018543145793955773,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.00839658291079104
+      },
+      "offline_immediately_successful_options": 15,
+      "selected_status": "certified",
+      "selected_statement_belief": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.7638415550453431,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.14154555922878684,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      }
+    },
+    {
+      "decision": 2,
+      "remaining_budget": 6.0,
+      "root_candidates": 63,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "visits": 267,
+        "model_future_reward": 2.764044943820227,
+        "predicted_immediate_success": 0.44370029227815244,
+        "predicted_cost_s": 0.22193373966729268,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.05075033288449049
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_01",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "visits": 97,
+        "model_future_reward": 2.618556701030928,
+        "predicted_immediate_success": 0.4527712403585281,
+        "predicted_cost_s": 0.026762739522382617,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.05616795807145536
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_00",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "visits": 130,
+        "model_future_reward": 2.6538461538461533,
+        "predicted_immediate_success": 0.26811103296455313,
+        "predicted_cost_s": 0.018543145793955773,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.00839658291079104
+      },
+      "offline_immediately_successful_options": 12,
+      "selected_status": "failed",
+      "selected_statement_belief": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.7638415550453431,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.14154555922878684,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      }
+    },
+    {
+      "decision": 3,
+      "remaining_budget": 5.0,
+      "root_candidates": 62,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_01",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "visits": 254,
+        "model_future_reward": 2.295275590551182,
+        "predicted_immediate_success": 0.4527712403585281,
+        "predicted_cost_s": 0.018543145793955773,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.034618582809343934
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "visits": 33,
+        "model_future_reward": 1.939393939393939,
+        "predicted_immediate_success": 0.47537324036378115,
+        "predicted_cost_s": 0.07143171853385866,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.05712587502785027
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_00",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "visits": 169,
+        "model_future_reward": 2.254437869822484,
+        "predicted_immediate_success": 0.26811103296455313,
+        "predicted_cost_s": 0.018543145793955773,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.00839658291079104
+      },
+      "offline_immediately_successful_options": 12,
+      "selected_status": "certified",
+      "selected_statement_belief": {
+        "probability_true": 0.34326572600557187,
+        "resolved": false,
+        "prove_propensity_if_true": 0.4884377712876984,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.4608953780077139,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      }
+    },
+    {
+      "decision": 4,
+      "remaining_budget": 4.0,
+      "root_candidates": 54,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_03",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "visits": 235,
+        "model_future_reward": 1.8127659574468085,
+        "predicted_immediate_success": 0.4392570539784024,
+        "predicted_cost_s": 0.3425100729800761,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.3924757500644773
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "visits": 12,
+        "model_future_reward": 1.166666666666667,
+        "predicted_immediate_success": 0.47537324036378115,
+        "predicted_cost_s": 0.07143171853385866,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.05712587502785027
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_00",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "visits": 64,
+        "model_future_reward": 1.6406249999999998,
+        "predicted_immediate_success": 0.26811103296455313,
+        "predicted_cost_s": 0.018543145793955773,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.00839658291079104
+      },
+      "offline_immediately_successful_options": 10,
+      "selected_status": "certified",
+      "selected_statement_belief": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.3940925011641104,
+        "disprove_propensity_if_false": 0.644950899107874,
+        "probability_prove_hard_if_true": 0.6245334350281957,
+        "probability_disprove_hard_if_false": 0.2804711105310512
+      }
+    },
+    {
+      "decision": 5,
+      "remaining_budget": 3.0,
+      "root_candidates": 45,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_00",
+          "tactic": "omega",
+          "direction": "prove"
+        },
+        "visits": 319,
+        "model_future_reward": 1.3385579937304084,
+        "predicted_immediate_success": 0.44071899321205227,
+        "predicted_cost_s": 0.030392426706384867,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.040250874822959304
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "visits": 230,
+        "model_future_reward": 1.3304347826086942,
+        "predicted_immediate_success": 0.47537324036378115,
+        "predicted_cost_s": 0.07143171853385866,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.05712587502785027
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_00",
+          "tactic": "omega",
+          "direction": "disprove"
+        },
+        "visits": 143,
+        "model_future_reward": 1.2517482517482525,
+        "predicted_immediate_success": 0.26811103296455313,
+        "predicted_cost_s": 0.018543145793955773,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.00839658291079104
+      },
+      "offline_immediately_successful_options": 8,
+      "selected_status": "certified",
+      "selected_statement_belief": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.685284665123306,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.2304055346121547,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      }
+    },
+    {
+      "decision": 6,
+      "remaining_budget": 2.0,
+      "root_candidates": 36,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "visits": 465,
+        "model_future_reward": 0.795698924731183,
+        "predicted_immediate_success": 0.47537324036378115,
+        "predicted_cost_s": 0.07143171853385866,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.05712587502785027
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "norm_num",
+          "direction": "disprove"
+        },
+        "visits": 465,
+        "model_future_reward": 0.795698924731183,
+        "predicted_immediate_success": 0.47537324036378115,
+        "predicted_cost_s": 0.07143171853385866,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.05712587502785027
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "omega",
+          "direction": "prove"
+        },
+        "visits": 58,
+        "model_future_reward": 0.5517241379310345,
+        "predicted_immediate_success": 0.11878513705424625,
+        "predicted_cost_s": 0.026004478975664824,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.07275895914062858
+      },
+      "offline_immediately_successful_options": 4,
+      "selected_status": "failed",
+      "selected_statement_belief": {
+        "probability_true": 0.23843176299091418,
+        "resolved": false,
+        "prove_propensity_if_true": 0.5517389927227331,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.38734854928041385,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      }
+    },
+    {
+      "decision": 7,
+      "remaining_budget": 1.0,
+      "root_candidates": 35,
+      "selected": {
+        "action": {
+          "statement_id": "pomdp_test_07",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "visits": 699,
+        "model_future_reward": 0.44206008583690987,
+        "predicted_immediate_success": 0.4392570539784024,
+        "predicted_cost_s": 0.3425100729800761,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.36954437498934567
+      },
+      "belief_greedy_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_05",
+          "tactic": "nlinarith",
+          "direction": "prove"
+        },
+        "visits": 563,
+        "model_future_reward": 0.4262877442273536,
+        "predicted_immediate_success": 0.4392570539784024,
+        "predicted_cost_s": 0.3425100729800761,
+        "offline_actual_status": "failed",
+        "offline_actual_cost_s": 0.15844650007784367
+      },
+      "frozen_same_history": {
+        "action": {
+          "statement_id": "pomdp_test_06",
+          "tactic": "omega",
+          "direction": "prove"
+        },
+        "visits": 35,
+        "model_future_reward": 0.057142857142857155,
+        "predicted_immediate_success": 0.14649969137360339,
+        "predicted_cost_s": 0.026004478975664824,
+        "offline_actual_status": "certified",
+        "offline_actual_cost_s": 0.07275895914062858
+      },
+      "offline_immediately_successful_options": 4,
+      "selected_status": "certified",
+      "selected_statement_belief": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.3940925011641104,
+        "disprove_propensity_if_false": 0.644950899107874,
+        "probability_prove_hard_if_true": 0.6245334350281957,
+        "probability_disprove_hard_if_false": 0.2804711105310512
+      }
+    }
+  ],
+  "baseline_comparisons": {
+    "frozen_cost": {
+      "missed_vs_baseline": [
+        {
+          "statement_id": "pomdp_test_04",
+          "proposition": "\u2200 x : \u211d, 0 \u2264 (x - 3) ^ 2",
+          "reason": "never_attempted",
+          "pomcp_attempts": [],
+          "baseline_certifying_action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "offline_certifying_actions": [
+            {
+              "statement_id": "pomdp_test_04",
+              "tactic": "nlinarith",
+              "direction": "prove"
+            }
+          ],
+          "final_truth_probability": 0.6111111111111112
+        },
+        {
+          "statement_id": "pomdp_test_06",
+          "proposition": "\u2200 n : \u2115, (4 * n + 3) % 4 = 3",
+          "reason": "unsuccessful_tools_or_direction",
+          "pomcp_attempts": [
+            {
+              "action": {
+                "statement_id": "pomdp_test_06",
+                "tactic": "nlinarith",
+                "direction": "prove"
+              },
+              "spent": 3.0,
+              "status": "failed",
+              "certified": 1
+            },
+            {
+              "action": {
+                "statement_id": "pomdp_test_06",
+                "tactic": "norm_num",
+                "direction": "disprove"
+              },
+              "spent": 7.0,
+              "status": "failed",
+              "certified": 4
+            }
+          ],
+          "baseline_certifying_action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "offline_certifying_actions": [
+            {
+              "statement_id": "pomdp_test_06",
+              "tactic": "omega",
+              "direction": "prove"
+            }
+          ],
+          "final_truth_probability": 0.29406187135922
+        }
+      ],
+      "gained_vs_baseline": [
+        "pomdp_test_03",
+        "pomdp_test_07"
+      ],
+      "net_certification_deficit": 0
+    },
+    "belief_greedy": {
+      "missed_vs_baseline": [
+        {
+          "statement_id": "pomdp_test_04",
+          "proposition": "\u2200 x : \u211d, 0 \u2264 (x - 3) ^ 2",
+          "reason": "never_attempted",
+          "pomcp_attempts": [],
+          "baseline_certifying_action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "offline_certifying_actions": [
+            {
+              "statement_id": "pomdp_test_04",
+              "tactic": "nlinarith",
+              "direction": "prove"
+            }
+          ],
+          "final_truth_probability": 0.6111111111111112
+        },
+        {
+          "statement_id": "pomdp_test_06",
+          "proposition": "\u2200 n : \u2115, (4 * n + 3) % 4 = 3",
+          "reason": "unsuccessful_tools_or_direction",
+          "pomcp_attempts": [
+            {
+              "action": {
+                "statement_id": "pomdp_test_06",
+                "tactic": "nlinarith",
+                "direction": "prove"
+              },
+              "spent": 3.0,
+              "status": "failed",
+              "certified": 1
+            },
+            {
+              "action": {
+                "statement_id": "pomdp_test_06",
+                "tactic": "norm_num",
+                "direction": "disprove"
+              },
+              "spent": 7.0,
+              "status": "failed",
+              "certified": 4
+            }
+          ],
+          "baseline_certifying_action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "offline_certifying_actions": [
+            {
+              "statement_id": "pomdp_test_06",
+              "tactic": "omega",
+              "direction": "prove"
+            }
+          ],
+          "final_truth_probability": 0.29406187135922
+        }
+      ],
+      "gained_vs_baseline": [
+        "pomdp_test_03",
+        "pomdp_test_07"
+      ],
+      "net_certification_deficit": 0
+    }
+  },
+  "searches": [
+    {
+      "remaining_budget": 8.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_01",
+        "tactic": "omega",
+        "direction": "prove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 156,
+          "value": 2.7051282051282053
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 120,
+          "value": 2.6749999999999994
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 56,
+          "value": 2.553571428571429
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 64,
+          "value": 2.578125000000001
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 4,
+          "value": 1.25
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 130,
+          "value": 2.6846153846153853
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 306,
+          "value": 2.7745098039215685
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 163,
+          "value": 2.705521472392637
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 113,
+          "value": 2.6637168141592915
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 302,
+          "value": 2.778145695364239
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 124,
+          "value": 2.6693548387096775
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 199,
+          "value": 2.728643216080403
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 77,
+          "value": 2.61038961038961
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 52,
+          "value": 2.5384615384615383
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 113,
+          "value": 2.6548672566371674
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 118,
+          "value": 2.6694915254237284
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 37,
+          "value": 2.4324324324324325
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 40,
+          "value": 2.45
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 17,
+          "value": 2.2352941176470593
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 17,
+          "value": 2.2352941176470584
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 9,
+          "value": 1.8888888888888886
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 159,
+          "value": 2.710691823899371
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 194,
+          "value": 2.7319587628865984
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 136,
+          "value": 2.691176470588236
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 8,
+          "value": 1.75
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 82,
+          "value": 2.6097560975609744
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 25,
+          "value": 2.319999999999999
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 48,
+          "value": 2.520833333333334
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 51,
+          "value": 2.509803921568628
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 8,
+          "value": 1.875
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 33,
+          "value": 2.393939393939394
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 78,
+          "value": 2.6025641025641018
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 96,
+          "value": 2.635416666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 81,
+          "value": 2.6172839506172836
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 31,
+          "value": 2.4193548387096775
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 61,
+          "value": 2.557377049180328
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 27,
+          "value": 2.333333333333333
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 58,
+          "value": 2.5344827586206895
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 55,
+          "value": 2.545454545454545
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 53,
+          "value": 2.5094339622641515
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 76,
+          "value": 2.6052631578947363
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 43,
+          "value": 2.4883720930232553
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 39,
+          "value": 2.461538461538462
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 37,
+          "value": 2.4594594594594605
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 11,
+          "value": 2.0000000000000004
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 8,
+          "value": 1.8750000000000004
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 42,
+          "value": 2.476190476190476
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 29,
+          "value": 2.379310344827586
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 16,
+          "value": 2.1874999999999996
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 4,
+          "value": 1.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 30,
+          "value": 2.3999999999999995
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 31,
+          "value": 2.4193548387096775
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 12,
+          "value": 2.0833333333333335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 6,
+          "value": 1.5
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 27,
+          "value": 2.37037037037037
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 17,
+          "value": 2.2352941176470593
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_00"
+          },
+          "visits": 28,
+          "value": 2.392857142857143
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_01"
+          },
+          "visits": 15,
+          "value": 2.1333333333333337
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_02"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_03"
+          },
+          "visits": 14,
+          "value": 2.071428571428571
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 15,
+          "value": 2.1333333333333333
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 20,
+          "value": 2.2500000000000004
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 21,
+          "value": 2.2857142857142856
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 28,
+          "value": 2.3928571428571423
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 1,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "remaining_budget": 7.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_02",
+        "tactic": "nlinarith",
+        "direction": "prove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 164,
+          "value": 2.682926829268294
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 108,
+          "value": 2.6296296296296298
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 140,
+          "value": 2.664285714285713
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 17,
+          "value": 2.176470588235294
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 88,
+          "value": 2.6022727272727257
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 79,
+          "value": 2.5822784810126587
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 20,
+          "value": 2.2500000000000004
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 115,
+          "value": 2.643478260869565
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 261,
+          "value": 2.7318007662835235
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 324,
+          "value": 2.7500000000000027
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 45,
+          "value": 2.4666666666666672
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 75,
+          "value": 2.5733333333333337
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 18,
+          "value": 2.2222222222222214
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 168,
+          "value": 2.684523809523809
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 15,
+          "value": 2.1333333333333337
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 91,
+          "value": 2.6043956043956054
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 42,
+          "value": 2.452380952380953
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 47,
+          "value": 2.4893617021276597
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 91,
+          "value": 2.6043956043956036
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 79,
+          "value": 2.582278481012657
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 33,
+          "value": 2.3939393939393936
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 44,
+          "value": 2.477272727272728
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 18,
+          "value": 2.1666666666666665
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 26,
+          "value": 2.3076923076923075
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 43,
+          "value": 2.465116279069768
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 22,
+          "value": 2.2727272727272725
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 26,
+          "value": 2.346153846153846
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 65,
+          "value": 2.5538461538461545
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 71,
+          "value": 2.5633802816901414
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 34,
+          "value": 2.411764705882353
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 41,
+          "value": 2.4390243902439024
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 54,
+          "value": 2.500000000000001
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 101,
+          "value": 2.6237623762376243
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 6,
+          "value": 1.6666666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 78,
+          "value": 2.5641025641025648
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 162,
+          "value": 2.685185185185184
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 69,
+          "value": 2.550724637681159
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 97,
+          "value": 2.6185567010309287
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 28,
+          "value": 2.3214285714285716
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 54,
+          "value": 2.5185185185185186
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 100,
+          "value": 2.6199999999999997
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 211,
+          "value": 2.7109004739336484
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 45,
+          "value": 2.4444444444444446
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 10,
+          "value": 1.9000000000000001
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 16,
+          "value": 2.1875
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 31,
+          "value": 2.3548387096774195
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 55,
+          "value": 2.509090909090909
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 8,
+          "value": 1.875
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 26,
+          "value": 2.307692307692308
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 16,
+          "value": 2.124999999999999
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 32,
+          "value": 2.375
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 17,
+          "value": 2.1764705882352944
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 16,
+          "value": 2.1874999999999996
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 23,
+          "value": 2.3043478260869557
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 6,
+          "value": 1.6666666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 49,
+          "value": 2.469387755102041
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 44,
+          "value": 2.4772727272727275
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 33,
+          "value": 2.363636363636364
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 57,
+          "value": 2.5263157894736836
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 48,
+          "value": 2.458333333333333
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 55,
+          "value": 2.490909090909091
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 31,
+          "value": 2.3870967741935485
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_02",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 18,
+          "value": 2.2222222222222223
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_00"
+          },
+          "visits": 23,
+          "value": 2.217391304347826
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_01"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_02"
+          },
+          "visits": 12,
+          "value": 2.0000000000000004
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_03"
+          },
+          "visits": 4,
+          "value": 1.25
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 23,
+          "value": 2.260869565217391
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 16,
+          "value": 2.1249999999999996
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 9,
+          "value": 1.8888888888888888
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 1,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "remaining_budget": 6.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_06",
+        "tactic": "nlinarith",
+        "direction": "prove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 97,
+          "value": 2.618556701030928
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 105,
+          "value": 2.638095238095239
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 197,
+          "value": 2.710659898477157
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 263,
+          "value": 2.7414448669201525
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 123,
+          "value": 2.6585365853658542
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 14,
+          "value": 2.142857142857143
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 267,
+          "value": 2.764044943820227
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 18,
+          "value": 2.2222222222222223
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 124,
+          "value": 2.6612903225806455
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 119,
+          "value": 2.655462184873949
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 119,
+          "value": 2.647058823529413
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 185,
+          "value": 2.708108108108106
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 148,
+          "value": 2.6824324324324333
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 198,
+          "value": 2.7171717171717167
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 137,
+          "value": 2.664233576642335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 17,
+          "value": 2.176470588235294
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 50,
+          "value": 2.5
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 30,
+          "value": 2.3666666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 8,
+          "value": 1.875
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 12,
+          "value": 2.0000000000000004
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 25,
+          "value": 2.32
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 92,
+          "value": 2.619565217391304
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 49,
+          "value": 2.5102040816326525
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 130,
+          "value": 2.6538461538461533
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 203,
+          "value": 2.7192118226600983
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 95,
+          "value": 2.6210526315789466
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 86,
+          "value": 2.593023255813953
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 76,
+          "value": 2.5789473684210518
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 62,
+          "value": 2.5483870967741926
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 20,
+          "value": 2.2500000000000004
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 21,
+          "value": 2.2857142857142865
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 92,
+          "value": 2.6195652173913047
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 31,
+          "value": 2.3870967741935485
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 107,
+          "value": 2.644859813084113
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 67,
+          "value": 2.567164179104479
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 69,
+          "value": 2.5652173913043486
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 44,
+          "value": 2.477272727272727
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 5,
+          "value": 1.6
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 22,
+          "value": 2.2272727272727266
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 58,
+          "value": 2.5344827586206895
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 12,
+          "value": 2.0833333333333335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 20,
+          "value": 2.25
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 4,
+          "value": 1.25
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 72,
+          "value": 2.583333333333335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 1,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 43,
+          "value": 2.4651162790697674
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 56,
+          "value": 2.5357142857142856
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 55,
+          "value": 2.5272727272727273
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 38,
+          "value": 2.421052631578947
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 38,
+          "value": 2.4473684210526323
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 58,
+          "value": 2.5172413793103448
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_00"
+          },
+          "visits": 18,
+          "value": 2.222222222222222
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_01"
+          },
+          "visits": 3,
+          "value": 1.0
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_03"
+          },
+          "visits": 9,
+          "value": 1.8888888888888888
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 21,
+          "value": 2.238095238095238
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 4,
+          "value": 1.0
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 34,
+          "value": 2.38235294117647
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 8,
+          "value": 1.875
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 1,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "remaining_budget": 5.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_01",
+        "tactic": "omega",
+        "direction": "disprove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 33,
+          "value": 1.939393939393939
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 114,
+          "value": 2.210526315789473
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 254,
+          "value": 2.295275590551182
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 95,
+          "value": 2.178947368421053
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 146,
+          "value": 2.239726027397261
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 48,
+          "value": 2.0624999999999996
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 41,
+          "value": 2.024390243902439
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 249,
+          "value": 2.29718875502008
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 141,
+          "value": 2.2340425531914887
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 218,
+          "value": 2.284403669724771
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 149,
+          "value": 2.2416107382550323
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 53,
+          "value": 2.075471698113208
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 130,
+          "value": 2.223076923076924
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 143,
+          "value": 2.2307692307692304
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 46,
+          "value": 2.0434782608695654
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 46,
+          "value": 2.021739130434782
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 64,
+          "value": 2.0937499999999996
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 114,
+          "value": 2.2105263157894735
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 45,
+          "value": 2.044444444444444
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 22,
+          "value": 1.8636363636363633
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 95,
+          "value": 2.168421052631579
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 40,
+          "value": 2.000000000000001
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 169,
+          "value": 2.254437869822484
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 151,
+          "value": 2.23841059602649
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 5,
+          "value": 1.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 24,
+          "value": 1.8333333333333335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 69,
+          "value": 2.130434782608696
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 86,
+          "value": 2.1627906976744184
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 69,
+          "value": 2.130434782608695
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 15,
+          "value": 1.7333333333333334
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 32,
+          "value": 1.9687499999999993
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 57,
+          "value": 2.087719298245614
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 95,
+          "value": 2.1789473684210523
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 32,
+          "value": 1.9374999999999993
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 72,
+          "value": 2.138888888888889
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 38,
+          "value": 2.026315789473685
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 94,
+          "value": 2.180851063829786
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 15,
+          "value": 1.7333333333333332
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 48,
+          "value": 2.041666666666668
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 55,
+          "value": 2.0909090909090904
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 56,
+          "value": 2.089285714285715
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 48,
+          "value": 2.0624999999999987
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 18,
+          "value": 1.7777777777777777
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 29,
+          "value": 1.9310344827586206
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 19,
+          "value": 1.7894736842105263
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 11,
+          "value": 1.4545454545454544
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 68,
+          "value": 2.117647058823529
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 32,
+          "value": 1.9687499999999993
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 12,
+          "value": 1.5833333333333335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 9,
+          "value": 1.3333333333333333
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 8,
+          "value": 1.375
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 22,
+          "value": 1.8636363636363633
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_01",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 6,
+          "value": 1.1666666666666665
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 3,
+          "value": 0.6666666666666666
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_00"
+          },
+          "visits": 55,
+          "value": 2.0909090909090917
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_01"
+          },
+          "visits": 27,
+          "value": 1.8888888888888886
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_03"
+          },
+          "visits": 54,
+          "value": 2.0740740740740744
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 56,
+          "value": 2.0714285714285716
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 38,
+          "value": 1.9999999999999993
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 94,
+          "value": 2.180851063829787
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 17,
+          "value": 1.7647058823529411
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 2,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "remaining_budget": 4.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_03",
+        "tactic": "nlinarith",
+        "direction": "prove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 12,
+          "value": 1.166666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 168,
+          "value": 1.7678571428571428
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 184,
+          "value": 1.7880434782608703
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 202,
+          "value": 1.797029702970297
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 138,
+          "value": 1.753623188405797
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 184,
+          "value": 1.7880434782608696
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 235,
+          "value": 1.8127659574468085
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 19,
+          "value": 1.3157894736842108
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 121,
+          "value": 1.727272727272727
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 85,
+          "value": 1.6823529411764704
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 143,
+          "value": 1.7552447552447557
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 95,
+          "value": 1.6947368421052633
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 92,
+          "value": 1.6956521739130437
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 61,
+          "value": 1.6229508196721312
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 4,
+          "value": 0.5
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 81,
+          "value": 1.6790123456790123
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 128,
+          "value": 1.7421875000000004
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 12,
+          "value": 1.1666666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 64,
+          "value": 1.6406249999999998
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 99,
+          "value": 1.707070707070707
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 155,
+          "value": 1.7677419354838706
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 182,
+          "value": 1.785714285714286
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 47,
+          "value": 1.5531914893617018
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 72,
+          "value": 1.6527777777777781
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 88,
+          "value": 1.6818181818181814
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 68,
+          "value": 1.6470588235294112
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 43,
+          "value": 1.5581395348837208
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 62,
+          "value": 1.612903225806452
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 108,
+          "value": 1.7222222222222232
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 48,
+          "value": 1.5833333333333335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 64,
+          "value": 1.640625
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 43,
+          "value": 1.534883720930233
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 16,
+          "value": 1.25
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 34,
+          "value": 1.4705882352941173
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 12,
+          "value": 1.1666666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 20,
+          "value": 1.35
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 16,
+          "value": 1.2500000000000002
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 38,
+          "value": 1.5263157894736843
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 8,
+          "value": 0.8749999999999999
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 12,
+          "value": 1.1666666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 14,
+          "value": 1.2142857142857144
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 19,
+          "value": 1.3157894736842108
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 12,
+          "value": 1.1666666666666665
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_03",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 17,
+          "value": 1.2941176470588236
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 20,
+          "value": 1.3500000000000003
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 33,
+          "value": 1.484848484848485
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 45,
+          "value": 1.5555555555555554
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_00"
+          },
+          "visits": 185,
+          "value": 1.7891891891891896
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_03"
+          },
+          "visits": 175,
+          "value": 1.7828571428571434
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 63,
+          "value": 1.6349206349206347
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 67,
+          "value": 1.6417910447761195
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 155,
+          "value": 1.7677419354838713
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 25,
+          "value": 1.4000000000000004
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 3,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "remaining_budget": 3.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_00",
+        "tactic": "omega",
+        "direction": "prove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 230,
+          "value": 1.3304347826086942
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 182,
+          "value": 1.2857142857142863
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 319,
+          "value": 1.3385579937304084
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 300,
+          "value": 1.3333333333333328
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 130,
+          "value": 1.246153846153846
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 108,
+          "value": 1.2222222222222228
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 119,
+          "value": 1.2352941176470587
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 96,
+          "value": 1.1979166666666672
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 96,
+          "value": 1.1979166666666663
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 194,
+          "value": 1.2938144329896903
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 135,
+          "value": 1.244444444444445
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 38,
+          "value": 1.0263157894736843
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 52,
+          "value": 1.0961538461538458
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 41,
+          "value": 1.0487804878048783
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 115,
+          "value": 1.2260869565217396
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 143,
+          "value": 1.2517482517482525
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 119,
+          "value": 1.226890756302521
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_00",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 41,
+          "value": 1.0487804878048779
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 58,
+          "value": 1.1206896551724141
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 130,
+          "value": 1.2384615384615385
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 52,
+          "value": 1.0961538461538465
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 61,
+          "value": 1.1311475409836067
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 59,
+          "value": 1.1186440677966105
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 11,
+          "value": 0.5454545454545454
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 25,
+          "value": 0.88
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 33,
+          "value": 0.9696969696969697
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 48,
+          "value": 1.083333333333333
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 30,
+          "value": 0.9333333333333333
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 26,
+          "value": 0.9230769230769234
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 71,
+          "value": 1.1549295774647887
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 20,
+          "value": 0.8499999999999998
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 74,
+          "value": 1.1621621621621614
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 36,
+          "value": 0.9999999999999999
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 30,
+          "value": 0.9666666666666667
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 58,
+          "value": 1.120689655172414
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 19,
+          "value": 0.7894736842105262
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 20,
+          "value": 0.85
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 55,
+          "value": 1.0909090909090908
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 36,
+          "value": 0.9999999999999999
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_00"
+          },
+          "visits": 177,
+          "value": 1.2824858757062143
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 278,
+          "value": 1.3273381294964028
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 69,
+          "value": 1.1449275362318845
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 78,
+          "value": 1.1666666666666665
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 80,
+          "value": 1.1624999999999999
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 4,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "remaining_budget": 2.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_06",
+        "tactic": "norm_num",
+        "direction": "disprove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 465,
+          "value": 0.795698924731183
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 133,
+          "value": 0.6766917293233082
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 172,
+          "value": 0.7093023255813953
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 144,
+          "value": 0.6874999999999998
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 165,
+          "value": 0.7030303030303028
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 87,
+          "value": 0.6206896551724135
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 109,
+          "value": 0.6513761467889905
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 175,
+          "value": 0.7085714285714283
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 64,
+          "value": 0.5625000000000001
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 72,
+          "value": 0.5833333333333335
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 64,
+          "value": 0.5624999999999999
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 105,
+          "value": 0.6476190476190478
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 114,
+          "value": 0.6578947368421053
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 65,
+          "value": 0.6153846153846155
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 82,
+          "value": 0.6097560975609754
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 80,
+          "value": 0.5999999999999999
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 82,
+          "value": 0.6097560975609758
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 73,
+          "value": 0.5890410958904111
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 94,
+          "value": 0.6276595744680853
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 57,
+          "value": 0.5438596491228068
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 54,
+          "value": 0.537037037037037
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 84,
+          "value": 0.6071428571428572
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 57,
+          "value": 0.543859649122807
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 58,
+          "value": 0.5517241379310346
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 49,
+          "value": 0.510204081632653
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 27,
+          "value": 0.3703703703703704
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 74,
+          "value": 0.5945945945945945
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 46,
+          "value": 0.49999999999999983
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 58,
+          "value": 0.5517241379310345
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 64,
+          "value": 0.5625
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 74,
+          "value": 0.5945945945945947
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 417,
+          "value": 0.7889688249400483
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 183,
+          "value": 0.7158469945355189
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 209,
+          "value": 0.7272727272727277
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 230,
+          "value": 0.7391304347826083
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 10,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "remaining_budget": 1.0,
+      "unit": "attempts",
+      "simulations": 4096,
+      "max_depth": 6,
+      "selected": {
+        "statement_id": "pomdp_test_07",
+        "tactic": "nlinarith",
+        "direction": "prove"
+      },
+      "root": [
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 563,
+          "value": 0.4262877442273536
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 317,
+          "value": 0.3848580441640378
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "visits": 699,
+          "value": 0.44206008583690987
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 134,
+          "value": 0.2985074626865671
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 106,
+          "value": 0.2641509433962263
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "visits": 50,
+          "value": 0.14
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 176,
+          "value": 0.32954545454545464
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 134,
+          "value": 0.29850746268656714
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 86,
+          "value": 0.23255813953488375
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 83,
+          "value": 0.22891566265060243
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 93,
+          "value": 0.2473118279569892
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 101,
+          "value": 0.2574257425742576
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 167,
+          "value": 0.32335329341317354
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 53,
+          "value": 0.15094339622641514
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 91,
+          "value": 0.24175824175824168
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 78,
+          "value": 0.21794871794871803
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 48,
+          "value": 0.12500000000000003
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 88,
+          "value": 0.23863636363636356
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 35,
+          "value": 0.057142857142857155
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "visits": 41,
+          "value": 0.0975609756097561
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 62,
+          "value": 0.17741935483870977
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_05",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 59,
+          "value": 0.1694915254237288
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 75,
+          "value": 0.2133333333333334
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_04",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 50,
+          "value": 0.14000000000000004
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 73,
+          "value": 0.20547945205479456
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_07",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "visits": 53,
+          "value": 0.1509433962264151
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "visits": 48,
+          "value": 0.12500000000000003
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "visits": 28,
+          "value": 0.0
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "visits": 41,
+          "value": 0.0975609756097561
+        },
+        {
+          "action": {
+            "statement_id": "pomdp_test_06",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "visits": 35,
+          "value": 0.05714285714285714
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_04"
+          },
+          "visits": 96,
+          "value": 0.25
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_05"
+          },
+          "visits": 80,
+          "value": 0.22500000000000003
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_06"
+          },
+          "visits": 122,
+          "value": 0.2868852459016392
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "pomdp_test_07"
+          },
+          "visits": 103,
+          "value": 0.2621359223300971
+        },
+        {
+          "action": {
+            "kind": "stop",
+            "statement_id": null
+          },
+          "visits": 28,
+          "value": 0.0
+        }
+      ]
+    }
+  ],
+  "belief_updates": [
+    {
+      "statement_id": "pomdp_test_01",
+      "tactic": "omega",
+      "direction": "prove",
+      "status": "failed",
+      "error_category": "lean_error",
+      "before": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.685284665123306,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.2304055346121547,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      },
+      "after": {
+        "probability_true": 0.34326572600557187,
+        "resolved": false,
+        "prove_propensity_if_true": 0.4884377712876984,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.4608953780077139,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      }
+    },
+    {
+      "statement_id": "pomdp_test_02",
+      "tactic": "nlinarith",
+      "direction": "prove",
+      "status": "certified",
+      "error_category": null,
+      "before": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.7638415550453431,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.14154555922878684,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      },
+      "after": {
+        "probability_true": 1.0,
+        "resolved": true,
+        "prove_propensity_if_true": 0.8438691418036969,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.04880259612445832,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      }
+    },
+    {
+      "statement_id": "pomdp_test_06",
+      "tactic": "nlinarith",
+      "direction": "prove",
+      "status": "failed",
+      "error_category": "lean_error",
+      "before": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.7638415550453431,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.14154555922878684,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      },
+      "after": {
+        "probability_true": 0.23843176299091418,
+        "resolved": false,
+        "prove_propensity_if_true": 0.5517389927227331,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.38734854928041385,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      }
+    },
+    {
+      "statement_id": "pomdp_test_01",
+      "tactic": "omega",
+      "direction": "disprove",
+      "status": "certified",
+      "error_category": null,
+      "before": {
+        "probability_true": 0.34326572600557187,
+        "resolved": false,
+        "prove_propensity_if_true": 0.4884377712876984,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.4608953780077139,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      },
+      "after": {
+        "probability_true": 0.0,
+        "resolved": true,
+        "prove_propensity_if_true": 0.4884377712876984,
+        "disprove_propensity_if_false": 0.8998834370309757,
+        "probability_prove_hard_if_true": 0.4608953780077139,
+        "probability_disprove_hard_if_false": 0.016454503999972468
+      }
+    },
+    {
+      "statement_id": "pomdp_test_03",
+      "tactic": "nlinarith",
+      "direction": "prove",
+      "status": "certified",
+      "error_category": null,
+      "before": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.3940925011641104,
+        "disprove_propensity_if_false": 0.644950899107874,
+        "probability_prove_hard_if_true": 0.6245334350281957,
+        "probability_disprove_hard_if_false": 0.2804711105310512
+      },
+      "after": {
+        "probability_true": 1.0,
+        "resolved": true,
+        "prove_propensity_if_true": 0.48240012002051047,
+        "disprove_propensity_if_false": 0.644950899107874,
+        "probability_prove_hard_if_true": 0.5068906570513199,
+        "probability_disprove_hard_if_false": 0.2804711105310512
+      }
+    },
+    {
+      "statement_id": "pomdp_test_00",
+      "tactic": "omega",
+      "direction": "prove",
+      "status": "certified",
+      "error_category": null,
+      "before": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.685284665123306,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.2304055346121547,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      },
+      "after": {
+        "probability_true": 1.0,
+        "resolved": true,
+        "prove_propensity_if_true": 0.7760417819849835,
+        "disprove_propensity_if_false": 0.827474768211921,
+        "probability_prove_hard_if_true": 0.10691322074490277,
+        "probability_disprove_hard_if_false": 0.08027935659077969
+      }
+    },
+    {
+      "statement_id": "pomdp_test_06",
+      "tactic": "norm_num",
+      "direction": "disprove",
+      "status": "failed",
+      "error_category": "unsolved_goals",
+      "before": {
+        "probability_true": 0.23843176299091418,
+        "resolved": false,
+        "prove_propensity_if_true": 0.5517389927227331,
+        "disprove_propensity_if_false": 0.3147153348766939,
+        "probability_prove_hard_if_true": 0.38734854928041385,
+        "probability_disprove_hard_if_false": 0.7319098046429365
+      },
+      "after": {
+        "probability_true": 0.29406187135922,
+        "resolved": false,
+        "prove_propensity_if_true": 0.5517389927227331,
+        "disprove_propensity_if_false": 0.1372584196001411,
+        "probability_prove_hard_if_true": 0.38734854928041385,
+        "probability_disprove_hard_if_false": 0.9516236582758261
+      }
+    },
+    {
+      "statement_id": "pomdp_test_07",
+      "tactic": "nlinarith",
+      "direction": "prove",
+      "status": "certified",
+      "error_category": null,
+      "before": {
+        "probability_true": 0.6111111111111112,
+        "resolved": false,
+        "prove_propensity_if_true": 0.3940925011641104,
+        "disprove_propensity_if_false": 0.644950899107874,
+        "probability_prove_hard_if_true": 0.6245334350281957,
+        "probability_disprove_hard_if_false": 0.2804711105310512
+      },
+      "after": {
+        "probability_true": 1.0,
+        "resolved": true,
+        "prove_propensity_if_true": 0.48240012002051047,
+        "disprove_propensity_if_false": 0.644950899107874,
+        "probability_prove_hard_if_true": 0.5068906570513199,
+        "probability_disprove_hard_if_false": 0.2804711105310512
+      }
+    }
+  ]
+}

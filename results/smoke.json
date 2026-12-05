@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.8.0-rc1",
+    "mathlib_revision": "db651742f2c631e5b8525e9aabcf3d61ed094a4a",
+    "verification_mode": "whole proof; axiom audit (backend logged per attempt)",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "repl_revision": "6d5b2c3dbfe7f8619d264bbc473ae13ac4aacf17"
+  },
+  "cases": [
+    {
+      "id": "true",
+      "direction": "prove",
+      "expected": "certified",
+      "actual": "certified",
+      "elapsed_s": 16.488319624913856,
+      "passed": true,
+      "stdout": "'budget_target' depends on axioms: [Quot.sound, propext]",
+      "stderr": "",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "false",
+      "direction": "disprove",
+      "expected": "certified",
+      "actual": "certified",
+      "elapsed_s": 0.056062167044728994,
+      "passed": true,
+      "stdout": "'budget_target' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "stderr": "",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "bad_proof",
+      "direction": "prove",
+      "expected": "failed",
+      "actual": "failed",
+      "elapsed_s": 0.07320829085074365,
+      "passed": true,
+      "stdout": "The rfl tactic failed. Possible reasons:\n- The goal is not a reflexive relation (neither `=` nor a relation with a @[refl] lemma).\n- The arguments of the relation are not equal.\nTry using the reflexivitiy lemma for your relation explicitly, e.g. `exact Eq.rfl`.\n\u22a2 1 = 2\n'budget_target' depends on axioms: [sorryAx]",
+      "stderr": "",
+      "axioms": []
+    },
+    {
+      "id": "placeholder",
+      "direction": "prove",
+      "expected": "rejected",
+      "actual": "rejected",
+      "elapsed_s": 2.6291003450751305e-05,
+      "passed": true,
+      "stdout": "",
+      "stderr": "Proof contains a placeholder, declaration, or unsupported metaprogramming syntax",
+      "axioms": []
+    },
+    {
+      "id": "quantified_false",
+      "direction": "disprove",
+      "expected": "certified",
+      "actual": "certified",
+      "elapsed_s": 0.044246082892641425,
+      "passed": true,
+      "stdout": "'budget_target' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "stderr": "",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}
