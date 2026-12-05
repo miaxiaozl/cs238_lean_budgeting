@@ -73,6 +73,11 @@ def make_lean_session(timeout_s: float = 15.0) -> PersistentLeanVerifier:
     )
 
 
+import hashlib
+from dataclasses import asdict
+from lean_budgeting.data import REVISION, namespaces_for, proposition_from_declaration
+
+
 def run_audit(limit: int, seed: int, timeout_s: float):
     raw_path = ROOT / "data/raw/lean_workbook.json"
     if not raw_path.exists():
@@ -82,45 +87,54 @@ def run_audit(limit: int, seed: int, timeout_s: float):
         )
 
     OUT.mkdir(parents=True, exist_ok=True)
-    sample_path = OUT / f"sample_{limit}.jsonl"
-    manifest_path = OUT / f"sample_{limit}_manifest.json"
-    if not sample_path.exists():
-        print(f"Preparing {limit} seeded statements from {raw_path}...")
-        prepare(raw_path, sample_path, manifest_path, limit=limit, seed=seed)
-
-    # Also load upstream resolved/unresolved status map from raw JSON
     raw_records = json.loads(raw_path.read_text())
-    status_by_id = {str(r.get("id")): r.get("status", "unknown") for r in raw_records}
+    sample_path = OUT / f"sample_{limit}.jsonl"
 
-    stmts = [Statement.from_dict(json.loads(line)) for line in open(sample_path)]
-    print(f"Running live Lean 4.8.0-rc1 validation + disproof audit on {len(stmts)} statements...")
+    if not sample_path.exists():
+        print(f"Preparing {limit} seeded statements from {raw_path} (preserving data/processed/sample.jsonl)...")
+        indices = list(range(len(raw_records)))
+        random.Random(seed).shuffle(indices)
+        selected, seen = [], set()
+        for index in indices:
+            rec = raw_records[index]
+            try:
+                prop = proposition_from_declaration(rec["formal_statement"])
+            except ValueError:
+                continue
+            key = hashlib.sha256(" ".join(prop.split()).encode()).hexdigest()
+            if key in seen:
+                continue
+            seen.add(key)
+            split = "test" if int(key[:8], 16) % 5 == 0 else "train"
+            st = Statement(
+                id=f"workbook_{index}", proposition=prop, source="internlm/Lean-Workbook",
+                source_revision=REVISION, source_split=rec["split"], split=split,
+                opens=namespaces_for(prop),
+            )
+            selected.append({**asdict(st), "workbook_status": rec.get("status", "unknown")})
+            if len(selected) == limit:
+                break
+        with sample_path.open("w") as f:
+            for item in selected:
+                f.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+    raw_items = [json.loads(line) for line in open(sample_path)]
+    print(f"Running live Lean 4.8.0-rc1 validation + disproof audit on {len(raw_items)} statements...")
     session = make_lean_session(timeout_s=timeout_s)
 
     validated = []
     certified = []
     t_start = time.perf_counter()
 
-    for idx, stmt in enumerate(stmts):
-        # Step 1: Quick Python pre-screen for counterexample or witness (takes <5 ms)
+    for idx, item in enumerate(raw_items):
+        wb_status = item.get("workbook_status", "unknown")
+        stmt = Statement.from_dict({k: v for k, v in item.items() if k != "workbook_status"})
         spec = make_checker(stmt.proposition)
-        # Validate well-formedness in Lean 4 via fast check (`norm_num` or `push_neg; norm_num`)
-        res_val = session.verify(stmt, "norm_num", direction="prove")
-        if res_val.error_category in ("parse_error", "unknown_identifier", "type_error", "infrastructure"):
-            continue
 
-        wb_status = status_by_id.get(stmt.id.replace("workbook_", ""), "unknown")
-        validated.append({**stmt.to_dict(), "workbook_status": wb_status})
-
-        if res_val.status == "certified":
-            certified.append({
-                "id": stmt.id, "split": stmt.split, "workbook_status": wb_status,
-                "direction": "prove", "tactic": "norm_num", "proof": "norm_num",
-                "proof_s": res_val.proof_s or res_val.elapsed_s, "axioms": res_val.axioms,
-            })
-            continue
-
-        # Step 2: Synthesize concrete counterexample and formally certify in Lean 4.8.0-rc1
-        for probe in ("sign_probe", "rational_grid", "extreme_search"):
+        # Fast path: if Python counterexample synthesizer finds a candidate (<3 ms),
+        # try certifying the formal Lean 4 disproof FIRST (validates + disproves in 1 call!)
+        disproved_first = False
+        for probe in ("sign_probe", "rational_grid"):
             p_status, p_el, p_det = run_live_tool(stmt.proposition, spec, "disprove", probe, seed=seed)
             if p_status == "certified":
                 m = re.search(r"\{.*\}", p_det)
@@ -129,26 +143,47 @@ def run_audit(limit: int, seed: int, timeout_s: float):
                     pt = eval(m.group(0), {"__builtins__": {}}, {})
                     cands = build_disproof_tactics(stmt.proposition, pt)
                 cands.append("push_neg; norm_num")
-                for tac in cands[:2]:
-                    res = session.verify(stmt, tac, direction="disprove")
-                    if res.status == "certified":
-                        certified.append({
-                            "id": stmt.id, "split": stmt.split, "workbook_status": wb_status,
-                            "direction": "disprove", "tactic": probe, "proof": tac,
-                            "proof_s": (res.proof_s or res.elapsed_s) + p_el,
-                            "axioms": res.axioms,
-                        })
-                        break
-                if certified and certified[-1]["id"] == stmt.id:
-                    break
+                res = session.verify(stmt, cands[0], direction="disprove")
+                if res.status == "certified":
+                    validated.append(item)
+                    certified.append({
+                        "id": stmt.id, "split": stmt.split, "workbook_status": wb_status,
+                        "direction": "disprove", "tactic": probe, "proof": cands[0],
+                        "proof_s": (res.proof_s or res.elapsed_s) + p_el,
+                        "axioms": res.axioms,
+                    })
+                    disproved_first = True
+                break
+        if disproved_first:
+            if (idx + 1) % 50 == 0 or (idx + 1) == len(raw_items):
+                n_dis = sum(1 for c in certified if c["direction"] == "disprove")
+                n_prv = sum(1 for c in certified if c["direction"] == "prove")
+                print(
+                    f"  [{idx+1:4d}/{len(raw_items)}] validated={len(validated)} | "
+                    f"disproved={n_dis} ({100.0*n_dis/max(len(validated),1):.1f}%) | proved={n_prv} | elapsed={time.perf_counter()-t_start:.1f}s",
+                    flush=True,
+                )
+            continue
 
-        if (idx + 1) % 50 == 0 or (idx + 1) == len(stmts):
+        # Otherwise validate well-formedness & check trivial `norm_num` proof in 1 Lean call
+        res_val = session.verify(stmt, "norm_num", direction="prove")
+        if res_val.error_category in ("parse_error", "unknown_identifier", "type_error", "infrastructure"):
+            continue
+
+        validated.append(item)
+        if res_val.status == "certified":
+            certified.append({
+                "id": stmt.id, "split": stmt.split, "workbook_status": wb_status,
+                "direction": "prove", "tactic": "norm_num", "proof": "norm_num",
+                "proof_s": res_val.proof_s or res_val.elapsed_s, "axioms": res_val.axioms,
+            })
+
+        if (idx + 1) % 50 == 0 or (idx + 1) == len(raw_items):
             n_dis = sum(1 for c in certified if c["direction"] == "disprove")
             n_prv = sum(1 for c in certified if c["direction"] == "prove")
-            pct = (100.0 * n_dis / max(len(validated), 1))
             print(
-                f"  [{idx+1:4d}/{len(stmts)}] validated={len(validated)} | "
-                f"disproved={n_dis} ({pct:.1f}%) | proved={n_prv} | elapsed={time.perf_counter()-t_start:.1f}s",
+                f"  [{idx+1:4d}/{len(raw_items)}] validated={len(validated)} | "
+                f"disproved={n_dis} ({100.0*n_dis/max(len(validated),1):.1f}%) | proved={n_prv} | elapsed={time.perf_counter()-t_start:.1f}s",
                 flush=True,
             )
 

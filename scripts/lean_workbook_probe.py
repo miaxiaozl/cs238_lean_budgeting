@@ -273,8 +273,13 @@ def eval_goal_margin(spec, env):
             continue
         if not (isinstance(lv, (int, float)) and isinstance(rv, (int, float))):
             return True, -1.0
-        if math.isnan(lv) or math.isnan(rv) or math.isinf(lv) or math.isinf(rv):
+        try:
+            lv_f, rv_f = float(lv), float(rv)
+        except OverflowError:
             return True, -1.0
+        if math.isnan(lv_f) or math.isnan(rv_f) or math.isinf(lv_f) or math.isinf(rv_f):
+            return True, -1.0
+        lv, rv = lv_f, rv_f
         if kind == ">=":
             viol = rv - lv
         elif kind == "<=":
