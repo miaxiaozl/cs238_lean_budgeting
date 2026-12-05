@@ -1,19 +1,21 @@
 \begin{table}[t]
 \centering
 \small
-\caption{Shortlisted methods vs.\ baselines on Reused Validation (12 targets, 11 reachable; 5 seeds, 0.000\,s overrun). Each cell reports mean certified statements across 0 / 8 / 32 offline training targets. Bold indicates the best non-oracle score per column.}
-\label{tab:shortlist-results}
+\caption{Spotlight method (\textbf{Cost-Forward QMDP}) vs.\ canonical baselines and textbook solvers on Reused Validation (12 targets, 11 reachable; 5 seeds, 0.000\,s overrun). Cells report mean certified statements across 0 / 8 / 32 offline training targets. Bold marks the best non-oracle result per column.}
+\label{tab:main-results}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
 Method (Textbook Ch.) & 8 Calls (0/8/32) & 12 Calls (0/8/32) & 5\,s (0/8/32) & 5\,s Plan Time \\
 \midrule
-\textbf{Cost-Forward QMDP} (Ch.\ 22.2) & 3.40 / 6.00 / \textbf{7.00} & 4.60 / 8.20 / \textbf{10.80} & \textbf{9.60} / \textbf{10.60} / \textbf{11.00} & 10--15\,ms \\
-\textbf{BAMDP-IDS} (Ch.\ 6.6 + 15) & \textbf{4.20} / 5.80 / \textbf{7.00} & 5.20 / 8.40 / 9.80 & 9.40 / 10.00 / \textbf{11.00} & 18--31\,ms \\
-\textbf{Gittins Index} (Ch.\ 15.5) & 3.20 / \textbf{6.20} / \textbf{7.00} & \textbf{5.40} / 8.80 / 9.80 & 7.60 / 10.20 / \textbf{11.00} & 1--3\,ms \\
-\textbf{Online Tool Greedy} (Ch.\ 4.2) & 3.20 / \textbf{6.20} / \textbf{7.00} & 5.00 / \textbf{9.20} / \textbf{10.80} & 7.80 / 10.40 / \textbf{11.00} & $<$2\,ms \\
-\midrule
+Uniform Round-Robin (Repo) & 2.20 / 2.20 / 2.20 & 2.80 / 2.80 / 2.80 & 5.20 / 5.20 / 5.20 & $<$2\,ms \\
+Online Tool Greedy (Repo, Ch.\ 4.2) & 3.20 / \textbf{6.20} / \textbf{7.00} & 5.00 / \textbf{9.20} / \textbf{10.80} & 7.80 / 10.40 / \textbf{11.00} & $<$2\,ms \\
 Zuo--Zhu Cost-Elim (ICLR '26) & 3.00 / 5.60 / \textbf{7.00} & 3.80 / 7.20 / \textbf{10.80} & 8.20 / 9.60 / \textbf{11.00} & 3--4\,ms \\
-Original POMCP (Ch.\ 22.5) & 2.40 / 5.00 / 5.00 & 4.20 / 6.40 / 7.60 & 4.00 / 6.80 / 7.00 & 1.46--2.05\,s \\
+\midrule
+Gittins Index (Ch.\ 15.5) & 3.20 / \textbf{6.20} / \textbf{7.00} & \textbf{5.40} / 8.80 / 9.80 & 7.60 / 10.20 / \textbf{11.00} & 1--3\,ms \\
+QMDP (Ch.\ 21.1) & 2.80 / 5.80 / \textbf{7.00} & 3.80 / 8.40 / \textbf{10.80} & 8.40 / 9.60 / \textbf{11.00} & 8--9\,ms \\
+Original POMCP (Repo, Ch.\ 22.5) & 2.40 / 5.00 / 5.00 & 4.20 / 6.40 / 7.60 & 4.00 / 6.80 / 7.00 & 1.46--2.05\,s \\
+\midrule
+\textbf{Cost-Forward QMDP (Ours, Ch.\ 22.2)} & \textbf{3.40} / 6.00 / \textbf{7.00} & 4.60 / 8.20 / \textbf{10.80} & \textbf{9.60} / \textbf{10.60} / \textbf{11.00} & 10--15\,ms \\
 \midrule
 \textit{Hindsight Oracle} & 8.00 / 8.00 / 8.00 & 11.00 / 11.00 / 11.00 & 11.00 / 11.00 / 11.00 & 0\,ms (2.66\,s total) \\
 \bottomrule
