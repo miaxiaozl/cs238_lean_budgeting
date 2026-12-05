@@ -1,7 +1,6 @@
 """Check bounded numeric disproofs on the already evaluated Workbook panel."""
 
 import hashlib
-import itertools
 import json
 import os
 import re
@@ -9,6 +8,7 @@ import signal
 import subprocess
 from pathlib import Path
 
+from lean_budgeting.counterexample import scalar_binders, witness_search
 from lean_budgeting.schema import Statement
 from lean_budgeting.verifier import ALLOWED_AXIOMS
 
@@ -16,9 +16,6 @@ from lean_budgeting.verifier import ALLOWED_AXIOMS
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 ORIGINAL = ROOT / "results/workbook30_escalation"
-SCALAR_BINDERS = re.compile(
-    r"(?:∀\s*)?(?:\(\s*|\{\s*)?([a-zA-Z_][\w ]*)\s*:\s*(ℕ|ℤ|ℚ|ℝ)\s*(?:[)},]|$)"
-)
 AXIOM_REPORT = re.compile(r"'(workbook_\d+)' (?:does not depend on any axioms|depends on axioms:\s*\[([^\]]*)\])")
 
 
@@ -31,28 +28,6 @@ def certified_in(filename):
         row["statement_id"] for row in read_rows(ORIGINAL / filename)
         if row["verification"]["status"] == "certified"
     }
-
-
-def scalar_binders(proposition):
-    types = []
-    rest = proposition.lstrip()
-    if not rest.startswith("∀"):
-        return types
-    while match := SCALAR_BINDERS.match(rest):
-        names, domain = match.groups()
-        types.extend([domain] * len(names.split()))
-        rest = rest[match.end():].lstrip().lstrip(",").lstrip()
-    return types
-
-
-def witness_search(domains):
-    pools = [(0, 1, 2) if domain == "ℕ" else (0, 1, -1, 2, -2) for domain in domains]
-    candidates = sorted(itertools.product(*pools), key=lambda xs: (sum(map(abs, xs)), max(map(abs, xs))))
-    branches = []
-    for values in candidates[:80]:
-        terms = ", ".join(f"({value})" if value < 0 else str(value) for value in values)
-        branches.append(f"| (refine ⟨{terms}, ?_⟩ <;> norm_num [Real.cos_zero] <;> done)")
-    return "push_neg\nfirst\n  " + "\n  ".join(branches)
 
 
 def batch():

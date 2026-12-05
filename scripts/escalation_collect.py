@@ -14,6 +14,7 @@ from time import perf_counter
 
 from escalation_comparison import DIRECTIONS, TACTICS, read_rows, tactic_for
 from lean_budgeting.cli import environment
+from lean_budgeting.counterexample import ACTION as WITNESS_ACTION, CounterexampleWorker, applicable
 from lean_budgeting.schema import Attempt, Generation, Statement
 from lean_budgeting.session import PersistentLeanVerifier
 from lean_budgeting.workers import LLMWorker, SymbolicWorker, append_attempt
@@ -135,12 +136,12 @@ def audit_references(panel, verifier, path):
             stream.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
-def collect(panel, worker, tactics, path, metadata):
+def collect(panel, worker, tactics, path, metadata, directions=DIRECTIONS):
     previous = list(read_rows([path])) if path.exists() else []
     done = {(row["statement_id"], tactic_for(row), row["direction"]) for row in previous}
     for statement, setup in panel:
         for tactic in tactics:
-            for direction in DIRECTIONS:
+            for direction in directions:
                 if (statement.id, tactic, direction) in done:
                     continue
                 if tactic == "llm":
@@ -154,9 +155,17 @@ def collect(panel, worker, tactics, path, metadata):
                 if status == "certified" and setup is not None and direction != setup["reference_direction"]:
                     raise RuntimeError(f"Certificate contradicts the independently checked reference for {statement.id}")
                 append_attempt(path, statement, attempt, metadata)
-                if tactic == "llm" or status == "certified":
+                if tactic in ("llm", WITNESS_ACTION[0]) or status == "certified":
                     duration = f", generation {attempt.generation_s:.3f}s" if tactic == "llm" else ""
+                    if tactic == WITNESS_ACTION[0]:
+                        cost = attempt.settings["search_setup_s"] + verification_time(attempt)
+                        duration = f", warm search {cost:.3f}s"
                     print(f"{statement.id} {tactic} {direction}: {status}{duration}", flush=True)
+
+
+def verification_time(attempt):
+    result = attempt.verification
+    return result.proof_s if result.proof_s is not None else result.elapsed_s
 
 
 def align_completion(completion):
@@ -215,7 +224,7 @@ def recheck_model_outputs(panel, verifier, out, strip_line_comments=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("phase", choices=("symbolic", "llm", "recheck"))
+    parser.add_argument("phase", choices=("symbolic", "counterexample", "llm", "recheck"))
     parser.add_argument("--dataset", type=Path, default=ROOT / "data/escalation_fresh.jsonl")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--model-snapshot", type=Path)
@@ -234,7 +243,8 @@ def main():
     reference_path = args.output / "reference_checks.jsonl"
     verifier = PersistentLeanVerifier(
         ROOT / ".tools/mathlib", ROOT / ".tools/repl", ROOT / ".tools/elan/bin/lake",
-        elan_home=ROOT / ".tools/elan", timeout_s=TIMEOUT_S, heartbeats=HEARTBEATS,
+        elan_home=ROOT / ".tools/elan", timeout_s=15 if args.phase == "counterexample" else TIMEOUT_S,
+        heartbeats=HEARTBEATS,
         startup_timeout_s=300, max_requests=1000,
     )
     try:
@@ -242,10 +252,17 @@ def main():
         if warm.status != "certified":
             raise RuntimeError(f"Lean warmup failed: {warm.stdout} {warm.stderr}")
         manifest[f"{stage}_lean_warmup_s"] = warm.elapsed_s
+        print(f"{stage} Lean warmup {warm.elapsed_s:.2f}s", flush=True)
         if args.phase == "symbolic":
             if not args.unlabeled:
                 audit_references(panel, verifier, reference_path)
             collect(panel, SymbolicWorker(verifier), TACTICS[:-1], args.output / "symbolic_attempts.jsonl", env)
+        elif args.phase == "counterexample":
+            tactic, direction = WITNESS_ACTION
+            manifest["counterexample_timeout_s"] = verifier.timeout_s
+            collect([(statement, setup) for statement, setup in panel if applicable(statement)],
+                    CounterexampleWorker(verifier), (tactic,), args.output / "counterexample_attempts.jsonl",
+                    env, directions=(direction,))
         elif args.phase == "llm":
             if not manifest.get("symbolic_complete"):
                 raise RuntimeError("Finish the symbolic phase and reference audit before model collection")

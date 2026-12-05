@@ -188,7 +188,8 @@ class FrozenGreedy(ThompsonAllocator):
         pass
 
 
-def run_episode(statements, action_order, backend, policy, budget, unit="attempts", setup_s=0.0):
+def run_episode(statements, action_order, backend, policy, budget, unit="attempts", setup_s=0.0,
+                *, action_filter=None):
     """Budget excludes shared setup, which is added explicitly to reported totals.
 
     seconds mode is a replay model of recorded warm verification time, not live
@@ -201,7 +202,8 @@ def run_episode(statements, action_order, backend, policy, budget, unit="attempt
         raise ValueError("Attempt budgets must be whole numbers")
     if unit == "seconds" and isinstance(backend, LiveBackend):
         raise ValueError("Live backend currently supports attempt budgets only")
-    available = [Action(s.id, tactic, direction) for s in statements for tactic, direction in action_order]
+    available = [Action(s.id, tactic, direction) for s in statements for tactic, direction in action_order
+                 if action_filter is None or action_filter(s, tactic, direction)]
     history = []
     resolved = set()
     abandoned = set()

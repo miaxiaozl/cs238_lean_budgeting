@@ -1,0 +1,123 @@
+{
+  "source": "data/processed/validated.jsonl",
+  "source_sha256": "813df83974ef379697f0ba477f4cddf6cf9387af697bfe6b992cd5aebaf3fcea",
+  "selection": "Uniform seeded draw from the original 146-row pool after the recorded family exclusion. These candidates were screened in the separate Workbook audit. No audit outcomes used.",
+  "candidate_pool_count": 145,
+  "family_exclusions": {
+    "workbook_62922": "Same quadratic-roots template as development workbook_128799"
+  },
+  "draw_seed": 23860,
+  "size": 60,
+  "target_ids": [
+    "workbook_85010",
+    "workbook_28170",
+    "workbook_59308",
+    "workbook_24489",
+    "workbook_132960",
+    "workbook_130042",
+    "workbook_89565",
+    "workbook_6642",
+    "workbook_42802",
+    "workbook_32647",
+    "workbook_62957",
+    "workbook_106350",
+    "workbook_114049",
+    "workbook_76173",
+    "workbook_100510",
+    "workbook_96944",
+    "workbook_20117",
+    "workbook_35250",
+    "workbook_2789",
+    "workbook_110575",
+    "workbook_88559",
+    "workbook_124562",
+    "workbook_7706",
+    "workbook_120464",
+    "workbook_74314",
+    "workbook_7771",
+    "workbook_54198",
+    "workbook_116612",
+    "workbook_114795",
+    "workbook_73041",
+    "workbook_5825",
+    "workbook_43020",
+    "workbook_129290",
+    "workbook_51732",
+    "workbook_79333",
+    "workbook_50506",
+    "workbook_120020",
+    "workbook_90597",
+    "workbook_39172",
+    "workbook_20732",
+    "workbook_69257",
+    "workbook_96074",
+    "workbook_49146",
+    "workbook_68166",
+    "workbook_116145",
+    "workbook_57420",
+    "workbook_40471",
+    "workbook_40964",
+    "workbook_49824",
+    "workbook_7572",
+    "workbook_107398",
+    "workbook_21103",
+    "workbook_26242",
+    "workbook_51091",
+    "workbook_118984",
+    "workbook_120509",
+    "workbook_136487",
+    "workbook_121293",
+    "workbook_113950",
+    "workbook_79730"
+  ],
+  "target_sha256": "0c8ef6cc4800ff74ffa9edd4584923925a0908b789da7274d8e46578b937439f",
+  "source_split_counts": {
+    "lean_workbook_plus": 35,
+    "lean_workbook": 25
+  },
+  "witness_available": 52,
+  "expected_attempts": {
+    "symbolic": 480,
+    "counterexample": 52,
+    "llm": 120
+  },
+  "per_attempt_timeout_s": {
+    "symbolic": 5,
+    "llm_check": 5,
+    "counterexample": 15
+  },
+  "budget_s": [
+    5.0,
+    15.0,
+    30.0,
+    60.0,
+    120.0
+  ],
+  "order_seeds": [
+    0,
+    1,
+    2
+  ],
+  "pomcp": {
+    "simulations": 256,
+    "max_depth": 6,
+    "max_planning_s": 0.1,
+    "planning_fraction": 0.1
+  },
+  "model": {
+    "model_revision": "737ff8442bdd883bf18c9b76f46f8e63d03949d1",
+    "device": "Device(gpu, 0)",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "mlx_version": "0.32.5",
+    "mlx_lm_version": "0.32.2"
+  },
+  "model_name": "project-numina/Kimina-Prover-Preview-Distill-1.5B",
+  "max_tokens": 256,
+  "temperature": 0,
+  "strip_line_comments": true,
+  "primary_comparison": "Certificates at 120 seconds on one 60-statement batch, paired over three orders."
+}

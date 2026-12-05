@@ -1,0 +1,37 @@
+{
+  "configuration": {
+    "dataset": "results/workbook60_counterexample/targets.jsonl",
+    "dataset_sha256": "0c8ef6cc4800ff74ffa9edd4584923925a0908b789da7274d8e46578b937439f",
+    "model": "project-numina/Kimina-Prover-Preview-Distill-1.5B",
+    "max_tokens": 256,
+    "temperature": 0,
+    "heartbeats": 200000,
+    "timeout_s": 5,
+    "planned_replay_budgets_s": [
+      5,
+      15,
+      30,
+      60,
+      120
+    ],
+    "planned_paired_seeds": 3,
+    "machine": "arm64",
+    "lean_environment": {
+      "lean_toolchain": "leanprover/lean4:v4.8.0-rc1",
+      "mathlib_revision": "db651742f2c631e5b8525e9aabcf3d61ed094a4a",
+      "python_executable": "/Users/miaxiao/Documents/ChatGPT/CS238/cs238_lean_budgeting/.tools/fresh-mlx-env/bin/python",
+      "python_version": "3.12.15",
+      "verification_mode": "whole proof; axiom audit (backend logged per attempt)",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "repl_revision": "6d5b2c3dbfe7f8619d264bbc473ae13ac4aacf17"
+    },
+    "split_counts": {
+      "test": 60
+    },
+    "reference_labels": "unavailable"
+  }
+}

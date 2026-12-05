@@ -23,3 +23,11 @@ Run from the repository root with the project's Python environment and local Lea
 ```bash
 PYTHONPATH=src python experiments/workbook_coverage/probe.py
 ```
+
+## Timed allocator follow-up
+
+The larger comparison uniformly draws 60 statements from the Workbook rows originally tagged `train`, with the known quadratic-roots variant excluded. These rows were screened in the separate 182-statement audit. The draw uses only statement IDs and syntax. The earlier timed 30 are now development data alongside the original authored training logs. The 60 evaluation targets are disjoint from these fitting inputs.
+
+All three policies see the same four original symbolic tactics, one Kimina generation in each direction, and a numeric witness action in the disproof direction for supported targets. The fixed cheap-first order places witness search after the four symbolic tactics and before the model. The other policies share a fitted model. The replay charges measured warm Lean checks, Python witness construction, model generation, and policy time. It reports results at 5, 15, 30, 60, and 120 seconds over three orders of the same 60 statements. Lean startup and model loading are recorded separately. The original tactics and model checks have the original five-second attempt cap. The new witness action has a 15-second cap, and a replay cutoff hides an outcome that would arrive after the episode deadline.
+
+`prepare_timed_workbook.py` freezes the draw and its configuration under `results/workbook60_counterexample`. Use `scripts/escalation_collect.py` with `--unlabeled` to collect the `counterexample` phase on the earlier 30 in the `development` subdirectory. Collect the `counterexample`, `symbolic`, and `llm` phases on the 60-statement `targets.jsonl` in the run directory. For `llm`, pass `--strip-line-comments` and the same local Kimina snapshot specified in `evaluation_plan.json`. Use the project's Python environment with `PYTHONPATH=src:scripts` and run `python experiments/workbook_coverage/timed_report.py` to verify the collection and replay all policies.
