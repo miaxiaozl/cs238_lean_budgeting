@@ -1,0 +1,6232 @@
+{
+  "unit": "attempts",
+  "budgets": [
+    12.0,
+    32.0,
+    60.0
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "actions": [
+    [
+      "norm_num",
+      "prove"
+    ],
+    [
+      "norm_num",
+      "disprove"
+    ],
+    [
+      "omega",
+      "prove"
+    ],
+    [
+      "omega",
+      "disprove"
+    ],
+    [
+      "linarith",
+      "prove"
+    ],
+    [
+      "linarith",
+      "disprove"
+    ],
+    [
+      "nlinarith",
+      "prove"
+    ],
+    [
+      "nlinarith",
+      "disprove"
+    ],
+    [
+      "llm",
+      "prove"
+    ],
+    [
+      "llm",
+      "disprove"
+    ]
+  ],
+  "targets": [
+    "workbook_1556",
+    "workbook_129263",
+    "workbook_71744",
+    "workbook_32582",
+    "workbook_4265",
+    "workbook_117827"
+  ],
+  "pomcp": {
+    "simulations": 256,
+    "max_depth": 6,
+    "max_planning_s": 0.1,
+    "planning_fraction": 0.1
+  },
+  "reachable_with_logged_actions": 2,
+  "llm_training_rows": 0,
+  "model_fit": {
+    "training_rows": 256,
+    "certified_truth_labels": 30,
+    "true_labels": 21,
+    "false_labels": 9,
+    "unresolved_truth_excluded_from_conditional_fit": 2,
+    "truth_prior": 0.6764705882352942,
+    "truth_prior_source": "bounded_partial_training_labels",
+    "training_prevalence_identification_bounds": [
+      0.6470588235294118,
+      0.7058823529411765
+    ],
+    "grid_size": 21,
+    "feedback_enabled": true,
+    "feature_applicability": true,
+    "feature_families": [
+      "modular",
+      "polynomial",
+      "special_functions",
+      "linear"
+    ],
+    "feature_prior_strength": 4
+  },
+  "assumed_llm_generation_s": null,
+  "seconds_scope": "Warm Lean checks plus LLM generation and policy time. Shared startup excluded.",
+  "llm_cost_priors_s": {
+    "prove": [
+      0.05
+    ],
+    "disprove": [
+      0.05
+    ]
+  },
+  "inputs_sha256": {
+    "results/aesop_workbook_pilot/targets.jsonl": "15727321877e3bcf2ba3ef948707ae6681063a0119170054190ba33f27fc6099",
+    "results/allocation_pilot/attempts.jsonl": "27cd1dc99a601fbb951a1d2dacb66e8d27460292a03e933bd4082356a5f209b2",
+    "results/pomdp_pilot/attempts.jsonl": "0a9a7e8c4fe7923ffe21427aa878e806a3e3c142d30f55867f00e5b6978324b3",
+    "results/llm_workbook_pilot/attempts.jsonl": "fda5d9929397cf2f21c43210d890eb6c18de499778bd5ff760551d54710f5f3a",
+    "results/planner_revision/attempts.jsonl": "dcaa20944fc7821d9bf639f6537fb635a587b474d87c9a3e16f5b2079388470f"
+  },
+  "summary": [
+    {
+      "budget": 12.0,
+      "policy": "cheap_first",
+      "certificates_by_seed": [
+        0,
+        0
+      ],
+      "mean_certified": 0,
+      "mean_policy_s": 0.00010014546569436789
+    },
+    {
+      "budget": 12.0,
+      "policy": "greedy",
+      "certificates_by_seed": [
+        0,
+        0
+      ],
+      "mean_certified": 0,
+      "mean_policy_s": 0.003012687200680375
+    },
+    {
+      "budget": 12.0,
+      "policy": "pomcp",
+      "certificates_by_seed": [
+        0,
+        0
+      ],
+      "mean_certified": 0,
+      "mean_policy_s": 1.2695453943451867
+    },
+    {
+      "budget": 32.0,
+      "policy": "cheap_first",
+      "certificates_by_seed": [
+        0,
+        0
+      ],
+      "mean_certified": 0,
+      "mean_policy_s": 0.00020421051885932684
+    },
+    {
+      "budget": 32.0,
+      "policy": "greedy",
+      "certificates_by_seed": [
+        2,
+        2
+      ],
+      "mean_certified": 2,
+      "mean_policy_s": 0.00543701893184334
+    },
+    {
+      "budget": 32.0,
+      "policy": "pomcp",
+      "certificates_by_seed": [
+        1,
+        1
+      ],
+      "mean_certified": 1,
+      "mean_policy_s": 3.1743840033886954
+    },
+    {
+      "budget": 60.0,
+      "policy": "cheap_first",
+      "certificates_by_seed": [
+        2,
+        2
+      ],
+      "mean_certified": 2,
+      "mean_policy_s": 0.0003034784458577633
+    },
+    {
+      "budget": 60.0,
+      "policy": "greedy",
+      "certificates_by_seed": [
+        2,
+        2
+      ],
+      "mean_certified": 2,
+      "mean_policy_s": 0.006356121972203255
+    },
+    {
+      "budget": 60.0,
+      "policy": "pomcp",
+      "certificates_by_seed": [
+        2,
+        2
+      ],
+      "mean_certified": 2,
+      "mean_policy_s": 3.948441354208626
+    }
+  ],
+  "episodes": [
+    {
+      "unit": "attempts",
+      "budget": 12.0,
+      "spent": 12.0,
+      "certified": 0,
+      "attempts_observed": 12,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "timeout",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.00010620802640914917,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "cheap_first",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 12.0,
+      "spent": 12.0,
+      "certified": 0,
+      "attempts_observed": 12,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.0031174581963568926,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "greedy",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 12.0,
+      "spent": 12.0,
+      "certified": 0,
+      "attempts_observed": 12,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 1.1829445003531873,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "pomcp",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 12.0,
+      "spent": 12.0,
+      "certified": 0,
+      "attempts_observed": 12,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 9.40829049795866e-05,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "cheap_first",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 12.0,
+      "spent": 12.0,
+      "certified": 0,
+      "attempts_observed": 12,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.0029079162050038576,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "greedy",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 12.0,
+      "spent": 12.0,
+      "certified": 0,
+      "attempts_observed": 12,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "workbook_71744"
+          },
+          "spent": 8.0,
+          "status": "abandoned",
+          "certified": 0
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "workbook_129263"
+          },
+          "spent": 8.0,
+          "status": "abandoned",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [
+        "workbook_129263",
+        "workbook_71744"
+      ],
+      "policy_s": 1.356146288337186,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "pomcp",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 32.0,
+      "spent": 32.0,
+      "certified": 0,
+      "attempts_observed": 32,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.00020266976207494736,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "cheap_first",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 32.0,
+      "spent": 32.0,
+      "certified": 2,
+      "attempts_observed": 32,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 18.0,
+          "status": "certified",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.005421041278168559,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "greedy",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 32.0,
+      "spent": 32.0,
+      "certified": 1,
+      "attempts_observed": 32,
+      "resolved_ids": [
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "workbook_4265"
+          },
+          "spent": 15.0,
+          "status": "abandoned",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 19.0,
+          "status": "timeout",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 24.0,
+          "status": "timeout",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 1
+        }
+      ],
+      "abandoned_ids": [
+        "workbook_4265"
+      ],
+      "policy_s": 3.1805810446385294,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "pomcp",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 32.0,
+      "spent": 32.0,
+      "certified": 0,
+      "attempts_observed": 32,
+      "resolved_ids": [],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 0
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.00020575127564370632,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "cheap_first",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 32.0,
+      "spent": 32.0,
+      "certified": 2,
+      "attempts_observed": 32,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 18.0,
+          "status": "certified",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.005452996585518122,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "greedy",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 32.0,
+      "spent": 32.0,
+      "certified": 1,
+      "attempts_observed": 32,
+      "resolved_ids": [
+        "workbook_4265"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 13.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "workbook_1556"
+          },
+          "spent": 17.0,
+          "status": "abandoned",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 1
+        }
+      ],
+      "abandoned_ids": [
+        "workbook_1556"
+      ],
+      "policy_s": 3.1681869621388614,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "pomcp",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 60.0,
+      "spent": 59.0,
+      "certified": 2,
+      "attempts_observed": 59,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 33.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 34.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 35.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 36.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 37.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 38.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 39.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 40.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 41.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 42.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 43.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 44.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 45.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 46.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 47.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 48.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 49.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 50.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 51.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 52.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 53.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 54.0,
+          "status": "timeout",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 55.0,
+          "status": "certified",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 56.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 57.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 58.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 59.0,
+          "status": "failed",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.000293082557618618,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "cheap_first",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 60.0,
+      "spent": 47.0,
+      "certified": 2,
+      "attempts_observed": 47,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 18.0,
+          "status": "certified",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 33.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 34.0,
+          "status": "timeout",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 35.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 36.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 37.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 38.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 39.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 40.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 41.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 42.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 43.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 44.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 45.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 46.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 47.0,
+          "status": "failed",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.00633453531190753,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "greedy",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 60.0,
+      "spent": 41.0,
+      "certified": 2,
+      "attempts_observed": 41,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 6.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "workbook_1556"
+          },
+          "spent": 13.0,
+          "status": "abandoned",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 16.0,
+          "status": "timeout",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 24.0,
+          "status": "timeout",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "kind": "abandon",
+            "statement_id": "workbook_117827"
+          },
+          "spent": 30.0,
+          "status": "abandoned",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 33.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 34.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 35.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 36.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 37.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 38.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 39.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 40.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 41.0,
+          "status": "certified",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [
+        "workbook_117827",
+        "workbook_1556"
+      ],
+      "policy_s": 3.792346878675744,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "pomcp",
+      "seed": 0
+    },
+    {
+      "unit": "attempts",
+      "budget": 60.0,
+      "spent": 59.0,
+      "certified": 2,
+      "attempts_observed": 59,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 6.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 33.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 34.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 35.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 36.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 37.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 38.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 39.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 40.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 41.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 42.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 43.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 44.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 45.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 46.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 47.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 48.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 49.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 50.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 51.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 52.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 53.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 54.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 55.0,
+          "status": "certified",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 56.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 57.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 58.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 59.0,
+          "status": "failed",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.00031387433409690857,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "cheap_first",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 60.0,
+      "spent": 47.0,
+      "certified": 2,
+      "attempts_observed": 47,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 13.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 14.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 18.0,
+          "status": "certified",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 33.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 34.0,
+          "status": "timeout",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 35.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 36.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 37.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 38.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 39.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 40.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 41.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 42.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 43.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 44.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 45.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 46.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 47.0,
+          "status": "failed",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 0.00637770863249898,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "greedy",
+      "seed": 1
+    },
+    {
+      "unit": "attempts",
+      "budget": 60.0,
+      "spent": 46.0,
+      "certified": 2,
+      "attempts_observed": 46,
+      "resolved_ids": [
+        "workbook_4265",
+        "workbook_71744"
+      ],
+      "trace": [
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 1.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 2.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 3.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 4.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 5.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 6.0,
+          "status": "timeout",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 7.0,
+          "status": "failed",
+          "certified": 0
+        },
+        {
+          "action": {
+            "statement_id": "workbook_71744",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 8.0,
+          "status": "certified",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 9.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 10.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 11.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 12.0,
+          "status": "failed",
+          "certified": 1
+        },
+        {
+          "action": {
+            "statement_id": "workbook_4265",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 13.0,
+          "status": "certified",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 14.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 15.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 16.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 17.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 18.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 19.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 20.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 21.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 22.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 23.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 24.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 25.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 26.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 27.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "disprove"
+          },
+          "spent": 28.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 29.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 30.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 31.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "prove"
+          },
+          "spent": 32.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 33.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 34.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "nlinarith",
+            "direction": "prove"
+          },
+          "spent": 35.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "norm_num",
+            "direction": "disprove"
+          },
+          "spent": 36.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 37.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 38.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 39.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "nlinarith",
+            "direction": "disprove"
+          },
+          "spent": 40.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "omega",
+            "direction": "disprove"
+          },
+          "spent": 41.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_129263",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 42.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_117827",
+            "tactic": "linarith",
+            "direction": "disprove"
+          },
+          "spent": 43.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "norm_num",
+            "direction": "prove"
+          },
+          "spent": 44.0,
+          "status": "failed",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_32582",
+            "tactic": "llm",
+            "direction": "prove"
+          },
+          "spent": 45.0,
+          "status": "timeout",
+          "certified": 2
+        },
+        {
+          "action": {
+            "statement_id": "workbook_1556",
+            "tactic": "omega",
+            "direction": "prove"
+          },
+          "spent": 46.0,
+          "status": "failed",
+          "certified": 2
+        }
+      ],
+      "abandoned_ids": [],
+      "policy_s": 4.104535829741508,
+      "shared_setup_s": 0.0,
+      "budget_overrun_s": 0.0,
+      "total_modeled_s": null,
+      "policy": "pomcp",
+      "seed": 1
+    }
+  ]
+}

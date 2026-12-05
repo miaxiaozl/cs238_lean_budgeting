@@ -1,0 +1,315 @@
+{
+  "seed": 2381206,
+  "previous_revision": "8328d7670ca8db44e00e33bd0e484853d8409bdf",
+  "law_sha256": "e30e1a6735011ff36fdb228d37b232eb7cda9d4a836cbbefc69c07e6871c8010",
+  "panels": [
+    {
+      "panel": 0,
+      "split": "dev",
+      "sources": [
+        1096,
+        2074
+      ],
+      "destinations": [
+        2585,
+        4063,
+        1155
+      ],
+      "sampling": "shuffled",
+      "hubs": [
+        2,
+        5
+      ]
+    },
+    {
+      "panel": 1,
+      "split": "dev",
+      "sources": [
+        91,
+        90
+      ],
+      "destinations": [
+        87,
+        73,
+        60
+      ],
+      "sampling": "same_shape",
+      "hubs": [
+        2,
+        21
+      ]
+    },
+    {
+      "panel": 2,
+      "split": "dev",
+      "sources": [
+        3649,
+        3715
+      ],
+      "destinations": [
+        1984,
+        3483,
+        105
+      ],
+      "sampling": "shuffled",
+      "hubs": [
+        7,
+        4
+      ]
+    },
+    {
+      "panel": 3,
+      "split": "dev",
+      "sources": [
+        3756,
+        3782
+      ],
+      "destinations": [
+        3850,
+        3700,
+        3698
+      ],
+      "sampling": "same_shape",
+      "hubs": [
+        41,
+        46
+      ]
+    },
+    {
+      "panel": 4,
+      "split": "test",
+      "sources": [
+        2073,
+        3170
+      ],
+      "destinations": [
+        2132,
+        4172,
+        3149
+      ],
+      "sampling": "shuffled",
+      "hubs": [
+        7,
+        288
+      ]
+    },
+    {
+      "panel": 5,
+      "split": "test",
+      "sources": [
+        2833,
+        2673
+      ],
+      "destinations": [
+        2691,
+        2803,
+        2710
+      ],
+      "sampling": "same_shape",
+      "hubs": [
+        2,
+        32
+      ]
+    },
+    {
+      "panel": 6,
+      "split": "test",
+      "sources": [
+        3169,
+        3517
+      ],
+      "destinations": [
+        282,
+        3171,
+        4197
+      ],
+      "sampling": "shuffled",
+      "hubs": [
+        2,
+        4
+      ]
+    },
+    {
+      "panel": 7,
+      "split": "test",
+      "sources": [
+        4669,
+        4632
+      ],
+      "destinations": [
+        4589,
+        4607,
+        4693
+      ],
+      "sampling": "same_shape",
+      "hubs": [
+        27,
+        34
+      ]
+    },
+    {
+      "panel": 8,
+      "split": "test",
+      "sources": [
+        4518,
+        2898
+      ],
+      "destinations": [
+        2444,
+        922,
+        2256
+      ],
+      "sampling": "shuffled",
+      "hubs": [
+        2,
+        25
+      ]
+    },
+    {
+      "panel": 9,
+      "split": "test",
+      "sources": [
+        3255,
+        3402
+      ],
+      "destinations": [
+        3308,
+        3444,
+        3390
+      ],
+      "sampling": "same_shape",
+      "hubs": [
+        7,
+        49
+      ]
+    },
+    {
+      "panel": 10,
+      "split": "test",
+      "sources": [
+        4242,
+        4120
+      ],
+      "destinations": [
+        4115,
+        2855,
+        2314
+      ],
+      "sampling": "shuffled",
+      "hubs": [
+        4,
+        5
+      ]
+    },
+    {
+      "panel": 11,
+      "split": "test",
+      "sources": [
+        3168,
+        3060
+      ],
+      "destinations": [
+        3230,
+        3142,
+        3108
+      ],
+      "sampling": "same_shape",
+      "hubs": [
+        2,
+        5
+      ]
+    }
+  ],
+  "endpoints_excluded": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    15,
+    28,
+    37,
+    107,
+    302,
+    393,
+    619,
+    649,
+    654,
+    723,
+    751,
+    777,
+    800,
+    817,
+    831,
+    836,
+    880,
+    910,
+    919,
+    963,
+    966,
+    1158,
+    1368,
+    1653,
+    1694,
+    1705,
+    1717,
+    1719,
+    1822,
+    1839,
+    1881,
+    1884,
+    1927,
+    2001,
+    2293,
+    2296,
+    2304,
+    2391,
+    2392,
+    2393,
+    2442,
+    2579,
+    2630,
+    2658,
+    2712,
+    2802,
+    2832,
+    2836,
+    2999,
+    3008,
+    3096,
+    3097,
+    3473,
+    3554,
+    3665,
+    3894,
+    3966,
+    4016,
+    4144,
+    4195,
+    4243,
+    4433,
+    4506,
+    4570,
+    4685,
+    4686
+  ],
+  "repeats": 2,
+  "primary_s": 8,
+  "checkpoints_s": [
+    1,
+    3,
+    8
+  ],
+  "workers": [
+    "original",
+    "strong"
+  ],
+  "methods": [
+    "greedy",
+    "midpoint",
+    "graph_pomcp"
+  ],
+  "primary": "count at eight warm seconds, then time to match greedy's final yield per paired episode",
+  "route_audit": "three paired repetitions of direct and both-leg routes, and shared-leg batches"
+}

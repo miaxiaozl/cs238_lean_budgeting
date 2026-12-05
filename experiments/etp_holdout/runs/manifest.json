@@ -1,0 +1,47 @@
+{
+  "hashes": {
+    "experiments/etp_holdout/panel.py": "8ecc5a114dcc3d530ca7249b9de5d0d21eeb023dfea4128a419adbbd92a0444f",
+    "experiments/etp_holdout/workers.py": "b4a9d73ef67956da8639ea46a2207934266f9cafc4596eb4bfcdde89801ca890",
+    "experiments/etp_holdout/common.py": "fae4399abc817182229c9fc1518011d6f23f19bef844a1e5d84082e3c5ce24fc",
+    "experiments/etp_holdout/policies.py": "c4bbebe38601cc7d71ec3674b2b895f8a06c7ac9295a52deb03697b05bf62834",
+    "experiments/etp_holdout/evaluate.py": "585575e44f3f5135b83ce1975860f6b88a429eb616ea2d8c085c6d14305dac11",
+    "experiments/etp_holdout/design.json": "7d8238ade5bfe972bf582490939c755b7dbda280e0c233f1f52008983639cd8e",
+    "experiments/etp_holdout/equations.txt": "e30e1a6735011ff36fdb228d37b232eb7cda9d4a836cbbefc69c07e6871c8010",
+    "experiments/etp_holdout/train.py": "7b8d5ca1ff3692b68bba18f8ecf711c58ddcd30ad6c5ae8dfe7ce35d53d9cd01",
+    "experiments/etp_holdout/dev/panel0.json": "8db65bd17528a938346c4c7449d42d484aee3f97c8bbb73f9185865d4b0f705a",
+    "experiments/etp_holdout/dev/panel1.json": "35d96cb0d1722d1d5cfe2d23f5b45383555786e23fea3af1ee3970e15e5bbd59",
+    "experiments/etp_holdout/dev/panel2.json": "96daf1d5855788ebd5d481dd1e9a4bb9b05754d249f2f6e2f3e4cc44441223df",
+    "experiments/etp_holdout/dev/panel3.json": "0d4991dc8d2e4d4e70ecb228d6657466b73abe150784ccb93b361ab0552597be",
+    "src/lean_budgeting/pomcp.py": "5b3e7f44a37ff0c349123febc556d18aab52de9b6b4a1418f855a9d715c45ef7",
+    "src/lean_budgeting/pomdp_model.py": "f01bd89b358cc5df0f0895db5c15d25629e89b63bc4144e2f042b4eabdc789e7",
+    "src/lean_budgeting/allocation.py": "6b2ba081d758d358ab8b9e60c34dd8dc274e2ee0934e5a248bcd34a9f25597d2",
+    "src/lean_budgeting/session.py": "41596242deb0e698bb54b271166027ae53e0e855187004771941107d44fd8b47",
+    "experiments/lemma_reuse/run.py": "b250e917f64bbd556548e5ad5232beb441a3c58a521393685ed81d588d3e5e6a"
+  },
+  "model": {
+    "training_rows": 88,
+    "certified_truth_labels": 38,
+    "true_labels": 24,
+    "false_labels": 14,
+    "unresolved_truth_excluded_from_conditional_fit": 26,
+    "truth_prior": 0.5757575757575757,
+    "truth_prior_source": "bounded_partial_training_labels",
+    "training_prevalence_identification_bounds": [
+      0.3787878787878788,
+      0.7727272727272727
+    ],
+    "grid_size": 21,
+    "feedback_enabled": true,
+    "feature_applicability": false,
+    "feature_families": [
+      "modular",
+      "polynomial",
+      "special_functions",
+      "linear"
+    ],
+    "feature_prior_strength": null
+  },
+  "compose_s": 0.021927187452092767,
+  "primary": "certificates completed by eight warm seconds",
+  "useful": "verified auxiliary implication used in a composed target certificate before deadline"
+}

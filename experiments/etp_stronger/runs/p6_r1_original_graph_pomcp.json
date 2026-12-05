@@ -1,0 +1,265 @@
+{
+  "method": "graph_pomcp",
+  "panel": 6,
+  "seed": 32761,
+  "budget": 8,
+  "wall_s": 1.8051604579668492,
+  "trace": [
+    {
+      "choice": {
+        "kind": "abandon",
+        "statement_id": "3169_2"
+      },
+      "choose_s": 0.10016029211692512,
+      "sims": 67,
+      "fallback": null,
+      "kind": "control",
+      "elapsed_s": 0.10081591689959168
+    },
+    {
+      "choice": {
+        "statement_id": "3169_4197",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10024950001388788,
+      "sims": 71,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.0192327918484807,
+      "auxiliary": false,
+      "elapsed_s": 0.22035416681319475,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "3517_282",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.1001358749344945,
+      "sims": 79,
+      "fallback": null,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.004373417003080249,
+      "auxiliary": false,
+      "elapsed_s": 0.32491812482476234,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "3169_282",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10016987496055663,
+      "sims": 82,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.0226179170422256,
+      "auxiliary": false,
+      "elapsed_s": 0.44776424998417497,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "3517_2",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10036475001834333,
+      "sims": 60,
+      "fallback": null,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 3.183283843100071e-05,
+      "auxiliary": true,
+      "elapsed_s": 0.5482334578409791,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "3517_3171",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10016754199750721,
+      "sims": 53,
+      "fallback": null,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.02878054091706872,
+      "auxiliary": false,
+      "elapsed_s": 0.6773188749793917,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4_282",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10034266696311533,
+      "sims": 50,
+      "fallback": null,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.0034815408289432526,
+      "auxiliary": true,
+      "elapsed_s": 0.7812526249326766,
+      "credit": true
+    },
+    {
+      "choice": {
+        "kind": "abandon",
+        "statement_id": "3517_4"
+      },
+      "choose_s": 0.10023979097604752,
+      "sims": 80,
+      "fallback": null,
+      "kind": "control",
+      "elapsed_s": 0.8815100418869406
+    },
+    {
+      "choice": {
+        "statement_id": "3517_4197",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 0.10015424992889166,
+      "sims": 102,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.04193491698242724,
+      "auxiliary": false,
+      "elapsed_s": 1.0236842918675393,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "2_282",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10014791693538427,
+      "sims": 140,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.028000999940559268,
+      "auxiliary": true,
+      "elapsed_s": 1.1518951668404043,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "3517_282",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 0.10014287498779595,
+      "sims": 172,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.03786095813848078,
+      "auxiliary": false,
+      "elapsed_s": 1.2899633329361677,
+      "credit": true
+    },
+    {
+      "choice": {
+        "kind": "abandon",
+        "statement_id": "4_4197"
+      },
+      "choose_s": 0.10021712514571846,
+      "sims": 176,
+      "fallback": null,
+      "kind": "control",
+      "elapsed_s": 1.3901933329179883
+    },
+    {
+      "choice": {
+        "statement_id": "4_3171",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10018375003710389,
+      "sims": 166,
+      "fallback": null,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.0027752078603953123,
+      "auxiliary": true,
+      "elapsed_s": 1.4932239579502493,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "3169_3171",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.10020762495696545,
+      "sims": 222,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.035074417013674974,
+      "auxiliary": false,
+      "elapsed_s": 1.6285869998391718,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "2_4197",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.05203150003217161,
+      "sims": 256,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.03609262499958277,
+      "auxiliary": true,
+      "elapsed_s": 1.7167842499911785,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "3517_3171",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 0.03934220899827778,
+      "sims": 256,
+      "fallback": null,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.048946249997243285,
+      "auxiliary": false,
+      "elapsed_s": 1.8051538749132305,
+      "credit": true
+    }
+  ],
+  "worker": "original",
+  "repeat": 1
+}

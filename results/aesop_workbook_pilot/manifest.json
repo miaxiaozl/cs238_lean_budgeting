@@ -1,0 +1,52 @@
+{
+  "source_logs_sha256": {
+    "results/allocation_pilot/attempts.jsonl": "27cd1dc99a601fbb951a1d2dacb66e8d27460292a03e933bd4082356a5f209b2",
+    "results/pomdp_pilot/attempts.jsonl": "0a9a7e8c4fe7923ffe21427aa878e806a3e3c142d30f55867f00e5b6978324b3"
+  },
+  "selection_rule": "Workbook statements without a certificate in either of the two existing pilots, with complete cheap-tactic logs.",
+  "uncovered_ids": [
+    "workbook_1556",
+    "workbook_129263",
+    "workbook_71744",
+    "workbook_32582",
+    "workbook_4265",
+    "workbook_117827"
+  ],
+  "cheap_tactics": [
+    "norm_num",
+    "omega",
+    "linarith",
+    "nlinarith"
+  ],
+  "cheap_outcomes": {
+    "failed": 47,
+    "timeout": 1
+  },
+  "new_tactic": "aesop",
+  "directions": [
+    "prove",
+    "disprove"
+  ],
+  "timeout_s": 5,
+  "heartbeats": 200000,
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.8.0-rc1",
+    "mathlib_revision": "db651742f2c631e5b8525e9aabcf3d61ed094a4a",
+    "python_executable": "/opt/miniconda3/envs/cs238/bin/python",
+    "python_version": "3.12.15",
+    "verification_mode": "whole proof; axiom audit (backend logged per attempt)",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "repl_revision": "6d5b2c3dbfe7f8619d264bbc473ae13ac4aacf17"
+  },
+  "complete": true,
+  "warmup": {
+    "status": "certified",
+    "elapsed_s": 73.05724854115397,
+    "startup_s": 72.94217766588554,
+    "proof_s": 0.11483179195784032
+  }
+}

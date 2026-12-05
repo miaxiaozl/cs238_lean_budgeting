@@ -4,8 +4,10 @@ Python workers for proving or disproving statements with a local Lean verifier.
 Python controls data, execution, model calls, and logs. Lean/Mathlib are external
 verification dependencies; there is no Julia code.
 
-The [experiment comparison](docs/learning_comparison.md) describes the latest
-results. The [status update source](status_update/main.tex) and
+The [experiment evidence index](docs/experiment_evidence.md) brings together
+the results, run artifacts, and priorities for larger evaluations. The
+[midpoint learning comparison](docs/learning_comparison.md),
+[status update source](status_update/main.tex), and
 [Overleaf package](status_update_overleaf.zip) are also included.
 
 Local development uses the existing `cs238` conda environment (Python 3.12).
@@ -241,3 +243,70 @@ frozen counterpart most clearly with no offline data; extra benefit diminishes
 with extensive training. Current POMCP still shows no consistent advantage.
 Offline data-collection costs are reported separately, and the report distinguishes
 shared tool learning from per-statement belief updates.
+
+## Cheap-first, greedy, and POMCP replay
+
+`scripts/escalation_comparison.py` compares round-robin cheap-first allocation,
+statement-belief greedy, and POMCP on the same actions and paired seeds. Greedy
+and POMCP use the same model fitted from the training logs. The evaluation table
+needs one logged outcome per statement, tool, and direction, including failures.
+
+Run the six-statement Workbook wiring check from the repository root.
+
+```bash
+PYTHONPATH=src python3 scripts/escalation_comparison.py \
+  --targets results/aesop_workbook_pilot/targets.jsonl \
+  --evaluation-log results/allocation_pilot/attempts.jsonl \
+  --evaluation-log results/pomdp_pilot/attempts.jsonl \
+  --evaluation-log results/llm_workbook_pilot/attempts.jsonl \
+  --training-log results/allocation_pilot/attempts.jsonl \
+  --training-log results/planner_revision/attempts.jsonl \
+  --unit attempts --budgets 12 32 60 --seeds 2 \
+  --output results/llm_workbook_pilot/comparison_attempts_replay.json
+```
+
+For a timed comparison, use `--unit seconds` and log model generation time for
+each LLM action. Seconds also charge warm Lean checks and policy time. Codex chat
+generation time is unavailable for the pilot. Running it in seconds requires an
+explicit `--assumed-llm-generation-s` and yields a sensitivity check. The six
+targets were selected from cheap-tactic failures and are a coverage pilot.
+
+The fresh timed panel is in `data/escalation_fresh.jsonl`. The collector checks
+the reference proofs separately and keeps reference directions out of the policy
+and model inputs. Its `symbolic`, `llm`, and `recheck` phases use the same output
+directory. The LLM phase uses a local Kimina MLX snapshot and measures generation
+per attempt. The recheck aligns generated tactic indentation without changing
+tokens or regenerating. It saves separate Lean verdicts and retains the original
+generation times.
+
+Replay the timed panel after collection and the layout recheck.
+
+```bash
+PYTHONPATH=src python3 scripts/escalation_comparison.py \
+  --targets results/fresh_escalation/test_targets.jsonl \
+  --evaluation-log results/fresh_escalation/symbolic_attempts.jsonl \
+  --evaluation-log results/fresh_escalation/normalized_llm_attempts.jsonl \
+  --training-log results/fresh_escalation/symbolic_attempts.jsonl \
+  --training-log results/fresh_escalation/normalized_llm_attempts.jsonl \
+  --unit seconds --budgets 5 15 30 60 120 --seeds 3 \
+  --output results/fresh_escalation/comparison_replay.json
+```
+
+To recheck the complete 12-statement collection with standalone Lean comments
+removed, run `escalation_collect.py recheck --strip-line-comments` with its
+existing output directory. Replay using `comment_cleaned_llm_attempts.jsonl` in
+both log arguments. The original verifier outcomes and generation timings are
+retained in the original collection files.
+
+The 32-statement holdout is in `data/escalation_larger.jsonl`. Collect `symbolic`
+and `llm --strip-line-comments` with that dataset and a new output directory.
+Use the new symbolic and LLM logs for evaluation, and the original symbolic and
+comment-cleaned LLM logs for training. Only their `train` rows enter the fit.
+Pass `--shared-cheap-pass` for the comparison in which all policies run the
+same `norm_num` screen before choosing what to try next. The fixed policy then
+tries the LLM before any remaining symbolic tactics.
+
+For Workbook statements without verified reference labels, use `--unlabeled`
+with the collector. Supply JSONL `Statement` records with the original source,
+imports, and namespace metadata. Score Lean-certified proofs or disproofs and
+record the other statements as unresolved.

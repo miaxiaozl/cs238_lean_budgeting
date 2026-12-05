@@ -1,0 +1,58 @@
+import Lean
+
+set_option maxHeartbeats 2000000
+
+set_option maxRecDepth 8192
+def L2 (A : Type) (op : A → A → A) := ∀ x y : A, x = y
+def L32 (A : Type) (op : A → A → A) := ∀ x y : A, x = (op (op y y) y)
+def L2673 (A : Type) (op : A → A → A) := ∀ x y : A, x = (op (op (op x y) (op y y)) y)
+def L2691 (A : Type) (op : A → A → A) := ∀ w x y z : A, x = (op (op (op x y) (op z w)) x)
+def L2710 (A : Type) (op : A → A → A) := ∀ x y : A, x = (op (op (op y x) (op y y)) y)
+def L2803 (A : Type) (op : A → A → A) := ∀ u w x y z : A, x = (op (op (op y z) (op y w)) u)
+def L2833 (A : Type) (op : A → A → A) := ∀ w x y z : A, x = (op (op (op y z) (op w z)) z)
+def m0 (a b : Bool) := if a then (if b then false else false) else (if b then false else false)
+def m1 (a b : Bool) := if a then (if b then false else false) else (if b then false else true)
+def m2 (a b : Bool) := if a then (if b then false else false) else (if b then true else false)
+def m3 (a b : Bool) := if a then (if b then false else false) else (if b then true else true)
+def m4 (a b : Bool) := if a then (if b then false else true) else (if b then false else false)
+def m5 (a b : Bool) := if a then (if b then false else true) else (if b then false else true)
+def m6 (a b : Bool) := if a then (if b then false else true) else (if b then true else false)
+def m7 (a b : Bool) := if a then (if b then false else true) else (if b then true else true)
+def m8 (a b : Bool) := if a then (if b then true else false) else (if b then false else false)
+def m9 (a b : Bool) := if a then (if b then true else false) else (if b then false else true)
+def m10 (a b : Bool) := if a then (if b then true else false) else (if b then true else false)
+def m11 (a b : Bool) := if a then (if b then true else false) else (if b then true else true)
+def m12 (a b : Bool) := if a then (if b then true else true) else (if b then false else false)
+def m13 (a b : Bool) := if a then (if b then true else true) else (if b then false else true)
+def m14 (a b : Bool) := if a then (if b then true else true) else (if b then true else false)
+def m15 (a b : Bool) := if a then (if b then true else true) else (if b then true else true)
+
+theorem c2833_2691_prove : (∀ (A : Type) (op : A → A → A), L2833 A op → L2691 A op) := by
+  intro A op h w x y z
+  exact (Eq.trans (Eq.trans rfl (h w x w w)) (Eq.symm (Eq.trans rfl (h w (op (op (op x y) (op z w)) x) w w))))
+#print axioms c2833_2691_prove
+
+theorem c2833_2710_prove : (∀ (A : Type) (op : A → A → A), L2833 A op → L2710 A op) := by
+  intro A op h x y
+  exact (Eq.trans (Eq.trans rfl (h x x x x)) (Eq.symm (Eq.trans rfl (h x (op (op (op y x) (op y y)) y) x x))))
+#print axioms c2833_2710_prove
+
+theorem c2833_2803_prove : (∀ (A : Type) (op : A → A → A), L2833 A op → L2803 A op) := by
+  intro A op h u w x y z
+  exact (Eq.trans (Eq.trans rfl (h u x u u)) (Eq.symm (Eq.trans rfl (h u (op (op (op y z) (op y w)) u) u u))))
+#print axioms c2833_2803_prove
+
+theorem c2673_2710_disprove : ¬ (∀ (A : Type) (op : A → A → A), L2673 A op → L2710 A op) := by
+  intro claim
+  exact (by unfold L2710; decide : ¬ L2710 Bool m12) (claim Bool m12 (by unfold L2673; decide))
+#print axioms c2673_2710_disprove
+
+theorem c2673_2803_disprove : ¬ (∀ (A : Type) (op : A → A → A), L2673 A op → L2803 A op) := by
+  intro claim
+  exact (by unfold L2803; decide : ¬ L2803 Bool m6) (claim Bool m6 (by unfold L2673; decide))
+#print axioms c2673_2803_disprove
+
+theorem c2673_2691_disprove : ¬ (∀ (A : Type) (op : A → A → A), L2673 A op → L2691 A op) := by
+  intro claim
+  exact (by unfold L2691; decide : ¬ L2691 Bool m6) (claim Bool m6 (by unfold L2673; decide))
+#print axioms c2673_2691_disprove

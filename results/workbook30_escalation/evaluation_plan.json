@@ -1,0 +1,96 @@
+{
+  "selection": "All well-formed records in the pinned Workbook test split excluding the six used in the earlier coverage trial.",
+  "source_validated_test": 36,
+  "source": "data/processed/validated.jsonl",
+  "source_sha256": "813df83974ef379697f0ba477f4cddf6cf9387af697bfe6b992cd5aebaf3fcea",
+  "exclusion_logs_sha256": {
+    "results/allocation_pilot/attempts.jsonl": "27cd1dc99a601fbb951a1d2dacb66e8d27460292a03e933bd4082356a5f209b2",
+    "results/pomdp_pilot/attempts.jsonl": "0a9a7e8c4fe7923ffe21427aa878e806a3e3c142d30f55867f00e5b6978324b3",
+    "results/llm_workbook_pilot/attempts.jsonl": "fda5d9929397cf2f21c43210d890eb6c18de499778bd5ff760551d54710f5f3a"
+  },
+  "excluded_ids": [
+    "workbook_117827",
+    "workbook_129263",
+    "workbook_1556",
+    "workbook_32582",
+    "workbook_4265",
+    "workbook_71744"
+  ],
+  "dataset_sha256": "1c37b2ae07da3d977e277687bca01a8a614ccf6707bdebb4348bc6a710aee8b4",
+  "ids": [
+    "workbook_64657",
+    "workbook_83403",
+    "workbook_68449",
+    "workbook_122280",
+    "workbook_74088",
+    "workbook_62734",
+    "workbook_97223",
+    "workbook_118544",
+    "workbook_134628",
+    "workbook_68611",
+    "workbook_99721",
+    "workbook_37327",
+    "workbook_42801",
+    "workbook_133890",
+    "workbook_23415",
+    "workbook_41413",
+    "workbook_36824",
+    "workbook_120744",
+    "workbook_10068",
+    "workbook_48439",
+    "workbook_128799",
+    "workbook_126214",
+    "workbook_17896",
+    "workbook_110752",
+    "workbook_127225",
+    "workbook_77679",
+    "workbook_120498",
+    "workbook_76600",
+    "workbook_113241",
+    "workbook_123035"
+  ],
+  "source_split_counts": {
+    "lean_workbook_plus": 22,
+    "lean_workbook": 8
+  },
+  "truth_labels": "Unavailable. Score only Lean-verified proofs or disproofs.",
+  "model": {
+    "model_revision": "737ff8442bdd883bf18c9b76f46f8e63d03949d1",
+    "device": "Device(gpu, 0)",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "mlx_version": "0.32.5",
+    "mlx_lm_version": "0.32.2"
+  },
+  "model_name": "project-numina/Kimina-Prover-Preview-Distill-1.5B",
+  "max_tokens": 256,
+  "temperature": 0,
+  "strip_line_comments": true,
+  "budgets_s": [
+    5.0,
+    15.0,
+    30.0,
+    60.0,
+    120.0
+  ],
+  "order_seeds": [
+    0,
+    1,
+    2
+  ],
+  "pomcp": {
+    "simulations": 256,
+    "max_depth": 6,
+    "max_planning_s": 0.1,
+    "planning_fraction": 0.1
+  },
+  "training_log_sha256": {
+    "results/fresh_escalation/symbolic_attempts.jsonl": "507ccd731dd01d7943187d24ac9762f1daebdb5b3dcfcb11c1013bcbac4a40f3",
+    "results/fresh_escalation/comment_cleaned_llm_attempts.jsonl": "f65b37a31d739653efe7a2bf98ca6d08f512bd37edf2c6428dc3c54b8c773990"
+  },
+  "reference_comparison": "results/larger_escalation/comparison_replay.json",
+  "reference_comparison_sha256": "1bfc2476f2e707293bbacb7e303d707fdc07b58e5b0de6280c1e1abc93493455"
+}

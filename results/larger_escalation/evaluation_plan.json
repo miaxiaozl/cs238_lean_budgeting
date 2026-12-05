@@ -1,0 +1,33 @@
+{
+  "evaluation_target_file": "data/escalation_larger.jsonl",
+  "evaluation_target_sha256": "1f33b2fa14b694bba5b36768df3c413b5c29fb803b80bb63df0144c4bec708ed",
+  "selection": "Locally authored. Eight intended examples in each of easy true, easy false, hard true, and hard false. Retain all statements.",
+  "calibration": "Only the six original training statements. Do not train on either test panel.",
+  "calibration_log_sha256": {
+    "results/fresh_escalation/symbolic_attempts.jsonl": "507ccd731dd01d7943187d24ac9762f1daebdb5b3dcfcb11c1013bcbac4a40f3",
+    "results/fresh_escalation/comment_cleaned_llm_attempts.jsonl": "f65b37a31d739653efe7a2bf98ca6d08f512bd37edf2c6428dc3c54b8c773990"
+  },
+  "proof_extraction": "Uniform layout alignment and removal of standalone Lean line comments. Keep raw generation and actual measured generation time.",
+  "main_budgets_s": [
+    5,
+    15,
+    30,
+    60,
+    120
+  ],
+  "shared_pass_budgets_s": [
+    30,
+    60,
+    120
+  ],
+  "paired_order_seeds": [
+    0,
+    1,
+    2
+  ],
+  "shared_pass": [
+    "norm_num prove",
+    "norm_num disprove"
+  ],
+  "fixed_escalation": "After the same norm_num pass, try model prove and disprove in round-robin order, then remaining symbolic attempts."
+}

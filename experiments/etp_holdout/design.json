@@ -1,0 +1,284 @@
+{
+  "revision": "8328d7670ca8db44e00e33bd0e484853d8409bdf",
+  "law_sha256": "e30e1a6735011ff36fdb228d37b232eb7cda9d4a836cbbefc69c07e6871c8010",
+  "seed": 2381205,
+  "panels": [
+    {
+      "panel": 0,
+      "split": "dev",
+      "sampling": "shuffled",
+      "sources": [
+        3966,
+        4144
+      ],
+      "destinations": [
+        831,
+        15,
+        1653
+      ],
+      "hubs": [
+        7,
+        4
+      ],
+      "candidate_support": {
+        "7": 3,
+        "4": 2
+      }
+    },
+    {
+      "panel": 1,
+      "split": "dev",
+      "sampling": "same_shape",
+      "sources": [
+        2658,
+        2802
+      ],
+      "destinations": [
+        2836,
+        2712,
+        2832
+      ],
+      "hubs": [
+        2,
+        37
+      ],
+      "candidate_support": {
+        "2": 3,
+        "37": 3
+      }
+    },
+    {
+      "panel": 2,
+      "split": "dev",
+      "sampling": "shuffled",
+      "sources": [
+        4686,
+        1158
+      ],
+      "destinations": [
+        2630,
+        4570,
+        880
+      ],
+      "hubs": [
+        2,
+        5
+      ],
+      "candidate_support": {
+        "2": 3,
+        "5": 1
+      }
+    },
+    {
+      "panel": 3,
+      "split": "dev",
+      "sampling": "same_shape",
+      "sources": [
+        1822,
+        1719
+      ],
+      "destinations": [
+        1705,
+        1694,
+        1717
+      ],
+      "hubs": [
+        5,
+        28
+      ],
+      "candidate_support": {
+        "5": 3,
+        "28": 2
+      }
+    },
+    {
+      "panel": 4,
+      "split": "test",
+      "sampling": "shuffled",
+      "sources": [
+        4016,
+        2999
+      ],
+      "destinations": [
+        4506,
+        4685,
+        3665
+      ],
+      "hubs": [
+        7,
+        393
+      ],
+      "candidate_support": {
+        "7": 2,
+        "393": 2
+      }
+    },
+    {
+      "panel": 5,
+      "split": "test",
+      "sampling": "same_shape",
+      "sources": [
+        2001,
+        1839
+      ],
+      "destinations": [
+        1881,
+        1927,
+        1884
+      ],
+      "hubs": [
+        7,
+        3
+      ],
+      "candidate_support": {
+        "7": 2,
+        "3": 1
+      }
+    },
+    {
+      "panel": 6,
+      "split": "test",
+      "sampling": "shuffled",
+      "sources": [
+        3008,
+        1368
+      ],
+      "destinations": [
+        3473,
+        751,
+        3894
+      ],
+      "hubs": [
+        2,
+        6
+      ],
+      "candidate_support": {
+        "2": 3,
+        "6": 2
+      }
+    },
+    {
+      "panel": 7,
+      "split": "test",
+      "sampling": "same_shape",
+      "sources": [
+        777,
+        723
+      ],
+      "destinations": [
+        654,
+        800,
+        649
+      ],
+      "hubs": [
+        2,
+        619
+      ],
+      "candidate_support": {
+        "2": 3,
+        "619": 3
+      }
+    },
+    {
+      "panel": 8,
+      "split": "test",
+      "sampling": "shuffled",
+      "sources": [
+        4243,
+        4195
+      ],
+      "destinations": [
+        4433,
+        107,
+        3097
+      ],
+      "hubs": [
+        5,
+        302
+      ],
+      "candidate_support": {
+        "5": 2,
+        "302": 2
+      }
+    },
+    {
+      "panel": 9,
+      "split": "test",
+      "sampling": "same_shape",
+      "sources": [
+        963,
+        919
+      ],
+      "destinations": [
+        910,
+        836,
+        966
+      ],
+      "hubs": [
+        2,
+        817
+      ],
+      "candidate_support": {
+        "2": 4,
+        "817": 3
+      }
+    },
+    {
+      "panel": 10,
+      "split": "test",
+      "sampling": "shuffled",
+      "sources": [
+        3096,
+        2579
+      ],
+      "destinations": [
+        3554,
+        2393,
+        2442
+      ],
+      "hubs": [
+        5,
+        2
+      ],
+      "candidate_support": {
+        "5": 3,
+        "2": 2
+      }
+    },
+    {
+      "panel": 11,
+      "split": "test",
+      "sampling": "same_shape",
+      "sources": [
+        2391,
+        2392
+      ],
+      "destinations": [
+        2304,
+        2296,
+        2293
+      ],
+      "hubs": [
+        2,
+        5
+      ],
+      "candidate_support": {
+        "2": 3,
+        "5": 2
+      }
+    }
+  ],
+  "horizons_s": [
+    1,
+    3,
+    8
+  ],
+  "primary_s": 8,
+  "repeats": 2,
+  "methods": [
+    "greedy",
+    "midpoint",
+    "graph_pomcp"
+  ],
+  "max_direct_proof_nodes": 220
+}

@@ -1,0 +1,58 @@
+{
+  "configuration": {
+    "dataset": "/Users/miaxiao/Documents/ChatGPT/CS238/cs238_lean_budgeting/data/escalation_fresh.jsonl",
+    "dataset_sha256": "71605310b04c3f3a1bfb23ceea51974ce4663ebc9245e4a772a5147cc68ec586",
+    "model": "project-numina/Kimina-Prover-Preview-Distill-1.5B",
+    "max_tokens": 256,
+    "temperature": 0,
+    "heartbeats": 200000,
+    "timeout_s": 5,
+    "planned_replay_budgets_s": [
+      5,
+      15,
+      30,
+      60,
+      120
+    ],
+    "planned_paired_seeds": 3,
+    "machine": "arm64",
+    "lean_environment": {
+      "lean_toolchain": "leanprover/lean4:v4.8.0-rc1",
+      "mathlib_revision": "db651742f2c631e5b8525e9aabcf3d61ed094a4a",
+      "python_executable": "/Users/miaxiao/Documents/ChatGPT/CS238/cs238_lean_budgeting/.tools/fresh-mlx-env/bin/python",
+      "python_version": "3.12.15",
+      "verification_mode": "whole proof; axiom audit (backend logged per attempt)",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "repl_revision": "6d5b2c3dbfe7f8619d264bbc473ae13ac4aacf17"
+    },
+    "split_counts": {
+      "train": 6,
+      "test": 12
+    }
+  },
+  "symbolic_lean_warmup_s": 22.029077166924253,
+  "symbolic_complete": true,
+  "llm_lean_warmup_s": 17.637748959008604,
+  "mlx_runtime": {
+    "model_revision": "737ff8442bdd883bf18c9b76f46f8e63d03949d1",
+    "device": "Device(gpu, 0)",
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "mlx_version": "0.32.5",
+    "mlx_lm_version": "0.32.2"
+  },
+  "model_load_s": 2.220404334133491,
+  "model_warmup_generation_s": 1.6945341669488698,
+  "llm_complete": true,
+  "recheck_lean_warmup_s": 45.42506504105404,
+  "recheck_complete": true,
+  "recheck_comment_cleaned_lean_warmup_s": 21.255826541921124,
+  "recheck_comment_cleaned_complete": true
+}

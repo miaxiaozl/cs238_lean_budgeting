@@ -1,0 +1,183 @@
+{
+  "targets": [
+    "3168_3142",
+    "3168_3108"
+  ],
+  "hub": 5,
+  "rows": [
+    {
+      "total_s": 0.12354362499900162,
+      "actions": [
+        {
+          "edge": "3168_3142",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.00037295790389180183,
+          "check_s": 0.055680499877780676,
+          "derived": []
+        },
+        {
+          "edge": "3168_3108",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.0003730000462383032,
+          "check_s": 0.0670941669959575,
+          "derived": []
+        }
+      ],
+      "repeat": 0,
+      "method": "direct"
+    },
+    {
+      "total_s": 0.2099140000063926,
+      "actions": [
+        {
+          "edge": "3168_5",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.0005037910304963589,
+          "check_s": 0.058867125073447824,
+          "derived": []
+        },
+        {
+          "edge": "5_3108",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.0003752908669412136,
+          "check_s": 0.07175145903602242,
+          "derived": [
+            "3168_3108"
+          ]
+        },
+        {
+          "edge": "5_3142",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.0006960420869290829,
+          "check_s": 0.0776889999397099,
+          "derived": [
+            "3168_3142"
+          ]
+        }
+      ],
+      "repeat": 0,
+      "method": "through"
+    },
+    {
+      "total_s": 0.27053220802918077,
+      "actions": [
+        {
+          "edge": "3168_5",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.0020986669696867466,
+          "check_s": 0.07113275001756847,
+          "derived": []
+        },
+        {
+          "edge": "5_3108",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.004578290972858667,
+          "check_s": 0.0687528750859201,
+          "derived": [
+            "3168_3108"
+          ]
+        },
+        {
+          "edge": "5_3142",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.0003385839518159628,
+          "check_s": 0.1235747910104692,
+          "derived": [
+            "3168_3142"
+          ]
+        }
+      ],
+      "repeat": 1,
+      "method": "through"
+    },
+    {
+      "total_s": 0.1829547081142664,
+      "actions": [
+        {
+          "edge": "3168_3142",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.0005890829488635063,
+          "check_s": 0.06032770802266896,
+          "derived": []
+        },
+        {
+          "edge": "3168_3108",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.006354042096063495,
+          "check_s": 0.11566658294759691,
+          "derived": []
+        }
+      ],
+      "repeat": 1,
+      "method": "direct"
+    },
+    {
+      "total_s": 0.16805316717363894,
+      "actions": [
+        {
+          "edge": "3168_3142",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.001356624998152256,
+          "check_s": 0.09441604209132493,
+          "derived": []
+        },
+        {
+          "edge": "3168_3108",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.003030833788216114,
+          "check_s": 0.06921824999153614,
+          "derived": []
+        }
+      ],
+      "repeat": 2,
+      "method": "direct"
+    },
+    {
+      "total_s": 0.18860920798033476,
+      "actions": [
+        {
+          "edge": "3168_5",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.00047300010919570923,
+          "check_s": 0.057187749771401286,
+          "derived": []
+        },
+        {
+          "edge": "5_3108",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.00031945877708494663,
+          "check_s": 0.049677166156470776,
+          "derived": [
+            "3168_3108"
+          ]
+        },
+        {
+          "edge": "5_3142",
+          "direction": "prove",
+          "ok": true,
+          "search_s": 0.00034425011835992336,
+          "check_s": 0.08057537488639355,
+          "derived": [
+            "3168_3142"
+          ]
+        }
+      ],
+      "repeat": 2,
+      "method": "through"
+    }
+  ]
+}

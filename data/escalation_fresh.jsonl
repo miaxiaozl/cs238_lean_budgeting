@@ -1,0 +1,18 @@
+{"id":"escalation_train_01","split":"train","family":"natural_arithmetic","proposition":"∀ n : ℕ, n + 14 < n + 17","reference_direction":"prove","reference":"intro n\nomega"}
+{"id":"escalation_train_02","split":"train","family":"natural_arithmetic","proposition":"(21 : ℕ) % 8 = 4","reference_direction":"disprove","reference":"norm_num"}
+{"id":"escalation_train_03","split":"train","family":"real_functions","proposition":"∀ x : ℝ, Real.cos (-x) = Real.cos x","reference_direction":"prove","reference":"intro x\nexact Real.cos_neg x"}
+{"id":"escalation_train_04","split":"train","family":"lists","proposition":"∀ xs : List ℕ, (7 :: xs).length = xs.length","reference_direction":"disprove","reference":"intro h\nhave h0 := h []\nnorm_num at h0"}
+{"id":"escalation_train_05","split":"train","family":"lists","proposition":"∀ xs : List ℕ, ([] ++ xs).length = xs.length","reference_direction":"prove","reference":"intro xs\nsimp"}
+{"id":"escalation_train_06","split":"train","family":"real_functions","proposition":"∀ x : ℝ, Real.sin x = 1","reference_direction":"disprove","reference":"intro h\nhave h0 := h 0\nnorm_num at h0"}
+{"id":"escalation_test_01","split":"test","family":"natural_arithmetic","proposition":"∀ n : ℕ, 2 * n + 11 ≤ 3 * n + 12","reference_direction":"prove","reference":"intro n\nomega"}
+{"id":"escalation_test_02","split":"test","family":"real_arithmetic","proposition":"∀ x y : ℝ, x + 7 ≤ y → 2*x + 10 ≤ 2*y","reference_direction":"prove","reference":"intro x y h\nlinarith"}
+{"id":"escalation_test_03","split":"test","family":"real_arithmetic","proposition":"∀ x : ℝ, 0 ≤ (x + 7)^2","reference_direction":"prove","reference":"intro x\nexact sq_nonneg (x + 7)"}
+{"id":"escalation_test_04","split":"test","family":"natural_arithmetic","proposition":"(17 : ℕ) % 5 = 3","reference_direction":"disprove","reference":"norm_num"}
+{"id":"escalation_test_05","split":"test","family":"real_arithmetic","proposition":"(15 : ℝ) / 4 ≤ 3","reference_direction":"disprove","reference":"norm_num"}
+{"id":"escalation_test_06","split":"test","family":"natural_arithmetic","proposition":"(8 : ℕ) * 9 = 72","reference_direction":"prove","reference":"norm_num"}
+{"id":"escalation_test_07","split":"test","family":"natural_arithmetic","proposition":"∀ n : ℕ, (2 : ℕ) ^ n > 0","reference_direction":"prove","reference":"intro n\npositivity"}
+{"id":"escalation_test_08","split":"test","family":"lists","proposition":"∀ xs : List ℕ, List.length xs.reverse = List.length xs","reference_direction":"prove","reference":"intro xs\nsimp"}
+{"id":"escalation_test_09","split":"test","family":"lists","proposition":"∀ xs ys : List ℕ, (xs ++ ys).reverse = xs.reverse ++ ys.reverse","reference_direction":"disprove","reference":"intro h\nhave h0 := h [1] [2]\nnorm_num at h0"}
+{"id":"escalation_test_10","split":"test","family":"real_functions","proposition":"∀ x : ℝ, Real.cos x = 0","reference_direction":"disprove","reference":"intro h\nhave h0 := h 0\nnorm_num at h0"}
+{"id":"escalation_test_11","split":"test","family":"natural_arithmetic","proposition":"∀ n : ℕ, n ∣ n + 1","reference_direction":"disprove","reference":"intro h\nhave h0 := h 2\nnorm_num at h0"}
+{"id":"escalation_test_12","split":"test","family":"real_functions","proposition":"∀ x : ℝ, Real.sqrt (x^2) = x","reference_direction":"disprove","reference":"intro h\nhave h0 := h (-1)\nrw [Real.sqrt_sq_eq_abs] at h0\nnorm_num at h0"}

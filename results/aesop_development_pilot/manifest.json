@@ -1,0 +1,44 @@
+{
+  "source": "results/pomdp_pilot/attempts.jsonl",
+  "source_sha256": "0a9a7e8c4fe7923ffe21427aa878e806a3e3c142d30f55867f00e5b6978324b3",
+  "development_source": "handwritten_pomdp_pilot",
+  "selection_rule": "Every selected statement had zero certificates across the four cheap tactics in both directions.",
+  "development_count": 8,
+  "cheap_certified_count": 7,
+  "uncovered_ids": [
+    "pomdp_test_05"
+  ],
+  "cheap_tactics": [
+    "norm_num",
+    "omega",
+    "linarith",
+    "nlinarith"
+  ],
+  "new_tactic": "aesop",
+  "directions": [
+    "prove",
+    "disprove"
+  ],
+  "timeout_s": 5,
+  "heartbeats": 200000,
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.8.0-rc1",
+    "mathlib_revision": "db651742f2c631e5b8525e9aabcf3d61ed094a4a",
+    "python_executable": "/opt/miniconda3/envs/cs238/bin/python",
+    "python_version": "3.12.15",
+    "verification_mode": "whole proof; axiom audit (backend logged per attempt)",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "repl_revision": "6d5b2c3dbfe7f8619d264bbc473ae13ac4aacf17"
+  },
+  "complete": true,
+  "warmup": {
+    "status": "certified",
+    "elapsed_s": 24.80442808289081,
+    "startup_s": 24.707727999892086,
+    "proof_s": 0.09647999983280897
+  }
+}

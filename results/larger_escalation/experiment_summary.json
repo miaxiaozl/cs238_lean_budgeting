@@ -1,0 +1,452 @@
+{
+  "coverage": {
+    "statements": 32,
+    "cheap_certified": 16,
+    "llm_certified": 18,
+    "combined_certified": 20,
+    "llm_only_ids": [
+      "escalation_large_hf05",
+      "escalation_large_hf06",
+      "escalation_large_hf07",
+      "escalation_large_ht01"
+    ],
+    "unresolved_ids": [
+      "escalation_large_hf01",
+      "escalation_large_hf02",
+      "escalation_large_hf03",
+      "escalation_large_hf04",
+      "escalation_large_hf08",
+      "escalation_large_ht02",
+      "escalation_large_ht03",
+      "escalation_large_ht04",
+      "escalation_large_ht05",
+      "escalation_large_ht06",
+      "escalation_large_ht07",
+      "escalation_large_ht08"
+    ],
+    "by_group": [
+      {
+        "group": "easy",
+        "reference_direction": "prove",
+        "total": 8,
+        "cheap_certified": 8,
+        "llm_certified": 6,
+        "llm_only_certified": 0,
+        "combined_certified": 8
+      },
+      {
+        "group": "easy",
+        "reference_direction": "disprove",
+        "total": 8,
+        "cheap_certified": 8,
+        "llm_certified": 8,
+        "llm_only_certified": 0,
+        "combined_certified": 8
+      },
+      {
+        "group": "hard",
+        "reference_direction": "prove",
+        "total": 8,
+        "cheap_certified": 0,
+        "llm_certified": 1,
+        "llm_only_certified": 1,
+        "combined_certified": 1
+      },
+      {
+        "group": "hard",
+        "reference_direction": "disprove",
+        "total": 8,
+        "cheap_certified": 0,
+        "llm_certified": 3,
+        "llm_only_certified": 3,
+        "combined_certified": 3
+      }
+    ]
+  },
+  "llm_outcomes": {
+    "certified": 18,
+    "failed": 35,
+    "rejected": 11
+  },
+  "measured_generation": {
+    "test_calls": 64,
+    "median_s": 1.5834834373090416,
+    "p90_s": 11.082228375039994,
+    "total_s": 287.3533791252412,
+    "min_s": 0.7273752922192216,
+    "max_s": 18.057711124885827,
+    "max_token_completions": 10
+  },
+  "comparisons": {
+    "standard": {
+      "run_rows": [
+        {
+          "budget": 5.0,
+          "policy": "cheap_first",
+          "certificates_by_seed": [
+            4,
+            4,
+            2
+          ],
+          "mean_certified": 3.3333333333333335,
+          "mean_policy_s": 0.0004200281885763009,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 5.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            11,
+            11,
+            11
+          ],
+          "mean_certified": 11,
+          "mean_policy_s": 0.07648269614825647,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 5.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            8,
+            8,
+            8
+          ],
+          "mean_certified": 8,
+          "mean_policy_s": 3.4295233340623477,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 15.0,
+          "policy": "cheap_first",
+          "certificates_by_seed": [
+            7,
+            11,
+            9
+          ],
+          "mean_certified": 9,
+          "mean_policy_s": 0.001214415766298771,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 15.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            13,
+            13,
+            13
+          ],
+          "mean_certified": 13,
+          "mean_policy_s": 0.09677184466272593,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 15.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            13,
+            13,
+            13
+          ],
+          "mean_certified": 13,
+          "mean_policy_s": 7.107819801662117,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 30.0,
+          "policy": "cheap_first",
+          "certificates_by_seed": [
+            14,
+            14,
+            14
+          ],
+          "mean_certified": 14,
+          "mean_policy_s": 0.002165097277611494,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 30.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            14,
+            15,
+            15
+          ],
+          "mean_certified": 14.666666666666666,
+          "mean_policy_s": 0.11402935860678554,
+          "mean_hard_certified": 0.6666666666666666,
+          "mean_llm_attempts_observed": 3,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0.6666666666666666
+        },
+        {
+          "budget": 30.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            14,
+            14,
+            14
+          ],
+          "mean_certified": 14,
+          "mean_policy_s": 10.134793833829463,
+          "mean_hard_certified": 0,
+          "mean_llm_attempts_observed": 0,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0
+        },
+        {
+          "budget": 60.0,
+          "policy": "cheap_first",
+          "certificates_by_seed": [
+            16,
+            16,
+            17
+          ],
+          "mean_certified": 16.333333333333332,
+          "mean_policy_s": 0.002748523217936357,
+          "mean_hard_certified": 0.3333333333333333,
+          "mean_llm_attempts_observed": 2.3333333333333335,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 0.3333333333333333
+        },
+        {
+          "budget": 60.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            15,
+            15,
+            15
+          ],
+          "mean_certified": 15,
+          "mean_policy_s": 0.1271424338531991,
+          "mean_hard_certified": 1,
+          "mean_llm_attempts_observed": 8,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 1
+        },
+        {
+          "budget": 60.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            15,
+            15,
+            15
+          ],
+          "mean_certified": 15,
+          "mean_policy_s": 12.098436694592237,
+          "mean_hard_certified": 1,
+          "mean_llm_attempts_observed": 8,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 1
+        },
+        {
+          "budget": 120.0,
+          "policy": "cheap_first",
+          "certificates_by_seed": [
+            17,
+            17,
+            17
+          ],
+          "mean_certified": 17,
+          "mean_policy_s": 0.00278156204149127,
+          "mean_hard_certified": 1,
+          "mean_llm_attempts_observed": 14,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 1
+        },
+        {
+          "budget": 120.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            20,
+            18,
+            19
+          ],
+          "mean_certified": 19,
+          "mean_policy_s": 0.13398565398529172,
+          "mean_hard_certified": 3,
+          "mean_llm_attempts_observed": 13,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 3
+        },
+        {
+          "budget": 120.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            18,
+            17,
+            17
+          ],
+          "mean_certified": 17.333333333333332,
+          "mean_policy_s": 17.50055851833895,
+          "mean_hard_certified": 1.3333333333333333,
+          "mean_llm_attempts_observed": 12.333333333333334,
+          "mean_prescreen_certified": 0,
+          "mean_llm_only_reachable_certified": 1.3333333333333333
+        }
+      ],
+      "max_budget_overrun_s": 0.0
+    },
+    "shared_pass": {
+      "run_rows": [
+        {
+          "budget": 30.0,
+          "policy": "fixed_escalation",
+          "certificates_by_seed": [
+            13,
+            12,
+            13
+          ],
+          "mean_certified": 12.666666666666666,
+          "mean_policy_s": 0.00207426476602753,
+          "mean_hard_certified": 0.3333333333333333,
+          "mean_llm_attempts_observed": 2,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 0.3333333333333333
+        },
+        {
+          "budget": 30.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            14,
+            15,
+            15
+          ],
+          "mean_certified": 14.666666666666666,
+          "mean_policy_s": 0.034441263414919376,
+          "mean_hard_certified": 0.6666666666666666,
+          "mean_llm_attempts_observed": 3,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 0.6666666666666666
+        },
+        {
+          "budget": 30.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            14,
+            15,
+            15
+          ],
+          "mean_certified": 14.666666666666666,
+          "mean_policy_s": 4.759816094301641,
+          "mean_hard_certified": 0.6666666666666666,
+          "mean_llm_attempts_observed": 2,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 0.6666666666666666
+        },
+        {
+          "budget": 60.0,
+          "policy": "fixed_escalation",
+          "certificates_by_seed": [
+            14,
+            14,
+            14
+          ],
+          "mean_certified": 14,
+          "mean_policy_s": 0.0021694876874486604,
+          "mean_hard_certified": 0.6666666666666666,
+          "mean_llm_attempts_observed": 9,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 0.6666666666666666
+        },
+        {
+          "budget": 60.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            15,
+            15,
+            15
+          ],
+          "mean_certified": 15,
+          "mean_policy_s": 0.054371665542324386,
+          "mean_hard_certified": 1,
+          "mean_llm_attempts_observed": 8,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 1
+        },
+        {
+          "budget": 60.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            15,
+            15,
+            15
+          ],
+          "mean_certified": 15,
+          "mean_policy_s": 7.700652576827754,
+          "mean_hard_certified": 1,
+          "mean_llm_attempts_observed": 8,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 1
+        },
+        {
+          "budget": 120.0,
+          "policy": "fixed_escalation",
+          "certificates_by_seed": [
+            15,
+            15,
+            16
+          ],
+          "mean_certified": 15.333333333333334,
+          "mean_policy_s": 0.00239485672985514,
+          "mean_hard_certified": 1.3333333333333333,
+          "mean_llm_attempts_observed": 20.333333333333332,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 1.3333333333333333
+        },
+        {
+          "budget": 120.0,
+          "policy": "greedy",
+          "certificates_by_seed": [
+            20,
+            18,
+            19
+          ],
+          "mean_certified": 19,
+          "mean_policy_s": 0.06033135484904051,
+          "mean_hard_certified": 3,
+          "mean_llm_attempts_observed": 13,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 3
+        },
+        {
+          "budget": 120.0,
+          "policy": "pomcp",
+          "certificates_by_seed": [
+            17,
+            18,
+            19
+          ],
+          "mean_certified": 18,
+          "mean_policy_s": 12.181494737664858,
+          "mean_hard_certified": 2.3333333333333335,
+          "mean_llm_attempts_observed": 13,
+          "mean_prescreen_certified": 12,
+          "mean_llm_only_reachable_certified": 2.3333333333333335
+        }
+      ],
+      "max_budget_overrun_s": 0.0
+    }
+  }
+}

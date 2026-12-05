@@ -1,0 +1,23 @@
+{
+  "source": "results/aesop_workbook_pilot/targets.jsonl",
+  "source_sha256": "15727321877e3bcf2ba3ef948707ae6681063a0119170054190ba33f27fc6099",
+  "prover": "Codex chat model",
+  "generation": "One in-context, unfixed-seed tactic body per statement and direction. Can use observed Lean/Mathlib documentation. No model endpoint or independent repetitions.",
+  "generation_latency_measured": false,
+  "verifier_timeout_s": 15,
+  "max_heartbeats": 200000,
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.8.0-rc1",
+    "mathlib_revision": "db651742f2c631e5b8525e9aabcf3d61ed094a4a",
+    "python_executable": "/opt/miniconda3/envs/cs238/bin/python",
+    "python_version": "3.12.15",
+    "verification_mode": "whole proof; axiom audit (backend logged per attempt)",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "repl_revision": "6d5b2c3dbfe7f8619d264bbc473ae13ac4aacf17"
+  },
+  "complete": true
+}

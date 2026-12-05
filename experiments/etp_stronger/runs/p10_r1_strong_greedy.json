@@ -1,0 +1,176 @@
+{
+  "method": "greedy",
+  "panel": 10,
+  "seed": 32801,
+  "budget": 8,
+  "wall_s": 0.3990112079773098,
+  "trace": [
+    {
+      "choice": {
+        "statement_id": "4120_4115",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.00018674996681511402,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.004300666972994804,
+      "auxiliary": false,
+      "elapsed_s": 0.005105250049382448,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4120_4115",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 0.00013904203660786152,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.024506292073056102,
+      "auxiliary": false,
+      "elapsed_s": 0.029803333105519414,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4120_2314",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.00013458402827382088,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.0039694171864539385,
+      "auxiliary": false,
+      "elapsed_s": 0.03395820804871619,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4120_2314",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 0.00012091593816876411,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.025266791926696897,
+      "auxiliary": false,
+      "elapsed_s": 0.05938820797018707,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4242_2314",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.0001127501018345356,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.07369824987836182,
+      "auxiliary": false,
+      "elapsed_s": 0.1332554160617292,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4242_2314",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 0.00011312495917081833,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.02994491718709469,
+      "auxiliary": false,
+      "elapsed_s": 0.163365958025679,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4242_4115",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 0.00010762503370642662,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.07139437505975366,
+      "auxiliary": false,
+      "elapsed_s": 0.23492091591469944,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4242_2855",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 9.616604074835777e-05,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.04932245798408985,
+      "auxiliary": false,
+      "elapsed_s": 0.2843952081166208,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4242_2855",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 8.883397094905376e-05,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.05655249999836087,
+      "auxiliary": false,
+      "elapsed_s": 0.3410920000169426,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4120_2855",
+        "tactic": "rewrite",
+        "direction": "prove"
+      },
+      "choose_s": 8.825003169476986e-05,
+      "kind": "search",
+      "status": "failed",
+      "derived": {},
+      "tool_s": 0.003621750045567751,
+      "auxiliary": false,
+      "elapsed_s": 0.34486279101110995,
+      "credit": true
+    },
+    {
+      "choice": {
+        "statement_id": "4120_2855",
+        "tactic": "bool",
+        "direction": "disprove"
+      },
+      "choose_s": 7.329112850129604e-05,
+      "kind": "search",
+      "status": "certified",
+      "derived": {},
+      "tool_s": 0.05402745911851525,
+      "auxiliary": false,
+      "elapsed_s": 0.3990077080670744,
+      "credit": true
+    }
+  ],
+  "worker": "strong",
+  "repeat": 1
+}
