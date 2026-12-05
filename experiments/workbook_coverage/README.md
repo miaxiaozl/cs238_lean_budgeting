@@ -30,4 +30,18 @@ The larger comparison uniformly draws 60 statements from the Workbook rows origi
 
 All three policies see the same four original symbolic tactics, one Kimina generation in each direction, and a numeric witness action in the disproof direction for supported targets. The fixed cheap-first order places witness search after the four symbolic tactics and before the model. The other policies share a fitted model. The replay charges measured warm Lean checks, Python witness construction, model generation, and policy time. It reports results at 5, 15, 30, 60, and 120 seconds over three orders of the same 60 statements. Lean startup and model loading are recorded separately. The original tactics and model checks have the original five-second attempt cap. The new witness action has a 15-second cap, and a replay cutoff hides an outcome that would arrive after the episode deadline.
 
+Timed development search certified 7 of 24 attempted disproofs. Median warm action time was 1.21 seconds overall and 0.63 seconds for certified actions. On the 60 test statements, 52 supported the witness action. It certified 10 disproofs with a median warm action time of 4.31 seconds overall, 11.71 seconds at the 90th percentile, and a 1.07-second median among certified attempts. Three attempts timed out. The four original tactics certified one statement, a proof with no witness certificate. These figures measure the tools' reach and cost before allocation.
+
+The model generated one candidate per direction on all 60 targets. Median generation took 2.44 seconds and the 90th percentile took 15.18 seconds. Kimina added two proofs and a disproof, for 14 reachable statements when all recorded outcomes are available. The policies each received the same action menu and paid the same recorded costs for the same calls.
+
+| Budget | Cheap-first | Greedy | POMCP |
+|---|---:|---:|---:|
+| 5 s | 0.00 | 1.00 | 1.00 |
+| 15 s | 0.33 | 1.00 | 1.00 |
+| 30 s | 1.00 | 1.67 | 1.33 |
+| 60 s | 1.00 | 2.00 | 2.00 |
+| 120 s | 1.00 | 4.00 | 3.67 |
+
+Entries are mean certificates over three orders of this fixed batch. At 120 seconds, cheap-first found one certificate in each order, greedy found 4, 5, and 3, and POMCP found 4, 4, and 3. Both adaptive policies found every additional certificate through witness search. The cheap-first schedule was still running its original tactics at the cutoff. None of the policies chose a model call. Greedy spent 0.40 seconds on policy decisions at 120 seconds, compared with 13.35 seconds for POMCP. This shows a benefit from prioritizing witness search on this workload and leaves the comparison of LLM scheduling unresolved. [Summary and timing distributions](../../results/workbook60_counterexample/experiment_summary.json) · [Replay traces and input hashes](../../results/workbook60_counterexample/comparison_replay.json)
+
 `prepare_timed_workbook.py` freezes the draw and its configuration under `results/workbook60_counterexample`. Use `scripts/escalation_collect.py` with `--unlabeled` to collect the `counterexample` phase on the earlier 30 in the `development` subdirectory. Collect the `counterexample`, `symbolic`, and `llm` phases on the 60-statement `targets.jsonl` in the run directory. For `llm`, pass `--strip-line-comments` and the same local Kimina snapshot specified in `evaluation_plan.json`. Use the project's Python environment with `PYTHONPATH=src:scripts` and run `python experiments/workbook_coverage/timed_report.py` to verify the collection and replay all policies.
