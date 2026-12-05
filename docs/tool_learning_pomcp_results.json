@@ -1,0 +1,3994 @@
+{
+  "manifest": {
+    "regimes": {
+      "none": 0,
+      "small": 8,
+      "all": 32
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "methods": [
+      "statement_tool_learning",
+      "pomcp_tool_learning"
+    ],
+    "budgets": [
+      [
+        "attempts",
+        8
+      ],
+      [
+        "attempts",
+        12
+      ],
+      [
+        "seconds",
+        5
+      ],
+      [
+        "seconds",
+        15
+      ]
+    ],
+    "matched_baseline_manifest": "results/learning_comparison/manifest.json",
+    "pomcp": {
+      "simulations_cap": 256,
+      "max_depth": 6,
+      "max_planning_s": 0.1,
+      "planning_fraction": 0.1,
+      "reserve_quantile": 0.8,
+      "allow_abandon": true,
+      "progressive_widening": false
+    },
+    "starting_information": [
+      {
+        "regime": "none",
+        "seed": 0,
+        "training_ids": [],
+        "training_attempts": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21"
+      },
+      {
+        "regime": "none",
+        "seed": 1,
+        "training_ids": [],
+        "training_attempts": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21"
+      },
+      {
+        "regime": "none",
+        "seed": 2,
+        "training_ids": [],
+        "training_attempts": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21"
+      },
+      {
+        "regime": "none",
+        "seed": 3,
+        "training_ids": [],
+        "training_attempts": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21"
+      },
+      {
+        "regime": "none",
+        "seed": 4,
+        "training_ids": [],
+        "training_attempts": 0,
+        "model_signature": "43c6362ce8581ec507e30cd082fb8f59c9b5d560fb43c52877cf310de7d06a21"
+      },
+      {
+        "regime": "small",
+        "seed": 0,
+        "training_ids": [
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_14",
+          "revision_train_05",
+          "revision_train_08",
+          "revision_train_11"
+        ],
+        "training_attempts": 64,
+        "model_signature": "9d5222a941bdb8c9026866dd43315488d0ec4de943fb028d461cb348b2a098b6"
+      },
+      {
+        "regime": "small",
+        "seed": 1,
+        "training_ids": [
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_06",
+          "controlled_train_12",
+          "revision_train_01",
+          "revision_train_08",
+          "revision_train_11",
+          "revision_train_14"
+        ],
+        "training_attempts": 64,
+        "model_signature": "1cda0f48cd343d23b3ddf627bf5796ed77cab785beb5a0123a0c8b83410b1df3"
+      },
+      {
+        "regime": "small",
+        "seed": 2,
+        "training_ids": [
+          "controlled_train_04",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_15",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_14"
+        ],
+        "training_attempts": 64,
+        "model_signature": "6059228ae2a3f67126dd57f454e749ae051ce963e68cb60afc3d5ce6ab73f1d9"
+      },
+      {
+        "regime": "small",
+        "seed": 3,
+        "training_ids": [
+          "controlled_train_07",
+          "controlled_train_11",
+          "controlled_train_14",
+          "revision_train_01",
+          "revision_train_07",
+          "revision_train_10",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 64,
+        "model_signature": "a3a080cf47c717a2ed5e9c9400e928b0b2402333446f64b4f01c2a3c007f4886"
+      },
+      {
+        "regime": "small",
+        "seed": 4,
+        "training_ids": [
+          "controlled_train_03",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_03",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_10"
+        ],
+        "training_attempts": 64,
+        "model_signature": "b2b99f8640563318a8a3ab85506931226c55ae34fc90709f9c26aaccd33b9767"
+      },
+      {
+        "regime": "all",
+        "seed": 0,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64"
+      },
+      {
+        "regime": "all",
+        "seed": 1,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64"
+      },
+      {
+        "regime": "all",
+        "seed": 2,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64"
+      },
+      {
+        "regime": "all",
+        "seed": 3,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64"
+      },
+      {
+        "regime": "all",
+        "seed": 4,
+        "training_ids": [
+          "controlled_train_00",
+          "controlled_train_01",
+          "controlled_train_02",
+          "controlled_train_03",
+          "controlled_train_04",
+          "controlled_train_05",
+          "controlled_train_06",
+          "controlled_train_07",
+          "controlled_train_08",
+          "controlled_train_09",
+          "controlled_train_10",
+          "controlled_train_11",
+          "controlled_train_12",
+          "controlled_train_13",
+          "controlled_train_14",
+          "controlled_train_15",
+          "revision_train_00",
+          "revision_train_01",
+          "revision_train_02",
+          "revision_train_03",
+          "revision_train_04",
+          "revision_train_05",
+          "revision_train_06",
+          "revision_train_07",
+          "revision_train_08",
+          "revision_train_09",
+          "revision_train_10",
+          "revision_train_11",
+          "revision_train_12",
+          "revision_train_13",
+          "revision_train_14",
+          "revision_train_15"
+        ],
+        "training_attempts": 256,
+        "model_signature": "36dcf41cb9b3b059347270ff456eb070ebbb9ca54d2ff1fb67e98464b6f8fb64"
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        3,
+        3,
+        1,
+        5,
+        2
+      ],
+      "mean_certified": 2.8,
+      "sd_certified": 1.3266499161421599,
+      "mean_policy_s": 0.001208383752964437,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        3,
+        1,
+        2,
+        2,
+        1
+      ],
+      "mean_certified": 1.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.7756138414377347,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 141.92857142857142
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        6,
+        4,
+        5,
+        2,
+        5
+      ],
+      "mean_certified": 4.4,
+      "sd_certified": 1.3564659966250536,
+      "mean_policy_s": 0.0016905989963561297,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        3,
+        4,
+        5,
+        2,
+        4
+      ],
+      "mean_certified": 3.6,
+      "sd_certified": 1.019803902718557,
+      "mean_policy_s": 0.7760284404503182,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.4,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.023255813953488372,
+      "mean_simulations": 144.65116279069767
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "mean_certified": 5,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0016044169897213578,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        3,
+        4,
+        5,
+        3,
+        4
+      ],
+      "mean_certified": 3.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.7810925422701984,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.2,
+      "mean_abandoned": 1,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 158.7111111111111
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        4,
+        5,
+        3,
+        5,
+        4
+      ],
+      "mean_certified": 4.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.0015929569024592638,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        2,
+        2,
+        3,
+        2,
+        4
+      ],
+      "mean_certified": 2.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 1.1622166824527085,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 5.2,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0,
+      "mean_simulations": 128.87301587301587
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        6,
+        7,
+        4,
+        6
+      ],
+      "mean_certified": 6,
+      "sd_certified": 1.0954451150103321,
+      "mean_policy_s": 0.0021385263884440065,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        3,
+        7,
+        5,
+        5,
+        4
+      ],
+      "mean_certified": 4.8,
+      "sd_certified": 1.3266499161421599,
+      "mean_policy_s": 1.1288670071866362,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.4,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.015873015873015872,
+      "mean_simulations": 147.3968253968254
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0019575662445276976,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 1,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        6,
+        6,
+        7,
+        7,
+        6
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 1.0001019072486088,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.016666666666666666,
+      "mean_simulations": 157.81666666666666
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0038433827459812163,
+      "mean_calls": 28.8,
+      "mean_wrong_direction_calls": 8.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        5,
+        7,
+        2,
+        2,
+        5
+      ],
+      "mean_certified": 4.2,
+      "sd_certified": 1.9390719429665315,
+      "mean_policy_s": 1.9368143004598095,
+      "mean_calls": 21.6,
+      "mean_wrong_direction_calls": 8,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.14782608695652175,
+      "mean_simulations": 109.7304347826087
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.004920949740335345,
+      "mean_calls": 28.2,
+      "mean_wrong_direction_calls": 9.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        7,
+        6,
+        7,
+        4,
+        7
+      ],
+      "mean_certified": 6.2,
+      "sd_certified": 1.1661903789690602,
+      "mean_policy_s": 1.7905585173051803,
+      "mean_calls": 21.4,
+      "mean_wrong_direction_calls": 6.4,
+      "mean_abandoned": 0.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.27927927927927926,
+      "mean_simulations": 125.5945945945946
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.002773367962799966,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 1.7227496483828872,
+      "mean_calls": 21,
+      "mean_wrong_direction_calls": 6.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.1926605504587156,
+      "mean_simulations": 146.91743119266056
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.003907490405254066,
+      "mean_calls": 28.8,
+      "mean_wrong_direction_calls": 8.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        7,
+        6,
+        6,
+        6,
+        7
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 2.148577159154229,
+      "mean_calls": 24.4,
+      "mean_wrong_direction_calls": 8.4,
+      "mean_abandoned": 1,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.11811023622047244,
+      "mean_simulations": 138.5275590551181
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0049108412815257905,
+      "mean_calls": 28.2,
+      "mean_wrong_direction_calls": 9.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 2.2428542179986835,
+      "mean_calls": 27.6,
+      "mean_wrong_direction_calls": 8.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.16666666666666666,
+      "mean_simulations": 147.2246376811594
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.002758342190645635,
+      "mean_calls": 17,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7,
+      "sd_certified": 0.0,
+      "mean_policy_s": 2.1108560832683,
+      "mean_calls": 27.6,
+      "mean_wrong_direction_calls": 8.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.08695652173913043,
+      "mean_simulations": 185.5144927536232
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        3,
+        5,
+        4,
+        2,
+        6
+      ],
+      "mean_certified": 4,
+      "sd_certified": 1.4142135623730951,
+      "mean_policy_s": 0.0016577334143221378,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        2,
+        5,
+        2,
+        3,
+        4
+      ],
+      "mean_certified": 3.2,
+      "sd_certified": 1.1661903789690602,
+      "mean_policy_s": 0.8046537143876776,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.5,
+      "mean_simulations": 111.42857142857143
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        6,
+        6,
+        5,
+        5,
+        5
+      ],
+      "mean_certified": 5.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.0025216419249773025,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        5,
+        6,
+        4,
+        4,
+        5
+      ],
+      "mean_certified": 4.8,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 0.803921424690634,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.5476190476190477,
+      "mean_simulations": 106.19047619047619
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        7,
+        6,
+        6,
+        6,
+        7
+      ],
+      "mean_certified": 6.4,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.0023742480436339973,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 0,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        6,
+        5,
+        7,
+        5,
+        5
+      ],
+      "mean_certified": 5.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 0.8744243494467809,
+      "mean_calls": 8,
+      "mean_wrong_direction_calls": 1.2,
+      "mean_abandoned": 1.8,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.40816326530612246,
+      "mean_simulations": 135.89795918367346
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        5,
+        7,
+        5,
+        4,
+        7
+      ],
+      "mean_certified": 5.6,
+      "sd_certified": 1.2,
+      "mean_policy_s": 0.00224524331279099,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        4,
+        5,
+        4,
+        4,
+        7
+      ],
+      "mean_certified": 4.8,
+      "sd_certified": 1.1661903789690602,
+      "mean_policy_s": 1.2084849837003275,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 4,
+      "mean_abandoned": 1,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.5230769230769231,
+      "mean_simulations": 107.87692307692308
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        8,
+        6,
+        8,
+        9,
+        6
+      ],
+      "mean_certified": 7.4,
+      "sd_certified": 1.2,
+      "mean_policy_s": 0.003275891416706145,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        7,
+        8,
+        7,
+        6,
+        8
+      ],
+      "mean_certified": 7.2,
+      "sd_certified": 0.7483314773547883,
+      "mean_policy_s": 1.242573276371695,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.8,
+      "mean_abandoned": 1.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.45454545454545453,
+      "mean_simulations": 111.87878787878788
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        8,
+        8,
+        8,
+        7,
+        8
+      ],
+      "mean_certified": 7.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 0.003107307804748416,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 2.2,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        9,
+        8,
+        7,
+        7,
+        7
+      ],
+      "mean_certified": 7.6,
+      "sd_certified": 0.8,
+      "mean_policy_s": 1.2362515177344904,
+      "mean_calls": 12,
+      "mean_wrong_direction_calls": 3.2,
+      "mean_abandoned": 1.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.29411764705882354,
+      "mean_simulations": 121.11764705882354
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        9,
+        8,
+        6,
+        8,
+        8
+      ],
+      "mean_certified": 7.8,
+      "sd_certified": 0.9797958971132712,
+      "mean_policy_s": 0.005452065984718502,
+      "mean_calls": 23.6,
+      "mean_wrong_direction_calls": 8.4,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        6,
+        4,
+        3,
+        7,
+        6
+      ],
+      "mean_certified": 5.2,
+      "sd_certified": 1.469693845669907,
+      "mean_policy_s": 1.6789343657903373,
+      "mean_calls": 17.2,
+      "mean_wrong_direction_calls": 6.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.7802197802197802,
+      "mean_simulations": 47.065934065934066
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        9,
+        8,
+        9,
+        9,
+        8
+      ],
+      "mean_certified": 8.6,
+      "sd_certified": 0.4898979485566356,
+      "mean_policy_s": 0.00816028357949108,
+      "mean_calls": 26.6,
+      "mean_wrong_direction_calls": 12,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        7,
+        6,
+        6,
+        6,
+        6
+      ],
+      "mean_certified": 6.2,
+      "sd_certified": 0.4,
+      "mean_policy_s": 1.964811417926103,
+      "mean_calls": 20,
+      "mean_wrong_direction_calls": 10.4,
+      "mean_abandoned": 0.6,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.6296296296296297,
+      "mean_simulations": 50.370370370370374
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.0063980084378272295,
+      "mean_calls": 21.6,
+      "mean_wrong_direction_calls": 7,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        8,
+        7,
+        8,
+        6,
+        9
+      ],
+      "mean_certified": 7.6,
+      "sd_certified": 1.019803902718557,
+      "mean_policy_s": 1.752842734218575,
+      "mean_calls": 17.6,
+      "mean_wrong_direction_calls": 7.8,
+      "mean_abandoned": 0.2,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.6063829787234043,
+      "mean_simulations": 62.351063829787236
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.006405158853158355,
+      "mean_calls": 35.8,
+      "mean_wrong_direction_calls": 10.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        10
+      ],
+      "mean_certified": 10.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 3.188901343755424,
+      "mean_calls": 36.2,
+      "mean_wrong_direction_calls": 11.6,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.3770491803278688,
+      "mean_simulations": 118.09836065573771
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.009040473215281963,
+      "mean_calls": 35.8,
+      "mean_wrong_direction_calls": 12.8,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        10,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 10.8,
+      "sd_certified": 0.4,
+      "mean_policy_s": 2.892200749134645,
+      "mean_calls": 33,
+      "mean_wrong_direction_calls": 12.4,
+      "mean_abandoned": 0.4,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.40718562874251496,
+      "mean_simulations": 116.61676646706587
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 0.006764389458112419,
+      "mean_calls": 26.6,
+      "mean_wrong_direction_calls": 7,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.0,
+      "mean_simulations": 0.0
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "counts": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "mean_certified": 11,
+      "sd_certified": 0.0,
+      "mean_policy_s": 2.5325811746530236,
+      "mean_calls": 31.2,
+      "mean_wrong_direction_calls": 10.6,
+      "mean_abandoned": 0,
+      "max_overrun_s": 0.0,
+      "fallback_fraction": 0.3717948717948718,
+      "mean_simulations": 134.4102564102564
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        1,
+        1,
+        -2,
+        4,
+        1
+      ],
+      "mean_delta": 1,
+      "wins_ties_losses": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -1,
+        0,
+        2,
+        2
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        -2,
+        0,
+        -1,
+        1
+      ],
+      "mean_delta": -0.4,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        -2,
+        1,
+        -3,
+        -1
+      ],
+      "mean_delta": -1,
+      "wins_ties_losses": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -3,
+        1,
+        -1,
+        1
+      ],
+      "mean_delta": -0.4,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        1,
+        0,
+        0,
+        -1,
+        2
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        3,
+        -2,
+        2,
+        -2,
+        2
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        1,
+        2,
+        -2,
+        1
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -3,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -2,
+        2,
+        -2,
+        1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mean_delta": -1,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        -2,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -2,
+        -1,
+        0,
+        -2,
+        -1
+      ],
+      "mean_delta": -1.2,
+      "wins_ties_losses": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -3,
+        -2,
+        -1,
+        -3,
+        -2
+      ],
+      "mean_delta": -2.2,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        1,
+        -1,
+        3,
+        2
+      ],
+      "mean_delta": 1,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        1,
+        2,
+        0,
+        4
+      ],
+      "mean_delta": 1.4,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        0,
+        2
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -2,
+        -3,
+        0,
+        -3,
+        0
+      ],
+      "mean_delta": -1.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -2,
+        -2,
+        2,
+        -3,
+        4
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        -2,
+        1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        2,
+        -1,
+        1,
+        -3,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        -2,
+        3,
+        0,
+        3,
+        -2
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -4,
+        1,
+        -2,
+        1,
+        -2
+      ],
+      "mean_delta": -1.2,
+      "wins_ties_losses": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -2,
+        0,
+        -1,
+        -2,
+        -2
+      ],
+      "mean_delta": -1.4,
+      "wins_ties_losses": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        -1,
+        -1,
+        2,
+        1,
+        0
+      ],
+      "mean_delta": 0.2,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        4,
+        -1,
+        -3,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -2,
+        0,
+        -5,
+        -5,
+        -2
+      ],
+      "mean_delta": -2.8,
+      "wins_ties_losses": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -2,
+        0,
+        -5,
+        -5,
+        -2
+      ],
+      "mean_delta": -2.8,
+      "wins_ties_losses": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        1,
+        -1,
+        1,
+        1,
+        0
+      ],
+      "mean_delta": 0.4,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        -1,
+        0,
+        -3,
+        0
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -1,
+        0,
+        -3,
+        0
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0.2,
+      "wins_ties_losses": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "development",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        1,
+        3,
+        -1,
+        3
+      ],
+      "mean_delta": 1.2,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "mean_delta": 0.8,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "mean_delta": 0.8,
+      "wins_ties_losses": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -1,
+        0,
+        -2,
+        1,
+        -2
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        1,
+        -1,
+        1,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "mean_delta": 0.8,
+      "wins_ties_losses": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        0,
+        -2
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -1,
+        -2,
+        -1,
+        -2
+      ],
+      "mean_delta": -1.4,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -1,
+        -1,
+        1,
+        -1,
+        -2
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 8,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -2,
+        0,
+        -2,
+        -2
+      ],
+      "mean_delta": -1.4,
+      "wins_ties_losses": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "mean_delta": 1.4,
+      "wins_ties_losses": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        2,
+        1,
+        -1,
+        1
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        -1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -1,
+        -2,
+        -1,
+        0,
+        0
+      ],
+      "mean_delta": -0.8,
+      "wins_ties_losses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        2,
+        0,
+        2,
+        2,
+        1
+      ],
+      "mean_delta": 1.4,
+      "wins_ties_losses": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        -5,
+        -1,
+        2,
+        -4
+      ],
+      "mean_delta": -1.8,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "mean_delta": 0.8,
+      "wins_ties_losses": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -1,
+        2,
+        -1,
+        -3,
+        2
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -2,
+        -3,
+        -2,
+        -1,
+        -2
+      ],
+      "mean_delta": -2,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "mean_delta": -3,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        1,
+        1,
+        0,
+        0,
+        -2
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        1,
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "attempts",
+      "budget": 12,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -2,
+        -3,
+        -4,
+        -3,
+        -4
+      ],
+      "mean_delta": -3.2,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        3,
+        1,
+        0,
+        3,
+        -1
+      ],
+      "mean_delta": 1.2,
+      "wins_ties_losses": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        3,
+        -1,
+        -3,
+        2,
+        -1
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        2,
+        -1,
+        1,
+        3,
+        1
+      ],
+      "mean_delta": 1.2,
+      "wins_ties_losses": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -3,
+        -4,
+        -3,
+        -1,
+        -2
+      ],
+      "mean_delta": -2.6,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        -5,
+        -6,
+        1,
+        -3
+      ],
+      "mean_delta": -2.6,
+      "wins_ties_losses": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "mean_delta": 0.8,
+      "wins_ties_losses": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -2,
+        -2,
+        -1,
+        -1,
+        -3
+      ],
+      "mean_delta": -1.8,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        -1,
+        -1,
+        -1,
+        2,
+        -2
+      ],
+      "mean_delta": -0.6,
+      "wins_ties_losses": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -2,
+        -2,
+        -3,
+        -3,
+        -2
+      ],
+      "mean_delta": -2.4,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -5
+      ],
+      "mean_delta": -4.2,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        0,
+        2,
+        -2,
+        3
+      ],
+      "mean_delta": 0.6,
+      "wins_ties_losses": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -3,
+        -4,
+        -3,
+        -5,
+        -2
+      ],
+      "mean_delta": -3.4,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 5,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -3,
+        -4,
+        -3,
+        -5,
+        -2
+      ],
+      "mean_delta": -3.4,
+      "wins_ties_losses": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "none",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "small",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": -0.2,
+      "wins_ties_losses": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "statement_online",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "statement_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "pomcp",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "statement_tool_learning",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "cohort": "reused_validation",
+      "unit": "seconds",
+      "budget": 15,
+      "regime": "all",
+      "policy": "pomcp_tool_learning",
+      "control": "tool_online_greedy",
+      "paired_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_delta": 0,
+      "wins_ties_losses": [
+        0,
+        5,
+        0
+      ]
+    }
+  ],
+  "episodes": 240
+}
