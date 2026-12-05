@@ -51,11 +51,51 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from lean4_certify_workbook import build_disproof_tactics
-from lean_workbook_probe import make_checker
-from lean_workbook_real_benchmark import run_live_tool
+from lean_workbook_probe import (
+    SAFE_ENV,
+    check_hyps,
+    eval_goal_margin,
+    make_checker,
+    project_eq_constraints,
+)
 from lean_budgeting.data import REVISION, namespaces_for, proposition_from_declaration
 from lean_budgeting.schema import Statement
 from lean_budgeting.session import PersistentLeanVerifier
+
+
+def run_live_tool(prop: str, spec, direction: str, tactic: str, seed: int = 238):
+    """Execute one fast symbolic/numerical counterexample probe and measure wall-clock time."""
+    t0 = time.perf_counter()
+    rng = random.Random(seed)
+    if spec is None or spec["mode"] != "forall":
+        if spec is not None and spec["mode"] == "closed_eq" and tactic == "sign_probe":
+            try:
+                lv = eval(spec["l_code"], SAFE_ENV, {})
+                rv = eval(spec["r_code"], SAFE_ENV, {})
+                if abs(lv - rv) > 1e-5:
+                    return "certified", time.perf_counter() - t0, f"closed_neq: {lv:.6f}!={rv:.6f}"
+            except Exception:
+                pass
+        return "failed", time.perf_counter() - t0, "unparsed_or_non_forall"
+    pool = [-1.0, 0.0, 1.0, 2.0] if tactic == "sign_probe" else [-24.0, -3.0, -2.0, -1.0, -0.5, 0.2, 0.5, 1.0, 2.0, 3.0, 10.0, 41.0]
+    n_trials = 40 if tactic == "sign_probe" else 180
+    for _ in range(n_trials):
+        vals = {}
+        for v, ty in spec["vars"].items():
+            x = rng.choice(pool)
+            if ty in ("ℕ", "Nat"):
+                x = abs(int(round(x)))
+            elif ty in ("ℤ", "Int"):
+                x = int(round(x))
+            vals[v] = x
+        proj = project_eq_constraints(spec, vals)
+        if proj is None or not check_hyps(spec, proj):
+            continue
+        ok, viol = eval_goal_margin(spec, proj)
+        if not ok:
+            pt_str = {k: (round(v, 4) if isinstance(v, float) else v) for k, v in proj.items()}
+            return "certified", time.perf_counter() - t0, f"counterexample(viol={viol:.4g}): {pt_str}"
+    return "failed", time.perf_counter() - t0, "no_counterexample"
 
 DEFAULT_OUT = ROOT / "results/scale_audit_1000"
 
@@ -530,7 +570,7 @@ def run_llm_phase(
             lean_s = float(res.proof_s or res.elapsed_s)
             logger.append({
                 "statement_id": stmt.id,
-                "statement": stmt.to_dict(),
+                "statement": asdict(stmt),
                 "workbook_status": wb_status,
                 "direction": "disprove",
                 "settings": {"tactic": tac, "family": tac},
@@ -585,7 +625,7 @@ def run_llm_phase(
 
                 logger.append({
                     "statement_id": stmt.id,
-                    "statement": stmt.to_dict(),
+                    "statement": asdict(stmt),
                     "workbook_status": wb_status,
                     "direction": direction,
                     "settings": {

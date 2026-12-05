@@ -1,0 +1,133 @@
+{
+  "dataset": "internlm/Lean-Workbook",
+  "lean_version": "4.8.0-rc1",
+  "validated_total": 1200,
+  "validated_by_split": {
+    "test": 233,
+    "train": 967
+  },
+  "validated_by_source_split": {
+    "lean_workbook": 472,
+    "lean_workbook_plus": 728
+  },
+  "validated_by_upstream_status": {
+    "unknown": 1200
+  },
+  "certified_total": 163,
+  "disproofs_total": 137,
+  "disproof_rate_pct": 11.42,
+  "proofs_total": 26,
+  "proof_rate_pct": 2.17,
+  "certified_by_split_dir": {
+    "train_disprove": 108,
+    "test_disprove": 29,
+    "train_prove": 21,
+    "test_prove": 5
+  },
+  "certified_by_tactic": {
+    "sign_probe": 104,
+    "rational_grid": 33,
+    "norm_num": 26
+  },
+  "certified_by_source_split_dir": {
+    "lean_workbook_plus_disprove": 82,
+    "lean_workbook_disprove": 55,
+    "lean_workbook_plus_prove": 18,
+    "lean_workbook_prove": 8
+  },
+  "certified_by_upstream_status_dir": {
+    "unknown_disprove": 137,
+    "unknown_prove": 26
+  },
+  "disproof_median_s": 0.2853,
+  "disproof_mean_s": 0.2892,
+  "proof_median_s": 0.2449,
+  "sorryAx_count": 0,
+  "axioms_used": {
+    "propext": 163,
+    "Classical.choice": 156,
+    "Quot.sound": 157
+  },
+  "sample_disproofs": [
+    {
+      "id": "workbook_57599",
+      "split": "train",
+      "source_split": "lean_workbook_plus",
+      "upstream_status": "unknown",
+      "tactic": "sign_probe",
+      "proof": "push_neg; use (-1 : \u211d), (0 : \u211d), (1 : \u211d), (-1 : \u211d), (2 : \u211d), (-1 : \u211d); norm_num",
+      "proof_s": 0.3193,
+      "proposition": "\u2200 (a b c a1 b1 c1 : \u211d), (a^2 / a1 + b^2 / b1 + c^2 / c1) \u2265 (a^2 + b^2 + c^2) / (a1 * b1 * c1)^(1 / 3)"
+    },
+    {
+      "id": "workbook_100510",
+      "split": "train",
+      "source_split": "lean_workbook_plus",
+      "upstream_status": "unknown",
+      "tactic": "sign_probe",
+      "proof": "push_neg; use (1 : \u211d), (-1 : \u211d), (2 : \u211d); norm_num",
+      "proof_s": 0.228,
+      "proposition": "\u2200 (x y z : \u211d), x * (x - y) * (x - z) + y * (y - x) * (y - z) + z * (z - x) * (z - y) \u2265 0"
+    },
+    {
+      "id": "workbook_120464",
+      "split": "train",
+      "source_split": "lean_workbook_plus",
+      "upstream_status": "unknown",
+      "tactic": "sign_probe",
+      "proof": "push_neg; use (-1 : \u211d), (0 : \u211d), (2 : \u211d); norm_num",
+      "proof_s": 0.2655,
+      "proposition": "\u2200 (a b c : \u211d), 4 * a / (b + c) + b / (c + a) + c / (a + b) \u2265 (2 * a + b + c) ^ 2 / (2 * (a * b + a * c + b * c))"
+    },
+    {
+      "id": "workbook_91427",
+      "split": "train",
+      "source_split": "lean_workbook_plus",
+      "upstream_status": "unknown",
+      "tactic": "sign_probe",
+      "proof": "push_neg; use (1 : \u211d), (-1 : \u211d), (-1 : \u211d); norm_num",
+      "proof_s": 0.3503,
+      "proposition": "\u2200 (a b c : \u211d) (habc : a * b * c = 1), (a^5 + a^4 + a^3 + a^2 + a + 1) * (b^5 + b^4 + b^3 + b^2 + b + 1) * (c^5 + c^4 + c^3 + c^2 + c + 1) \u2265 8 * (a^2 + a + 1) * "
+    },
+    {
+      "id": "workbook_12580",
+      "split": "train",
+      "source_split": "lean_workbook",
+      "upstream_status": "unknown",
+      "tactic": "rational_grid",
+      "proof": "push_neg; use ((1 : \u211d) / 5), (10 : \u211d), ((1 : \u211d) / 2); norm_num",
+      "proof_s": 0.2715,
+      "proposition": "\u2200 (a b c : \u211d) (h1 : a>0 \u2227 b>0 \u2227 c>0 \u2227 a * b * c = 1), a * b + b * c + c * a >= a + b + c"
+    },
+    {
+      "id": "workbook_64657",
+      "split": "test",
+      "source_split": "lean_workbook_plus",
+      "upstream_status": "unknown",
+      "tactic": "sign_probe",
+      "proof": "push_neg; use (-1 : \u211d), (0 : \u211d), (1 : \u211d); norm_num",
+      "proof_s": 0.2402,
+      "proposition": "\u2200 {a b c : \u211d}, 2 * a ^ 3 * b + 2 * b ^ 3 * c + 2 * c ^ 3 * a \u2265 a ^ 2 * b * c + b ^ 2 * c * a + c ^ 2 * a * b"
+    },
+    {
+      "id": "workbook_105151",
+      "split": "train",
+      "source_split": "lean_workbook_plus",
+      "upstream_status": "unknown",
+      "tactic": "sign_probe",
+      "proof": "push_neg; use (-1 : \u211d), (-1 : \u211d), (0 : \u211d); norm_num",
+      "proof_s": 0.2448,
+      "proposition": "\u2200 (a b c : \u211d), (a / (a + b) + b / (b + c) + c / (c + a)) \u2265 (a + b + c) ^ 2 / 2"
+    },
+    {
+      "id": "workbook_74088",
+      "split": "test",
+      "source_split": "lean_workbook_plus",
+      "upstream_status": "unknown",
+      "tactic": "sign_probe",
+      "proof": "push_neg; use (2 : \u211d), (-1 : \u211d), (2 : \u211d), (1 : \u2115); norm_num",
+      "proof_s": 0.2617,
+      "proposition": "\u2200 x y z : \u211d, \u2200 t : \u2115, x^(t + 1) * (y - z)^2 + y^(t + 1) * (z - x)^2 + z^(t + 1) * (x - y)^2 \u2265 1 / 2 * (x^t + y^t + z^t) * (x + y - 2 * z) * (y + z - 2 * x) * (z"
+    }
+  ]
+}
