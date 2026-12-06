@@ -1,0 +1,256 @@
+{
+  "method": "pomcp_scored_option",
+  "panel": 187,
+  "rep": 0,
+  "seed": 38901,
+  "setup_s": 4.602601957973093,
+  "return_s": 5.571340040769428,
+  "through_shutdown_s": 5.582244624849409,
+  "achieved": {
+    "1451_2022": 4.718114749994129,
+    "1451_952": 4.84649416571483,
+    "1451_1514": 4.958942416124046,
+    "1451_877": 5.180288624949753,
+    "1451_1739": 5.286903707776219,
+    "1451_2837": 5.395156624726951,
+    "1451_2634": 5.5209871251136065,
+    "1451_2370": 5.571335250046104
+  },
+  "decisions": [
+    {
+      "kind": "atomic",
+      "action": "1451_2022",
+      "targets_before": 0,
+      "choice_s": 0.04537679208442569,
+      "at_s": 4.664571166038513,
+      "derived": [],
+      "sims": 33,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_952",
+      "targets_before": 1,
+      "choice_s": 0.04513066681101918,
+      "at_s": 4.763274374883622,
+      "derived": [],
+      "sims": 35,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_1514",
+      "targets_before": 2,
+      "choice_s": 0.04509649984538555,
+      "at_s": 4.891599332913756,
+      "derived": [],
+      "sims": 54,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_877",
+      "targets_before": 3,
+      "choice_s": 0.045147915836423635,
+      "at_s": 5.004100915975869,
+      "derived": [],
+      "sims": 57,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_1739",
+      "targets_before": 3,
+      "choice_s": 0.0451646251603961,
+      "at_s": 5.0589846656657755,
+      "derived": [],
+      "sims": 45,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_877",
+      "targets_before": 3,
+      "choice_s": 0.04516500001773238,
+      "at_s": 5.110693207941949,
+      "derived": [],
+      "sims": 73,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_1739",
+      "targets_before": 4,
+      "choice_s": 0.04510958306491375,
+      "at_s": 5.225408541038632,
+      "derived": [],
+      "sims": 61,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_2837",
+      "targets_before": 5,
+      "choice_s": 0.04519916698336601,
+      "at_s": 5.332117832731456,
+      "derived": [],
+      "sims": 102,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_2634",
+      "targets_before": 6,
+      "choice_s": 0.03818779205903411,
+      "at_s": 5.433355915825814,
+      "derived": [],
+      "sims": 128,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_2634",
+      "targets_before": 6,
+      "choice_s": 0.023439125157892704,
+      "at_s": 5.466266457922757,
+      "derived": [],
+      "sims": 128,
+      "fallback": null
+    },
+    {
+      "kind": "atomic",
+      "action": "1451_2370",
+      "targets_before": 7,
+      "choice_s": 0.008727000094950199,
+      "at_s": 5.529721832834184,
+      "derived": [],
+      "sims": 128,
+      "fallback": null
+    }
+  ],
+  "attempts": [
+    {
+      "decision": 0,
+      "k": "1451_2022",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.053394916001707315,
+      "at_s": 4.718114749994129,
+      "credit": true
+    },
+    {
+      "decision": 1,
+      "k": "1451_952",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.08311508409678936,
+      "at_s": 4.84649416571483,
+      "credit": true
+    },
+    {
+      "decision": 2,
+      "k": "1451_1514",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.06718691624701023,
+      "at_s": 4.958942416124046,
+      "credit": true
+    },
+    {
+      "decision": 3,
+      "k": "1451_877",
+      "dir": "prove",
+      "cert": false,
+      "derived": {},
+      "tool_s": 0.009563374798744917,
+      "at_s": 5.013812249992043,
+      "credit": true
+    },
+    {
+      "decision": 4,
+      "k": "1451_1739",
+      "dir": "prove",
+      "cert": false,
+      "derived": {},
+      "tool_s": 0.006352292373776436,
+      "at_s": 5.065514832735062,
+      "credit": true
+    },
+    {
+      "decision": 5,
+      "k": "1451_877",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.06946937507018447,
+      "at_s": 5.180288624949753,
+      "credit": true
+    },
+    {
+      "decision": 6,
+      "k": "1451_1739",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.061373041942715645,
+      "at_s": 5.286903707776219,
+      "credit": true
+    },
+    {
+      "decision": 7,
+      "k": "1451_2837",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.06280758371576667,
+      "at_s": 5.395156624726951,
+      "credit": true
+    },
+    {
+      "decision": 8,
+      "k": "1451_2634",
+      "dir": "prove",
+      "cert": false,
+      "derived": {},
+      "tool_s": 0.00934508303180337,
+      "at_s": 5.442821207921952,
+      "credit": true
+    },
+    {
+      "decision": 9,
+      "k": "1451_2634",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.054646707605570555,
+      "at_s": 5.5209871251136065,
+      "credit": true
+    },
+    {
+      "decision": 10,
+      "k": "1451_2370",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.041548625100404024,
+      "at_s": 5.571335250046104,
+      "credit": true
+    }
+  ],
+  "inference_s": 0.01285520801320672,
+  "initial_scores": {},
+  "direct_scores": {
+    "1451_2837": 0.003934025156437841,
+    "1451_877": 0.00440873785290303,
+    "1451_2634": 0.003934025156437841,
+    "1451_1739": 0.0042712910202433434,
+    "1451_952": 0.00274683167700334,
+    "1451_2022": 0.003934025156437841,
+    "1451_1514": 0.003979316772203349,
+    "1451_2370": 0.002690803478793281
+  },
+  "lean_sha256": "d78c3cfa0842b3dcfc9a9639cadd999c4bf571855a38ca90b1e9b6f765a3cefb"
+}

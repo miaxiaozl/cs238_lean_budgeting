@@ -1,0 +1,180 @@
+{
+  "method": "greedy_scored_option",
+  "panel": 103,
+  "rep": 1,
+  "seed": 39217,
+  "setup_s": 2.71915249992162,
+  "return_s": 2.9555046251043677,
+  "through_shutdown_s": 2.9625081247650087,
+  "achieved": {
+    "1_369": 2.7470014998689294,
+    "1_2930": 2.7747730831615627,
+    "1_3056": 2.799019082915038,
+    "1_1210": 2.827455500140786,
+    "1_2694": 2.8583617908880115,
+    "1_2374": 2.8874047910794616,
+    "1_1000": 2.919248083140701,
+    "1_815": 2.9555015000514686
+  },
+  "decisions": [
+    {
+      "kind": "atomic",
+      "action": "1_369",
+      "targets_before": 0,
+      "choice_s": 0.00020479178056120872,
+      "at_s": 2.723681790754199,
+      "derived": []
+    },
+    {
+      "kind": "atomic",
+      "action": "1_2930",
+      "targets_before": 1,
+      "choice_s": 7.766718044877052e-05,
+      "at_s": 2.747084000147879,
+      "derived": []
+    },
+    {
+      "kind": "atomic",
+      "action": "1_3056",
+      "targets_before": 2,
+      "choice_s": 6.899982690811157e-05,
+      "at_s": 2.774845332838595,
+      "derived": []
+    },
+    {
+      "kind": "atomic",
+      "action": "1_1210",
+      "targets_before": 3,
+      "choice_s": 5.629193037748337e-05,
+      "at_s": 2.799079874996096,
+      "derived": []
+    },
+    {
+      "kind": "atomic",
+      "action": "1_2694",
+      "targets_before": 4,
+      "choice_s": 4.237517714500427e-05,
+      "at_s": 2.827501832973212,
+      "derived": []
+    },
+    {
+      "kind": "atomic",
+      "action": "1_2374",
+      "targets_before": 5,
+      "choice_s": 3.6582816392183304e-05,
+      "at_s": 2.8584024161100388,
+      "derived": []
+    },
+    {
+      "kind": "atomic",
+      "action": "1_1000",
+      "targets_before": 6,
+      "choice_s": 2.6874709874391556e-05,
+      "at_s": 2.8874357910826802,
+      "derived": []
+    },
+    {
+      "kind": "atomic",
+      "action": "1_815",
+      "targets_before": 7,
+      "choice_s": 1.8459279090166092e-05,
+      "at_s": 2.919270415790379,
+      "derived": []
+    }
+  ],
+  "attempts": [
+    {
+      "decision": 0,
+      "k": "1_369",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.023258833214640617,
+      "at_s": 2.7470014998689294,
+      "credit": true
+    },
+    {
+      "decision": 1,
+      "k": "1_2930",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.02764987526461482,
+      "at_s": 2.7747730831615627,
+      "credit": true
+    },
+    {
+      "decision": 2,
+      "k": "1_3056",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.02412487519904971,
+      "at_s": 2.799019082915038,
+      "credit": true
+    },
+    {
+      "decision": 3,
+      "k": "1_1210",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.0283354171551764,
+      "at_s": 2.827455500140786,
+      "credit": true
+    },
+    {
+      "decision": 4,
+      "k": "1_2694",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.030816500075161457,
+      "at_s": 2.8583617908880115,
+      "credit": true
+    },
+    {
+      "decision": 5,
+      "k": "1_2374",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.02896079095080495,
+      "at_s": 2.8874047910794616,
+      "credit": true
+    },
+    {
+      "decision": 6,
+      "k": "1_1000",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.0317721669562161,
+      "at_s": 2.919248083140701,
+      "credit": true
+    },
+    {
+      "decision": 7,
+      "k": "1_815",
+      "dir": "disprove",
+      "cert": true,
+      "derived": {},
+      "tool_s": 0.036192874889820814,
+      "at_s": 2.9555015000514686,
+      "credit": true
+    }
+  ],
+  "inference_s": 0.002868207637220621,
+  "initial_scores": {},
+  "direct_scores": {
+    "1_2374": 0.06075435243241396,
+    "1_1210": 0.06304548177532769,
+    "1_1000": 0.06304548177532769,
+    "1_369": 0.06499582054760461,
+    "1_2930": 0.061227326201728355,
+    "1_3056": 0.060499308089273,
+    "1_2694": 0.06193991649147699,
+    "1_815": 0.06337578322787502
+  },
+  "lean_sha256": "23b6de1aa8d34b6c9e62f8ab80ad9f8b2ae2f6d381142f04f967ca2866247be9"
+}

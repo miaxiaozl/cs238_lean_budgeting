@@ -1,0 +1,100 @@
+import Lean
+
+set_option maxHeartbeats 2000000
+
+set_option maxRecDepth 8192
+def L46 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x y) = (op z w)
+def L339 (A : Type) (op : A → A → A) := ∀ x y z : A, (op x y) = (op y (op z y))
+def L349 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x y) = (op z (op y w))
+def L1391 (A : Type) (op : A → A → A) := ∀ x y z : A, x = (op y (op (op (op z z) z) x))
+def L3020 (A : Type) (op : A → A → A) := ∀ w x y z : A, x = (op (op (op y (op z z)) w) y)
+def L3036 (A : Type) (op : A → A → A) := ∀ w x y z : A, x = (op (op (op y (op z w)) z) z)
+def L3246 (A : Type) (op : A → A → A) := ∀ u w x y z : A, x = (op (op (op (op y z) w) w) u)
+def L3409 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x y) = (op z (op y (op w y)))
+def L3659 (A : Type) (op : A → A → A) := ∀ x : A, (op x x) = (op (op x x) (op x x))
+def L3720 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x y) = (op (op x x) (op z w))
+def L4054 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x y) = (op (op z (op w w)) x)
+def L4276 (A : Type) (op : A → A → A) := ∀ x y : A, (op x (op x x)) = (op y (op y y))
+def m0 (a b : Bool) := if a then (if b then false else false) else (if b then false else false)
+def m1 (a b : Bool) := if a then (if b then false else false) else (if b then false else true)
+def m2 (a b : Bool) := if a then (if b then false else false) else (if b then true else false)
+def m3 (a b : Bool) := if a then (if b then false else false) else (if b then true else true)
+def m4 (a b : Bool) := if a then (if b then false else true) else (if b then false else false)
+def m5 (a b : Bool) := if a then (if b then false else true) else (if b then false else true)
+def m6 (a b : Bool) := if a then (if b then false else true) else (if b then true else false)
+def m7 (a b : Bool) := if a then (if b then false else true) else (if b then true else true)
+def m8 (a b : Bool) := if a then (if b then true else false) else (if b then false else false)
+def m9 (a b : Bool) := if a then (if b then true else false) else (if b then false else true)
+def m10 (a b : Bool) := if a then (if b then true else false) else (if b then true else false)
+def m11 (a b : Bool) := if a then (if b then true else false) else (if b then true else true)
+def m12 (a b : Bool) := if a then (if b then true else true) else (if b then false else false)
+def m13 (a b : Bool) := if a then (if b then true else true) else (if b then false else true)
+def m14 (a b : Bool) := if a then (if b then true else true) else (if b then true else false)
+def m15 (a b : Bool) := if a then (if b then true else true) else (if b then true else true)
+
+theorem c4054_3246_disprove : ¬ (∀ (A : Type) (op : A → A → A), L4054 A op → L3246 A op) := by
+  intro claim
+  exact (by unfold L3246; decide : ¬ L3246 Bool m0) (claim Bool m0 (by unfold L4054; decide))
+#print axioms c4054_3246_disprove
+
+theorem c4054_3036_disprove : ¬ (∀ (A : Type) (op : A → A → A), L4054 A op → L3036 A op) := by
+  intro claim
+  exact (by unfold L3036; decide : ¬ L3036 Bool m0) (claim Bool m0 (by unfold L4054; decide))
+#print axioms c4054_3036_disprove
+
+theorem c4054_1391_disprove : ¬ (∀ (A : Type) (op : A → A → A), L4054 A op → L1391 A op) := by
+  intro claim
+  exact (by unfold L1391; decide : ¬ L1391 Bool m0) (claim Bool m0 (by unfold L4054; decide))
+#print axioms c4054_1391_disprove
+
+theorem c4054_3020_disprove : ¬ (∀ (A : Type) (op : A → A → A), L4054 A op → L3020 A op) := by
+  intro claim
+  exact (by unfold L3020; decide : ¬ L3020 Bool m0) (claim Bool m0 (by unfold L4054; decide))
+#print axioms c4054_3020_disprove
+
+theorem c4054_3659_prove : (∀ (A : Type) (op : A → A → A), L4054 A op → L3659 A op) := by
+  intro A op h x
+  have step0 : (op x x) = (op (op x (op x x)) x) := h x x x x
+  have step1 : (op x (op x x)) = (op (op x (op x x)) x) := h x x (op x x) x
+  have step2 : (op (op x x) x) = (op (op x (op x x)) x) := congr (congrArg op (Eq.trans step0 (Eq.symm step1))) rfl
+  have step3 : (op (op x x) x) = (op (op x (op x x)) (op x x)) := h x (op x x) x x
+  have step4 : (op (op x x) (op x x)) = (op (op x (op x x)) (op x x)) := h x (op x x) (op x x) x
+  exact (Eq.trans (Eq.trans (Eq.trans step0 (Eq.symm step2)) step3) (Eq.symm step4))
+#print axioms c4054_3659_prove
+
+theorem c4054_4276_prove : (∀ (A : Type) (op : A → A → A), L4054 A op → L4276 A op) := by
+  intro A op h x y
+  have step0 : (op x (op x x)) = (op (op x (op x x)) x) := h x x (op x x) x
+  have step1 : (op x x) = (op (op x (op x x)) x) := h x x x x
+  have step2 : (op (op x x) x) = (op (op x (op x x)) x) := congr (congrArg op (Eq.trans step1 (Eq.symm step0))) rfl
+  have step3 : (op (op x x) x) = (op (op x (op x x)) (op x x)) := h x (op x x) x x
+  have step4 : (op (op x x) y) = (op (op x (op x x)) (op x x)) := h x (op x x) y x
+  have step5 : (op (op x x) y) = (op (op x (op x x)) y) := congr (congrArg op (Eq.trans step1 (Eq.symm step0))) rfl
+  have step6 : (op y (op y y)) = (op (op x (op x x)) y) := h x y (op y y) x
+  exact (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans step0 (Eq.symm step2)) step3) (Eq.symm step4)) step5) (Eq.symm step6))
+#print axioms c4054_4276_prove
+
+theorem c4054_3409_prove : (∀ (A : Type) (op : A → A → A), L4054 A op → L3409 A op) := by
+  intro A op h w x y z
+  exact (Eq.trans (Eq.trans (Eq.trans rfl (h w x y w)) (h w (op w (op w w)) x w)) (Eq.symm (Eq.trans (Eq.trans rfl (h w z (op y (op w y)) w)) (h w (op w (op w w)) z w))))
+#print axioms c4054_3409_prove
+
+theorem c4054_3720_prove : (∀ (A : Type) (op : A → A → A), L4054 A op → L3720 A op) := by
+  intro A op h w x y z
+  have step0 : (op x y) = (op (op w (op w w)) x) := h w x y w
+  have step1 : (op w w) = (op (op w (op w w)) w) := h w w w w
+  have step2 : (op w (op w w)) = (op (op w (op w w)) w) := h w w (op w w) w
+  have step3 : (op (op w w) x) = (op (op w (op w w)) x) := congr (congrArg op (Eq.trans step1 (Eq.symm step2))) rfl
+  have step4 : (op (op w w) x) = (op (op w (op w w)) (op w w)) := h w (op w w) x w
+  have step5 : (op (op w w) w) = (op (op w (op w w)) (op w w)) := h w (op w w) w w
+  have step6 : (op (op w w) w) = (op (op w (op w w)) w) := congr (congrArg op (Eq.trans step1 (Eq.symm step2))) rfl
+  have step7 : (op w w) = (op (op x (op w w)) w) := h w w w x
+  have step8 : (op x w) = (op (op w (op w w)) x) := h w x w w
+  have step9 : (op x (op w w)) = (op (op w (op w w)) x) := h w x (op w w) w
+  have step10 : (op (op x w) w) = (op (op x (op w w)) w) := congr (congrArg op (Eq.trans step8 (Eq.symm step9))) rfl
+  have step11 : (op (op x w) w) = (op (op w (op w w)) (op x w)) := h w (op x w) w w
+  have step12 : (op x x) = (op (op w (op w w)) x) := h w x x w
+  have step13 : (op (op w (op w w)) (op x w)) = (op (op w (op w w)) (op x x)) := congr (congrArg op rfl) (Eq.trans step8 (Eq.symm step12))
+  have step14 : (op (op x x) (op z w)) = (op (op w (op w w)) (op x x)) := h w (op x x) (op z w) w
+  exact (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans step0 (Eq.symm step3)) step4) (Eq.symm step5)) step6) (Eq.symm step1)) step7) (Eq.symm step10)) step11) step13) (Eq.symm step14))
+#print axioms c4054_3720_prove

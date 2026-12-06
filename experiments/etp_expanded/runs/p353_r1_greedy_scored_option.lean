@@ -1,0 +1,33 @@
+import Lean
+
+set_option maxHeartbeats 2000000
+
+set_option maxRecDepth 8192
+def L36 (A : Type) (op : A → A → A) := ∀ x y z : A, x = (op (op y z) z)
+def L426 (A : Type) (op : A → A → A) := ∀ x y : A, x = (op x (op y (op x (op x x))))
+def L559 (A : Type) (op : A → A → A) := ∀ x y z : A, x = (op y (op z (op y (op y y))))
+def L579 (A : Type) (op : A → A → A) := ∀ x y z : A, x = (op y (op z (op z (op z x))))
+def L583 (A : Type) (op : A → A → A) := ∀ w x y z : A, x = (op y (op z (op z (op w x))))
+def L1884 (A : Type) (op : A → A → A) := ∀ x y : A, x = (op (op y (op x x)) (op x x))
+def L1886 (A : Type) (op : A → A → A) := ∀ x y z : A, x = (op (op y (op x x)) (op x z))
+def L3123 (A : Type) (op : A → A → A) := ∀ x y z : A, x = (op (op (op (op y x) z) x) y)
+def L3300 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x x) = (op y (op z (op w x)))
+def L4089 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x x) = (op (op (op y x) z) w)
+def L4188 (A : Type) (op : A → A → A) := ∀ w x y z : A, (op x y) = (op (op (op y z) w) z)
+def L4683 (A : Type) (op : A → A → A) := ∀ u w x y z : A, (op (op x y) z) = (op (op y w) u)
+def m0 (a b : Bool) := if a then (if b then false else false) else (if b then false else false)
+def m1 (a b : Bool) := if a then (if b then false else false) else (if b then false else true)
+def m2 (a b : Bool) := if a then (if b then false else false) else (if b then true else false)
+def m3 (a b : Bool) := if a then (if b then false else false) else (if b then true else true)
+def m4 (a b : Bool) := if a then (if b then false else true) else (if b then false else false)
+def m5 (a b : Bool) := if a then (if b then false else true) else (if b then false else true)
+def m6 (a b : Bool) := if a then (if b then false else true) else (if b then true else false)
+def m7 (a b : Bool) := if a then (if b then false else true) else (if b then true else true)
+def m8 (a b : Bool) := if a then (if b then true else false) else (if b then false else false)
+def m9 (a b : Bool) := if a then (if b then true else false) else (if b then false else true)
+def m10 (a b : Bool) := if a then (if b then true else false) else (if b then true else false)
+def m11 (a b : Bool) := if a then (if b then true else false) else (if b then true else true)
+def m12 (a b : Bool) := if a then (if b then true else true) else (if b then false else false)
+def m13 (a b : Bool) := if a then (if b then true else true) else (if b then false else true)
+def m14 (a b : Bool) := if a then (if b then true else true) else (if b then true else false)
+def m15 (a b : Bool) := if a then (if b then true else true) else (if b then true else true)
