@@ -1,0 +1,1639 @@
+{
+  "warmup_s": 20.28598008293193,
+  "train_n": 64,
+  "test_n": 233,
+  "oracle_reachable": 39,
+  "oracle_prove": 7,
+  "oracle_disprove": 32,
+  "oracle_total_s": 10.775248368503526,
+  "test_certs_by_tool": {
+    "disprove:cex_sign": 23,
+    "disprove:cex_rational": 29,
+    "disprove:cex_extreme": 29,
+    "prove:norm_num": 5,
+    "prove:linarith": 2,
+    "prove:omega": 2
+  },
+  "summaries": [
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        1,
+        12,
+        0
+      ],
+      "mean_certified": 3,
+      "std_certified": 5.049752469181039,
+      "mean_policy_s": 0.01859811458270997,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        11,
+        2,
+        4,
+        4,
+        5
+      ],
+      "mean_certified": 5.2,
+      "std_certified": 3.420526275297414,
+      "mean_policy_s": 0.07057107032742352,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        10,
+        6,
+        6,
+        10,
+        8
+      ],
+      "mean_certified": 8,
+      "std_certified": 2.0,
+      "mean_policy_s": 0.24087437198031694,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        7,
+        8,
+        4,
+        3,
+        6
+      ],
+      "mean_certified": 5.6,
+      "std_certified": 2.073644135332772,
+      "mean_policy_s": 0.18375386337284,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        10,
+        8,
+        3,
+        13,
+        7
+      ],
+      "mean_certified": 8.2,
+      "std_certified": 3.7013511046643495,
+      "mean_policy_s": 0.5936278061009943,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        5,
+        5,
+        4,
+        13,
+        4
+      ],
+      "mean_certified": 6.2,
+      "std_certified": 3.8340579025361627,
+      "mean_policy_s": 1.1617663143668324,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        1,
+        12,
+        0
+      ],
+      "mean_certified": 3,
+      "std_certified": 5.049752469181039,
+      "mean_policy_s": 0.018114269943907857,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "mean_certified": 4,
+      "std_certified": 0.0,
+      "mean_policy_s": 0.07385055001359433,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        14,
+        6,
+        12,
+        6,
+        11
+      ],
+      "mean_certified": 9.8,
+      "std_certified": 3.63318042491699,
+      "mean_policy_s": 0.23282710898201914,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "mean_certified": 3.8,
+      "std_certified": 0.4472135954999579,
+      "mean_policy_s": 0.18943806446623057,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        18,
+        8,
+        12,
+        14,
+        5
+      ],
+      "mean_certified": 11.4,
+      "std_certified": 5.079370039680118,
+      "mean_policy_s": 0.5807120424928144,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        18,
+        5,
+        11,
+        14,
+        2
+      ],
+      "mean_certified": 10,
+      "std_certified": 6.519202405202649,
+      "mean_policy_s": 1.1568335186457261,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        1,
+        12,
+        0
+      ],
+      "mean_certified": 3,
+      "std_certified": 5.049752469181039,
+      "mean_policy_s": 0.018586709047667682,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        5,
+        4,
+        4,
+        5,
+        5
+      ],
+      "mean_certified": 4.6,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 0.07286280936095864,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        16,
+        10,
+        13,
+        11,
+        15
+      ],
+      "mean_certified": 13,
+      "std_certified": 2.5495097567963922,
+      "mean_policy_s": 0.24021043383982033,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        12,
+        13,
+        8,
+        8,
+        15
+      ],
+      "mean_certified": 11.2,
+      "std_certified": 3.1144823004794873,
+      "mean_policy_s": 0.1944699452491477,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        16,
+        12,
+        13,
+        13,
+        18
+      ],
+      "mean_certified": 14.4,
+      "std_certified": 2.5099800796022267,
+      "mean_policy_s": 0.5754566309973598,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 100,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        19,
+        11,
+        13,
+        13,
+        17
+      ],
+      "mean_certified": 14.6,
+      "std_certified": 3.286335345030997,
+      "mean_policy_s": 1.1345866980496795,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        4,
+        4,
+        2,
+        30,
+        3
+      ],
+      "mean_certified": 8.6,
+      "std_certified": 11.991663771137015,
+      "mean_policy_s": 0.04847379717975855,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        26,
+        10,
+        16,
+        19,
+        28
+      ],
+      "mean_certified": 19.8,
+      "std_certified": 7.362064927722384,
+      "mean_policy_s": 0.16326507893390954,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        28,
+        24,
+        26,
+        32,
+        24
+      ],
+      "mean_certified": 26.8,
+      "std_certified": 3.3466401061363023,
+      "mean_policy_s": 0.5304898016387597,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        21,
+        24,
+        16,
+        15,
+        21
+      ],
+      "mean_certified": 19.4,
+      "std_certified": 3.7815340802378072,
+      "mean_policy_s": 0.43405808897223325,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        30,
+        25,
+        23,
+        32,
+        29
+      ],
+      "mean_certified": 27.8,
+      "std_certified": 3.7013511046643495,
+      "mean_policy_s": 1.3030499858548865,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        23,
+        8,
+        14,
+        29,
+        19
+      ],
+      "mean_certified": 18.6,
+      "std_certified": 8.080841540334768,
+      "mean_policy_s": 2.699008665792644,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        4,
+        4,
+        2,
+        30,
+        3
+      ],
+      "mean_certified": 8.6,
+      "std_certified": 11.991663771137015,
+      "mean_policy_s": 0.0493356000399217,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        24,
+        7,
+        20,
+        21,
+        9
+      ],
+      "mean_certified": 16.2,
+      "std_certified": 7.661592523751182,
+      "mean_policy_s": 0.17026636579539628,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        29,
+        24,
+        28,
+        27,
+        27
+      ],
+      "mean_certified": 27,
+      "std_certified": 1.8708286933869707,
+      "mean_policy_s": 0.5361674991669133,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        26,
+        10,
+        17,
+        25,
+        11
+      ],
+      "mean_certified": 17.8,
+      "std_certified": 7.52994023880668,
+      "mean_policy_s": 0.45273882215842604,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        30,
+        25,
+        28,
+        29,
+        28
+      ],
+      "mean_certified": 28,
+      "std_certified": 1.8708286933869707,
+      "mean_policy_s": 1.2863213868346066,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        32,
+        8,
+        27,
+        29,
+        18
+      ],
+      "mean_certified": 22.8,
+      "std_certified": 9.782637681116478,
+      "mean_policy_s": 2.6713615915505216,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        4,
+        4,
+        2,
+        30,
+        3
+      ],
+      "mean_certified": 8.6,
+      "std_certified": 11.991663771137015,
+      "mean_policy_s": 0.04868092890828848,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        29,
+        27,
+        24,
+        26,
+        30
+      ],
+      "mean_certified": 27.2,
+      "std_certified": 2.3874672772626644,
+      "mean_policy_s": 0.16529810465872288,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        29,
+        27,
+        29,
+        29,
+        26
+      ],
+      "mean_certified": 28,
+      "std_certified": 1.4142135623730951,
+      "mean_policy_s": 0.5381747656036169,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        31,
+        32,
+        31,
+        31,
+        32
+      ],
+      "mean_certified": 31.4,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 0.45096942645031957,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        28,
+        27,
+        28,
+        28,
+        27
+      ],
+      "mean_certified": 27.6,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 1.2798986760899425,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "attempts",
+      "budget": 250,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        29,
+        27,
+        28,
+        27,
+        28
+      ],
+      "mean_certified": 27.8,
+      "std_certified": 0.8366600265340756,
+      "mean_policy_s": 2.6278059950564057,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        1,
+        3,
+        0
+      ],
+      "mean_certified": 1.2,
+      "std_certified": 1.0954451150103321,
+      "mean_policy_s": 0.01224756429437548,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        0,
+        1,
+        1,
+        3,
+        1
+      ],
+      "mean_certified": 1.2,
+      "std_certified": 1.0954451150103321,
+      "mean_policy_s": 0.0397994578583166,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "mean_certified": 0.8,
+      "std_certified": 0.8366600265340756,
+      "mean_policy_s": 0.1080832420149818,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        0,
+        1,
+        2,
+        3,
+        1
+      ],
+      "mean_certified": 1.4,
+      "std_certified": 1.140175425099138,
+      "mean_policy_s": 0.09378461053129286,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "mean_certified": 1.4,
+      "std_certified": 0.8944271909999159,
+      "mean_policy_s": 0.2282797419698909,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        0,
+        1,
+        1,
+        2,
+        4
+      ],
+      "mean_certified": 1.6,
+      "std_certified": 1.51657508881031,
+      "mean_policy_s": 0.48483182336203756,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        1,
+        3,
+        0
+      ],
+      "mean_certified": 1.2,
+      "std_certified": 1.0954451150103321,
+      "mean_policy_s": 0.011993764340877533,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        2,
+        1,
+        3,
+        0,
+        2
+      ],
+      "mean_certified": 1.6,
+      "std_certified": 1.140175425099138,
+      "mean_policy_s": 0.056417003157548606,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "mean_certified": 0.6,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 0.13967099906876684,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        2,
+        1,
+        4,
+        0,
+        2
+      ],
+      "mean_certified": 1.8,
+      "std_certified": 1.4832396974191326,
+      "mean_policy_s": 0.13325126911513507,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "mean_certified": 0.6,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 0.32205600175075233,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "mean_certified": 1,
+      "std_certified": 0.7071067811865476,
+      "mean_policy_s": 0.513471849495545,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        1,
+        3,
+        0
+      ],
+      "mean_certified": 1.2,
+      "std_certified": 1.0954451150103321,
+      "mean_policy_s": 0.011997099639847875,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        2,
+        3,
+        3,
+        2,
+        3
+      ],
+      "mean_certified": 2.6,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 0.07109335740096867,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "mean_certified": 1.6,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 0.16023338229861112,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_certified": 1.6,
+      "std_certified": 0.8944271909999159,
+      "mean_policy_s": 0.15542500296141953,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "mean_certified": 1.8,
+      "std_certified": 0.4472135954999579,
+      "mean_policy_s": 0.4300299477064982,
+      "max_overrun_s": 0.004221946699544787
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 15.0,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        0,
+        3,
+        2,
+        1,
+        1
+      ],
+      "mean_certified": 1.4,
+      "std_certified": 1.140175425099138,
+      "mean_policy_s": 0.5181014160159976,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        2,
+        8,
+        1
+      ],
+      "mean_certified": 2.6,
+      "std_certified": 3.0495901363953815,
+      "mean_policy_s": 0.034010223229415715,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        5,
+        4,
+        3,
+        5,
+        5
+      ],
+      "mean_certified": 4.4,
+      "std_certified": 0.8944271909999159,
+      "mean_policy_s": 0.13334460631012918,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        3,
+        3,
+        4,
+        5,
+        4
+      ],
+      "mean_certified": 3.8,
+      "std_certified": 0.8366600265340756,
+      "mean_policy_s": 0.4616798629751429,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        4,
+        5,
+        4,
+        6,
+        4
+      ],
+      "mean_certified": 4.6,
+      "std_certified": 0.8944271909999159,
+      "mean_policy_s": 0.29819600463379176,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        3,
+        4,
+        4,
+        6,
+        3
+      ],
+      "mean_certified": 4,
+      "std_certified": 1.224744871391589,
+      "mean_policy_s": 0.8539192249765619,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        3,
+        4,
+        5,
+        8,
+        5
+      ],
+      "mean_certified": 5,
+      "std_certified": 1.8708286933869707,
+      "mean_policy_s": 1.2978149151429534,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        2,
+        8,
+        1
+      ],
+      "mean_certified": 2.6,
+      "std_certified": 3.0495901363953815,
+      "mean_policy_s": 0.03378501404076815,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        4,
+        4,
+        5,
+        4,
+        4
+      ],
+      "mean_certified": 4.2,
+      "std_certified": 0.4472135954999579,
+      "mean_policy_s": 0.1463160893181339,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "mean_certified": 3.4,
+      "std_certified": 0.5477225575051661,
+      "mean_policy_s": 0.47073894331697375,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "mean_certified": 3.8,
+      "std_certified": 0.4472135954999579,
+      "mean_policy_s": 0.3631513403262943,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        1,
+        3,
+        1,
+        5,
+        2
+      ],
+      "mean_certified": 2.4,
+      "std_certified": 1.6733200530681511,
+      "mean_policy_s": 0.9682005922077224,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        4,
+        5,
+        4,
+        4,
+        4
+      ],
+      "mean_certified": 4.2,
+      "std_certified": 0.4472135954999579,
+      "mean_policy_s": 1.3744783813133836,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        1,
+        1,
+        2,
+        8,
+        1
+      ],
+      "mean_certified": 2.6,
+      "std_certified": 3.0495901363953815,
+      "mean_policy_s": 0.036250393465161325,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "mean_certified": 4,
+      "std_certified": 0.0,
+      "mean_policy_s": 0.14914151523262262,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        4,
+        5,
+        3,
+        5,
+        6
+      ],
+      "mean_certified": 4.6,
+      "std_certified": 1.140175425099138,
+      "mean_policy_s": 0.41152459774166344,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        4,
+        4,
+        3,
+        4,
+        5
+      ],
+      "mean_certified": 4,
+      "std_certified": 0.7071067811865476,
+      "mean_policy_s": 0.3611364220967516,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "mean_certified": 2.4,
+      "std_certified": 0.8944271909999159,
+      "mean_policy_s": 1.0054974648868664,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 40.0,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        7,
+        11,
+        6,
+        5,
+        6
+      ],
+      "mean_certified": 7,
+      "std_certified": 2.345207879911715,
+      "mean_policy_s": 1.1838941171299666,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "none",
+      "policy": "uniform",
+      "counts": [
+        10,
+        10,
+        9,
+        15,
+        5
+      ],
+      "mean_certified": 9.8,
+      "std_certified": 3.5637059362410923,
+      "mean_policy_s": 0.04803284509107471,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "none",
+      "policy": "tool_online_greedy",
+      "counts": [
+        8,
+        5,
+        7,
+        9,
+        9
+      ],
+      "mean_certified": 7.6,
+      "std_certified": 1.6733200530681511,
+      "mean_policy_s": 0.20752361877821385,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "none",
+      "policy": "zz_cost_elim",
+      "counts": [
+        4,
+        5,
+        15,
+        10,
+        8
+      ],
+      "mean_certified": 8.4,
+      "std_certified": 4.39317652729776,
+      "mean_policy_s": 0.7237125129438937,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "none",
+      "policy": "ch15_gittins",
+      "counts": [
+        11,
+        9,
+        8,
+        9,
+        12
+      ],
+      "mean_certified": 9.8,
+      "std_certified": 1.6431676725154984,
+      "mean_policy_s": 0.4934286860981956,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "none",
+      "policy": "ch21_qmdp",
+      "counts": [
+        4,
+        4,
+        4,
+        12,
+        4
+      ],
+      "mean_certified": 5.6,
+      "std_certified": 3.5777087639996634,
+      "mean_policy_s": 1.587644422170706,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "none",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        5,
+        13,
+        12,
+        14,
+        16
+      ],
+      "mean_certified": 12,
+      "std_certified": 4.183300132670378,
+      "mean_policy_s": 2.208564351126552,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "small",
+      "policy": "uniform",
+      "counts": [
+        10,
+        10,
+        9,
+        15,
+        5
+      ],
+      "mean_certified": 9.8,
+      "std_certified": 3.5637059362410923,
+      "mean_policy_s": 0.047913230024278164,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "small",
+      "policy": "tool_online_greedy",
+      "counts": [
+        4,
+        5,
+        6,
+        5,
+        4
+      ],
+      "mean_certified": 4.8,
+      "std_certified": 0.8366600265340756,
+      "mean_policy_s": 0.2213665778748691,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "small",
+      "policy": "zz_cost_elim",
+      "counts": [
+        11,
+        4,
+        11,
+        8,
+        4
+      ],
+      "mean_certified": 7.6,
+      "std_certified": 3.507135583350036,
+      "mean_policy_s": 0.7410617922898382,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "small",
+      "policy": "ch15_gittins",
+      "counts": [
+        10,
+        5,
+        12,
+        6,
+        5
+      ],
+      "mean_certified": 7.6,
+      "std_certified": 3.2093613071762426,
+      "mean_policy_s": 0.5384107317309826,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "small",
+      "policy": "ch21_qmdp",
+      "counts": [
+        1,
+        4,
+        1,
+        11,
+        4
+      ],
+      "mean_certified": 4.2,
+      "std_certified": 4.08656334834051,
+      "mean_policy_s": 1.6848330282140522,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "small",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        14,
+        5,
+        16,
+        13,
+        5
+      ],
+      "mean_certified": 10.6,
+      "std_certified": 5.224940191045253,
+      "mean_policy_s": 2.258984881523065,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "all",
+      "policy": "uniform",
+      "counts": [
+        10,
+        10,
+        9,
+        15,
+        5
+      ],
+      "mean_certified": 9.8,
+      "std_certified": 3.5637059362410923,
+      "mean_policy_s": 0.04741926535498351,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "all",
+      "policy": "tool_online_greedy",
+      "counts": [
+        5,
+        8,
+        5,
+        9,
+        10
+      ],
+      "mean_certified": 7.4,
+      "std_certified": 2.3021728866442674,
+      "mean_policy_s": 0.20593253816477955,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "all",
+      "policy": "zz_cost_elim",
+      "counts": [
+        12,
+        10,
+        9,
+        10,
+        15
+      ],
+      "mean_certified": 11.2,
+      "std_certified": 2.3874672772626644,
+      "mean_policy_s": 0.6172401504591107,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "all",
+      "policy": "ch15_gittins",
+      "counts": [
+        13,
+        13,
+        9,
+        11,
+        15
+      ],
+      "mean_certified": 12.2,
+      "std_certified": 2.280350850198276,
+      "mean_policy_s": 0.507204809738323,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "all",
+      "policy": "ch21_qmdp",
+      "counts": [
+        4,
+        10,
+        2,
+        3,
+        7
+      ],
+      "mean_certified": 5.2,
+      "std_certified": 3.2710854467592254,
+      "mean_policy_s": 1.723830839782022,
+      "max_overrun_s": 0.0
+    },
+    {
+      "cohort": "lean4_workbook_test_233",
+      "unit": "seconds",
+      "budget": 80.0,
+      "regime": "all",
+      "policy": "cost_forward_qmdp",
+      "counts": [
+        13,
+        15,
+        14,
+        11,
+        16
+      ],
+      "mean_certified": 13.8,
+      "std_certified": 1.9235384061671346,
+      "mean_policy_s": 1.9249901567120105,
+      "max_overrun_s": 0.0
+    }
+  ]
+}
